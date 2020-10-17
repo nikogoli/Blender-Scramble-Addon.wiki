@@ -1,4 +1,4 @@
-<details　open="True"><summary>日本語</summary><div>
+<details open="True"><summary>日本語</summary><div>
 
 ### 「プロパティ」エリア > 「ボーンコンストレイント」タブ 
 
