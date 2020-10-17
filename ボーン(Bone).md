@@ -1,8 +1,12 @@
 <details><summary>日本語</summary><div>
 
-## 「プロパティ」エリア > 「ボーンコンストレイント」タブ 
+### 「プロパティ」エリア > 「ボーンコンストレイント」タブ 
+
+<details><summary>ボタンの位置(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_const.png)
+
+</details>
 
 * **クイック・チャイルド**<br>
     　第二選択ボーンを親として、アクティブなボーンにチャイルドコンストレイントを追加します。<br>
@@ -26,22 +30,31 @@
     　<br>
 
 
-* **「プロパティ」エリア > 「ボーン」タブ**
-* **―("Properties" Area > "Bone" Tab)**
-    * **ボーン名をクリップボードにコピー**
-    * **―(Bone name to Clipboard)**
-        * ボーン名をクリップボードにコピーします
-        * ―(Bone Name to Clipboard)
-    * **ボーン名を左右反転**
-    * **―(Mirror Bone Name)**
-        * アクティブなボーン名を左右反転します
-        * ―(Flip active mirror bone name)
-    * **ボーン名に文字列を追加**
-    * **―(Add text bone name)**
-        * アクティブなボーン名に文字列を追加します
-        * ―(Adds string to active bone name)
+### 「プロパティ」エリア > 「ボーン」タブ
 
-* **「プロパティ」エリア > 「ボーン」タブ > 「インバースキネマティクス (IK)」パネル**
+<details><summary>ボタンの位置(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_name.bone_name.png)
+
+</details>
+
+* **クリップボードへ**<br>
+    　ボーン名をクリップボードにコピーします。<br>
+    　※ボタン有効化条件：クリップボードの内容がボーン名と異なる
+    　<br>
+
+* **接尾辞を反転**<br>
+    　アクティブなボーンの接尾辞の左右を反転します。<br>
+    　複数の接尾辞がある場合、最も後ろにあるものを反転します。<br>
+    　"\_L.000"のように番号が付いている場合でも実行可能です。<br>
+    　※ボタン有効化条件：ボーン名に接尾辞が含まれる<br>
+    　<br>
+
+* **接尾辞を追加**<br>
+    　アクティブなボーン名に左右を示す接尾辞を追加します。<br>
+    　<br>
+
+### 「プロパティ」エリア > 「ボーン」タブ > 「インバースキネマティクス (IK)」パネル
 * **―("Properties" Area > "Bone" Tab > "Inverse Kinematics" Panel)**
     * **このIK設定をコピー**
     * **―(Copy IK Setting)**
