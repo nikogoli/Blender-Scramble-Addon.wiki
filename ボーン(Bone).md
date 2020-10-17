@@ -1,22 +1,20 @@
+<details><summary>日本語</summary><div>
 
-* **「プロパティ」エリア > 「ボーンコンストレイント」タブ**
-* **―("Properties" Area > "Bone Constraints" Tab)**
-    * **クイック・チャイルド**
-    * **―(Quick child)**
-        * 素早くチャイルドコンストレイントを追加します
-        * ―(Quickly add child constraint)
-    * **IKのチェーンの長さを設定**
-    * **―(Set length of IK chain)**
-        * アクティブなボーンのIKのチェーンの長さを第二選択ボーンへの長さへと設定します
-        * ―(Chose second length of active bone IK chain to length to bones and set the)
-    * **IKのポールターゲットを設定**
-    * **―(Set pole target of IK)**
-        * アクティブなボーンのIKのポールターゲットを第二選択ボーンに設定します
-        * ―(Chose second Paul target of active bone IK bones sets)
-    * **IKのポール角度を設定**
-    * **―(Setting IK Paul angles)**
-        * 選択ボーンのIKのポール角度を自動で設定します
-        * ―(Set auto-choice bone IK Paul angles)
+##**「プロパティ」エリア > 「ボーンコンストレイント」タブ** 
+**("Properties" Area > "Bone Constraints" Tab)**
+![「ボーンコンストレイント」タブの機能](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_const.png)
+    * **クイック・チャイルド (Quick child)**
+        * 第二選択ボーンを親として、アクティブなボーンにチャイルドコンストレイントを追加します。 
+        (Add child constraint to the active bone setting the selected bone as parent)
+    * **IKのチェーンの長さを設定 (Set Chain Length of IK)**
+        * 第二選択ボーンが終端になるように、アクティブなボーンのIKのチェーン数を設定します。 
+        (Set chain length of the active bone's IK so that the chain's end is the selected bone)
+    * **IKのポールターゲットを設定 (Set Pole Target of IK)**
+        * 第二選択ボーンをアクティブなボーンのIKのポールターゲットに設定します。 
+        (Set the selected bone as Pole Target of the active bone's IK)
+    * **IKのポール角度を設定 (Set Paul Angle of IK)**
+        * 選択したボーンの位置がレスト位置と同じになるように、IKのポール角度を設定します。 
+        (Set Paul angle of the selected bone so that its location is equal to the rest position's one)
 
 * **「プロパティ」エリア > 「ボーン」タブ**
 * **―("Properties" Area > "Bone" Tab)**
@@ -83,3 +81,5 @@
     * **―(Show bone in bone group)**
         * アクティブなボーングループを表示、もしくは隠します
         * ―(Active bone group show or hide)
+</div>
+</details>
