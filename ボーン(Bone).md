@@ -1,4 +1,66 @@
-<details open="True"><summary>日本語</summary><div>
+<details><summary>English</summary><div>
+
+### "Properties" Area > "Bone Constraints" Tab
+
+<details><summary>Buttons' positions (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_const.png)
+
+</details>
+
+* **Quick child**<br>
+    Add child constraint to the active bone setting the selected bone as parent.<br>
+    (You need to select two bones)<br>
+    　<br>
+
+* **Set Chain Length of IK**<br>
+    Set chain length of the active bone's IK so that the chain's end is the selected bone.<br>
+    (You need to select two bones)<br>
+    　<br>
+
+* **Set Pole Target of IK**<br>
+    Set the selected bone as Pole Target of the active bone's IK.<br>
+    (You need to select two bones)<br>
+    　<br>
+
+* **Set Pole Angle of IK**<br>
+    Set pole angle of the selected bone so that its location is equal to the rest position's one.<br>
+    (You need to select bones that have IK constraints)<br>
+    　<br>
+
+
+### "Properties" Area > "Bone" Tab
+
+<details><summary>Buttons' positions (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_name.png)
+
+</details>
+
+* **To Clipboard**<br>
+    Copy the active bone's name to Clipboard.<br>
+    (You need to hold something different at Clipboard)<br>
+    　<br>
+
+* **Flip Axis Suffix**<br>
+    Flip the axis suffix of the active bone's name.<br>
+    When the bone name had a number such as "Bone_L.001", the suffix can be flipped.<br>
+    However, when the number doesn't use period such as "Bone_L_001", or there exist two or more number such as "Bone_L.001.001", the suffix cannot be flipped.<br>
+    　<br>
+
+* **Add Axis Suffix**<br>
+    Adds an axis suffix to the active bone's name.<br>
+    　<br>
+
+</div></details>
+
+
+
+
+
+
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
 
 ### 「プロパティ」エリア > 「ボーンコンストレイント」タブ 
 
@@ -18,12 +80,12 @@
     ※ボタン有効化条件：2つのボーンが選択されている<br>
     　<br>
 
-* **IKのポールターゲットを設定 (Set Pole Target of IK)**<br>
+* **IKのポールターゲットを設定**<br>
     第二選択ボーンをアクティブなボーンのIKのポールターゲットに設定します。<br>
     ※ボタン有効化条件：2つのボーンが選択されている<br>
     　<br>
 
-* **IKのポール角度を設定 (Set Paul Angle of IK)**<br>
+* **IKのポール角度を設定**<br>
     選択したボーンの位置がレスト位置と同じになるように、IKのポール角度を設定します。<br>
     ポールターゲットの設定やポールターゲットの移動によってIKを設定したボーンの位置が変わった場合、この機能によってボーンを元の位置に戻すことができます。<br>
     ※ボタン有効化条件：選択されたボーンにIKが設定されている<br>
@@ -46,7 +108,7 @@
 * **接尾辞を反転**<br>
     アクティブなボーン名の最後尾の接尾辞を対象にして、その左右を反転します。<br>
     ボーン名に番号が付いている場合、"Bone_L.001"のような形式ならば接尾辞の反転は可能です。<br>
-    ただし、"Bone_L_001"のようにカンマ区切りではない場合や、"Bone_L.001.001"のように2つ以上の番号がある場合は、接尾辞の反転はできません。<br>
+    ただし、"Bone_L_001"のようにピリオド区切りではない場合や、"Bone_L.001.001"のように2つ以上の番号がある場合は、接尾辞の反転はできません。<br>
     　<br>
 
 * **接尾辞を追加**<br>
