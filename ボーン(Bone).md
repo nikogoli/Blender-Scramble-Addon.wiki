@@ -1,10 +1,10 @@
-<details><summary>English</summary><div>
+<details><summary><strong>English</strong></summary><div>
 
 ### "Properties" Area > "Bone Constraints" Tab
 
 <details><summary>Buttons' positions (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_const.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_const_EG.png)
 
 </details>
 
@@ -33,7 +33,7 @@
 
 <details><summary>Buttons' positions (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_name.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_name_EG.png)
 
 </details>
 
