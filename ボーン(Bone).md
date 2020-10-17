@@ -34,7 +34,7 @@
 
 <details><summary>ボタンの位置(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_name.bone_name.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_name.png)
 
 </details>
 
@@ -44,10 +44,9 @@
     　<br>
 
 * **接尾辞を反転**<br>
-    　アクティブなボーンの接尾辞の左右を反転します。<br>
-    　複数の接尾辞がある場合、最も後ろにあるものを反転します。<br>
-    　"\_L.000"のように番号が付いている場合でも実行可能です。<br>
-    　※ボタン有効化条件：ボーン名に接尾辞が含まれる<br>
+    　アクティブなボーン名の最後尾の接尾辞を対象にして、その左右を反転します。<br>
+    　ボーン名に番号が付いている場合、"Bone_L.001"のような形式ならば接尾辞の反転は可能です。<br>
+    　ただし、"Bone_L_001"のようにカンマ区切りではない場合や"Bone_L.001.001"のように2つ以上の番号がある場合は、接尾辞の反転はできません。
     　<br>
 
 * **接尾辞を追加**<br>
