@@ -84,6 +84,20 @@
     　<br>
 
 
+### "Properties" Area > "Bone" Tab > "Relations" Panel
+---------------------------------------
+
+<details><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_relations_EG.png)
+
+</details>
+
+* **Copy Relations Settings**
+    Copy axtive bone's relations settings to other selected bones.<br>
+    (You need to select two or more bones)<br>
+    　<br>
+
 </div></details>
 
 
@@ -179,14 +193,22 @@
     　<br>
 
 
-### **「プロパティ」エリア > 「ボーン」タブ > 「関係」パネル**
-* **―("Properties" Area > "Bone" Tab > "Relations" Panel)**
-    * **関係設定をコピー**
-    * **―(Copy Relations Settings)**
-        * アクティブなボーンの関係設定を、他の選択ボーンにコピーします
-        * ―(Copies of other selected bone affinity of active bone)
+### 「プロパティ」エリア > 「ボーン」タブ > 「関係」パネル
+---------------------------------------
 
-* **「プロパティ」エリア > 「ボーン」タブ > 「トランスフォーム」パネル**
+<details><summary>ボタンの位置(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_relations.png)
+
+</details>
+
+* **関係設定をコピー**
+    アクティブなボーンの関係設定を、他の選択ボーンにコピーします。<br>
+    ※ボタン有効化条件：2つ以上のボーンが選択されている<br>
+    　<br>
+
+
+### 「プロパティ」エリア > 「ボーン」タブ > 「トランスフォーム」パネル
 * **―("Properties" Area > "Bone" Tab > "Transform" Panel)**
     * **ボーンの変形をコピー**
     * **―(Copy Bone Transform)**
