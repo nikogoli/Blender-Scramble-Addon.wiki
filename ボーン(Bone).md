@@ -93,7 +93,7 @@
 
 </details>
 
-* **Copy Relations Settings**
+* **Copy Relations Settings**<br>
     Copy axtive bone's relations settings to other selected bones.<br>
     (You need to select two or more bones)<br>
     　<br>
@@ -202,7 +202,7 @@
 
 </details>
 
-* **関係設定をコピー**
+* **関係設定をコピー**<br>
     アクティブなボーンの関係設定を、他の選択ボーンにコピーします。<br>
     ※ボタン有効化条件：2つ以上のボーンが選択されている<br>
     　<br>
