@@ -272,6 +272,8 @@
 
 ### ◆「プロパティ」エリア > 「アーマチュアデータ」タブ > 「ボーングループ」パネル
 
+---------------------------------------
+
 <details><summary>ボタンの位置(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/arma_group.png)
