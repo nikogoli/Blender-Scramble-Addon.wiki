@@ -1,3 +1,11 @@
+<details><summary>nikogoliが変更した暫定版のページ</summary>
+
+* **[ボーン(Bone)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%9C%E3%83%BC%E3%83%B3(Bone))**
+
+</details>
+
+---------------------------------------
+
 Blenderのかゆいところに手が届くかもしれない機能が詰まったアドオンです。<br>
 <br>
 > This add-on is packed with Blender useful features.<br>
