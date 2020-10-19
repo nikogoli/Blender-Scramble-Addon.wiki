@@ -1,6 +1,6 @@
 <details><summary><strong>English</strong></summary><div>
 
-### "Properties" Area > "Bone Constraints" Tab
+### ◆"Properties" Area > "Bone Constraints" Tab
 ---------------------------------------
 
 <details><summary>Buttons' positions (image)</summary>
@@ -30,7 +30,7 @@
     　<br>
 
 
-### "Properties" Area > "Bone" Tab
+### ◆"Properties" Area > "Bone" Tab
 ---------------------------------------
 <details><summary>Buttons' positions (image)</summary>
 
@@ -54,7 +54,7 @@
     　<br>
 
 
-### "Properties" Area > "Bone" Tab > "Inverse Kinematics" Panel
+### ◆"Properties" Area > "Bone" Tab > "Inverse Kinematics" Panel
 ---------------------------------------
 
 <details><summary>Buttons' positions and sub menus (image)</summary>
@@ -84,7 +84,7 @@
     　<br>
 
 
-### "Properties" Area > "Bone" Tab > "Relations" Panel
+### ◆"Properties" Area > "Bone" Tab > "Relations" Panel
 ---------------------------------------
 
 <details><summary>Buttons' positions and sub menus (image)</summary>
@@ -98,6 +98,28 @@
     (You need to select two or more bones)<br>
     　<br>
 
+
+### ◆"Properties" Area > "Bone" Tab > "Transform" Panel
+
+---------------------------------------
+
+<details><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_trans_EG.png)
+
+</details>
+
+* **Copy Bone Transform**<br>
+    Copy active bone's location / rotation / scale to other selected bones.<br>
+    (You need to select two or more bones)<br>
+    　<br>
+
+* **Copy Transform Locks Settings**<br>
+    Copy active bone's lock of location / rotation / scale to other selected bones.<br>
+    (You need to select two or more bones)<br>
+    　<br>
+
+
 </div></details>
 
 
@@ -108,7 +130,7 @@
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
-### 「プロパティ」エリア > 「ボーンコンストレイント」タブ 
+### ◆「プロパティ」エリア > 「ボーンコンストレイント」タブ 
 ---------------------------------------
 
 <details><summary>ボタンの位置(画像)</summary>
@@ -139,7 +161,7 @@
     　<br>
 
 
-### 「プロパティ」エリア > 「ボーン」タブ
+### ◆「プロパティ」エリア > 「ボーン」タブ
 ---------------------------------------
 
 <details><summary>ボタンの位置(画像)</summary>
@@ -163,7 +185,7 @@
     アクティブなボーン名に左右を示す接尾辞を追加します。<br>
     　<br>
 
-### 「プロパティ」エリア > 「ボーン」タブ > 「インバースキネマティクス (IK)」パネル
+### ◆「プロパティ」エリア > 「ボーン」タブ > 「インバースキネマティクス (IK)」パネル
 ---------------------------------------
 
 <details><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -193,10 +215,10 @@
     　<br>
 
 
-### 「プロパティ」エリア > 「ボーン」タブ > 「関係」パネル
+### ◆「プロパティ」エリア > 「ボーン」タブ > 「関係」パネル
 ---------------------------------------
 
-<details><summary>ボタンの位置(画像)</summary>
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_relations.png)
 
@@ -208,21 +230,28 @@
     　<br>
 
 
-### 「プロパティ」エリア > 「ボーン」タブ > 「トランスフォーム」パネル
-* **―("Properties" Area > "Bone" Tab > "Transform" Panel)**
-    * **ボーンの変形をコピー**
-    * **―(Copy Bone Transform)**
-        * アクティブなボーンの変形情報を、他の選択ボーンにコピーします
-        * ―(Copy selected bones of other active bone deformation information)
+### ◆「プロパティ」エリア > 「ボーン」タブ > 「トランスフォーム」パネル
 
-* **「プロパティ」エリア > 「ボーン」タブ > 「トランスフォームのロック」パネル**
-* **―("Properties" Area > "Bone" Tab > "Transform Locks" Panel)**
-    * **トランスフォームのロック設定をコピー**
-    * **―(Copy Transform Locks Settings)**
-        * アクティブなボーンのトランスフォームのロック設定を、他の選択ボーンにコピーします
-        * ―(Copies of other selected bone lock setting active bone transform)
+---------------------------------------
 
-* **「プロパティ」エリア > 「アーマチュアデータ」タブ > 「ボーングループ」パネル**
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_trans.png)
+
+</details>
+
+* **ボーンの変形をコピー**<br>
+    アクティブなボーンの位置・回転・スケールを、他の選択ボーンにコピーします。<br>
+    ※ボタン有効化条件：2つ以上のボーンが選択されている<br>
+    　<br>
+
+* **トランスフォームのロック設定をコピー**<br>
+    アクティブなボーンの位置・回転・スケールのロック設定を、他の選択ボーンにコピーします<br>
+    ※ボタン有効化条件：2つ以上のボーンが選択されている<br>
+    　<br>
+
+
+### ◆「プロパティ」エリア > 「アーマチュアデータ」タブ > 「ボーングループ」パネル
 * **―("Properties" Area > "Armature" Tab > "Bone Groups" Panel)**
     * **このボーングループのボーンのみ表示**
     * **―(Show only bone in this bones group)**
