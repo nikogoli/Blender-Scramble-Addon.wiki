@@ -119,6 +119,24 @@
     (You need to select two or more bones)<br>
     　<br>
 
+### ◆"Properties" Area > "Armature" Tab > "Bone Groups" Panel
+
+---------------------------------------
+
+<details><summary>Buttons' positions (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/arma_group_EG.png)
+
+</details>
+
+* **Show bone in the bone group**<br>
+    Show or hide the bones in the active Bone Group.<br>
+    　<br>
+
+* **Show only bone in the bones group**<br>
+    Show only the bones in the active Bone Group and hide other bones, or hide only the bones' in the group and show others.<br>
+    　<br>
+
 
 </div></details>
 
@@ -185,6 +203,7 @@
     アクティブなボーン名に左右を示す接尾辞を追加します。<br>
     　<br>
 
+
 ### ◆「プロパティ」エリア > 「ボーン」タブ > 「インバースキネマティクス (IK)」パネル
 ---------------------------------------
 
@@ -234,7 +253,7 @@
 
 ---------------------------------------
 
-<details><summary>ボタンの位置(画像)</summary>
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_trans.png)
 
@@ -252,14 +271,20 @@
 
 
 ### ◆「プロパティ」エリア > 「アーマチュアデータ」タブ > 「ボーングループ」パネル
-* **―("Properties" Area > "Armature" Tab > "Bone Groups" Panel)**
-    * **このボーングループのボーンのみ表示**
-    * **―(Show only bone in this bones group)**
-        * アクティブなボーングループのみを表示し、その他のボーンを隠します
-        * ―(Group active on bones and bones of other hide)
-    * **このボーングループのボーンを表示**
-    * **―(Show bone in bone group)**
-        * アクティブなボーングループを表示、もしくは隠します
-        * ―(Active bone group show or hide)
+
+<details><summary>ボタンの位置(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/arma_group.png)
+
+</details>
+
+* **このボーングループのボーンを表示**<br>
+    アクティブなボーングループのボーンを表示、もしくは隠します。<br>
+    　<br>
+
+* **このボーングループのボーンのみ表示**<br>
+    アクティブなボーングループのボーンのみを表示しそれ以外を隠す、もしくはアクティブなグループのボーンのみを隠しそれ以外を表示します。<br>
+    　<br>
+
 </div>
 </details>
