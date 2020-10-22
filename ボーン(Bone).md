@@ -9,19 +9,19 @@
 
 </details>
 
-* **Quick child**    (When two bones are selected)<br>
+* **Quick child**<pre><pre>    (When two bones are selected)</pre></pre><br>
     Add child constraint to the active bone setting the selected bone as parent.<br>
     　<br>
 
-* **Set Chain Length of IK**    (When two bones are selected)<br>
+* **Set Chain Length of IK**<pre><pre>    (When two bones are selected)</pre></pre><br>
     Set chain length of the active bone's IK so that the chain's end is the selected bone.<br>
     　<br>
 
-* **Set Pole Target of IK**    (When two bones are selected)<br>
+* **Set Pole Target of IK**<pre><pre>    (When two bones are selected)</pre></pre><br>
     Set the selected bone as Pole Target of the active bone's IK.<br>
     　<br>
 
-* **Set Pole Angle of IK**    (When bones with IK are selected)<br>
+* **Set Pole Angle of IK**<pre>    (When bones with IK are selected)</pre><br>
     Set pole angle of the selected bone so that its location is equal to the rest position's one.<br>
     　<br>
 
@@ -58,19 +58,19 @@
 
 </details>
 
-* **Reverse min & max**    (When max and min are different)<br>
+* **Reverse min & max**<pre>    (When max and min are different)</pre><br>
     Choose axes and reverse their minimum and maximum angles for IK Limit.<br>
     　<br>
 
-* **Copy to other axes**    (When IK settings are changed)<br>
+* **Copy to other axes**<pre>    (When IK settings are changed)</pre><br>
     Choose an axis and copy its IK settings to other axes.<br>
     　<br>
 
-* **Reset IK Settings**    (When IK settings are changed)<br>
+* **Reset IK Settings**<pre>    (When IK settings are changed)</pre><br>
     Reset all of IK settings.<br>
     　<br>
 
-* **Copy IK Setting to selected bones**    (When two or more bones are selected)<br>
+* **Copy IK Setting to selected bones**<pre>    (When two or more bones are selected)</pre><br>
     Copy active bone's IK settings to other selected bones.<br>
     　<br>
 
@@ -84,7 +84,7 @@
 
 </details>
 
-* **Copy Relations Settings**    (When two or more bones are selected)<br>
+* **Copy Relations Settings**<pre>    (When two or more bones are selected)</pre><br>
     Copy axtive bone's relations settings to other selected bones.<br>
     　<br>
 
@@ -99,11 +99,11 @@
 
 </details>
 
-* **Copy Bone Transform**    (When two or more bones are selected)<br>
+* **Copy Bone Transform**<pre>    (When two or more bones are selected)</pre><br>
     Copy active bone's location / rotation / scale to other selected bones.<br>
     　<br>
 
-* **Copy Transform Locks Settings**    (When two or more bones are selected)<br>
+* **Copy Transform Locks Settings**<pre>    (When two or more bones are selected)</pre><br>
     Copy active bone's lock of location / rotation / scale to other selected bones.<br>
     　<br>
 
