@@ -9,24 +9,20 @@
 
 </details>
 
-* **Quick child**<br>
+* **Quick child**    (When two bones are selected)<br>
     Add child constraint to the active bone setting the selected bone as parent.<br>
-    (You need to select two bones)<br>
     　<br>
 
-* **Set Chain Length of IK**<br>
+* **Set Chain Length of IK**    (When two bones are selected)<br>
     Set chain length of the active bone's IK so that the chain's end is the selected bone.<br>
-    (You need to select two bones)<br>
     　<br>
 
-* **Set Pole Target of IK**<br>
+* **Set Pole Target of IK**    (When two bones are selected)<br>
     Set the selected bone as Pole Target of the active bone's IK.<br>
-    (You need to select two bones)<br>
     　<br>
 
-* **Set Pole Angle of IK**<br>
+* **Set Pole Angle of IK**    (When bones with IK are selected)<br>
     Set pole angle of the selected bone so that its location is equal to the rest position's one.<br>
-    (You need to select bones that have IK constraints)<br>
     　<br>
 
 
@@ -40,7 +36,6 @@
 
 * **To Clipboard**<br>
     Copy the active bone's name to Clipboard.<br>
-    (You need to hold something different at Clipboard)<br>
     　<br>
 
 * **Flip Axis Suffix**<br>
@@ -63,24 +58,20 @@
 
 </details>
 
-* **Reverse min & max**<br>
+* **Reverse min & max**    (When max and min are different)<br>
     Choose axes and reverse their minimum and maximum angles for IK Limit.<br>
-    (Maximum and minimum need to be different)<br>
     　<br>
 
-* **Copy to other axes**<br>
+* **Copy to other axes**    (When IK settings are changed)<br>
     Choose an axis and copy its IK settings to other axes.<br>
-    (IK settings need to be changed)<br>
     　<br>
 
-* **Reset IK Settings**<br>
+* **Reset IK Settings**    (When IK settings are changed)<br>
     Reset all of IK settings.<br>
-    (IK settings need to be changed)<br>
     　<br>
 
-* **Copy IK Setting to selected bones**<br>
+* **Copy IK Setting to selected bones**    (When two or more bones are selected)<br>
     Copy active bone's IK settings to other selected bones.<br>
-    (You need to select two or more bones)<br>
     　<br>
 
 
@@ -93,9 +84,8 @@
 
 </details>
 
-* **Copy Relations Settings**<br>
+* **Copy Relations Settings**    (When two or more bones are selected)<br>
     Copy axtive bone's relations settings to other selected bones.<br>
-    (You need to select two or more bones)<br>
     　<br>
 
 
@@ -109,15 +99,15 @@
 
 </details>
 
-* **Copy Bone Transform**<br>
+* **Copy Bone Transform**    (When two or more bones are selected)<br>
     Copy active bone's location / rotation / scale to other selected bones.<br>
-    (You need to select two or more bones)<br>
     　<br>
 
-* **Copy Transform Locks Settings**<br>
+* **Copy Transform Locks Settings**    (When two or more bones are selected)<br>
     Copy active bone's lock of location / rotation / scale to other selected bones.<br>
-    (You need to select two or more bones)<br>
     　<br>
+
+
 
 ### ◆"Properties" Area > "Armature" Tab > "Bone Groups" Panel
 
@@ -220,7 +210,6 @@
 
 * **IK設定をリセット**　　※IK設定が初期状態でないときのみ<br>
     全てのIK設定を初期化します。<br>
-    ※ボタン有効化条件：IK設定が初期状態ではない<br>
     　<br>
 
 * **IK設定を他の選択ボーンにコピー**　　※2つ以上のボーンを選択時のみ<br>
