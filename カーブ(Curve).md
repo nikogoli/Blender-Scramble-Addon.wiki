@@ -28,13 +28,15 @@
 
 * **Activate Taper-parent**&emsp;&emsp;<u>(when a curve used as taper object by others is selected)</u><br>
     Activate the curve that uses this curve as Taper Object.<br>
+    If this curve is used by two or more curves, activation is failed.<br>
     　<br>
 
 * **Activate Bevel-parent**&emsp;&emsp;<u>(when a curve used as bevel object by others is selected)</u><br>
     Activate the curve that uses this curve as Bevel Object.<br>
+    If this curve is used by two or more curves, activation is failed.<br>
     　<br>
 
-* **Copy Geometry Settings**&emsp;&emsp;<u>(when tow or more curves are selected)</u><br>
+* **Copy Geometry Settings**&emsp;&emsp;<u>(when two or more curves are selected)</u><br>
     Copy active curve's geometry settings to other selected curves.<br>
     　<br>
 
@@ -71,10 +73,12 @@
 
 * **テーパー親をアクティブに**　　<u>( テーパーオブジェクトとして他のカーブに利用されているときのみ )</u><br>
     このカーブをテーパーオブジェクトとして使っているカーブをアクティブにします。<br>
+    複数のカーブに使用されている場合はエラーとなります。<br>
     　<br>
 
 * **ベベル親をアクティブに**　　<u>( ベベルオブジェクトとして他のカーブに利用されているときのみ )</u><br>
     このカーブをベベルオブジェクトとして使っているカーブをアクティブにします。<br>
+    複数のカーブに使用されている場合はエラーとなります。<br>
     　<br>
 
 * **ジオメトリ設定をコピー**　　<u>( 2つ以上のカーブを選択時のみ )</u><br>
