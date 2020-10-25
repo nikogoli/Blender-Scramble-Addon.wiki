@@ -10,24 +10,32 @@
 
 </details>
 
-* **Copy Geometry Settings**&emsp;&emsp;<u>(when )</u><br>
-    Copy active curve's geometry settings to other selected curves.<br>
-    　<br>
-
-* **Activate taper object**&emsp;&emsp;<u>(when )</u><br>
+* **Activate taper object**&emsp;&emsp;<u>(when a curve with taper object is selected)</u><br>
     Activate the taper object of this curve.<br>
     　<br>
 
-* **Activate bevel object**&emsp;&emsp;<u>(when )</u><br>
+* **Taper object's Resolution U**&emsp;&emsp;<u>(when a curve with taper object is selected)</u><br>
+    Change 'Resolution preview U' of the curve used as this curve's taper object.<br>
+    　<br>
+
+* **Activate bevel object**&emsp;&emsp;<u>(when a curve with bevel object is selected)</u><br>
     Activate the bevel object of this curve.<br>
     　<br>
 
-* **Activate Taper-parent**&emsp;&emsp;<u>(when )</u><br>
+* **Bevel object's Resolution U**&emsp;&emsp;<u>(when a curve with bevel object is selected)</u><br>
+    Change 'Resolution preview U' of the curve used as this curve's bevel object.<br>
+    　<br>
+
+* **Activate Taper-parent**&emsp;&emsp;<u>(when a curve used as taper object by others is selected)</u><br>
     Activate the curve that uses this curve as Taper Object.<br>
     　<br>
 
-* **Activate Bevel-parent**&emsp;&emsp;<u>(when )</u><br>
+* **Activate Bevel-parent**&emsp;&emsp;<u>(when a curve used as bevel object by others is selected)</u><br>
     Activate the curve that uses this curve as Bevel Object.<br>
+    　<br>
+
+* **Copy Geometry Settings**&emsp;&emsp;<u>(when tow or more curves are selected)</u><br>
+    Copy active curve's geometry settings to other selected curves.<br>
     　<br>
 
 </div></details>
@@ -45,16 +53,20 @@
 
 </details>
 
-* **ジオメトリ設定をコピー**　　<u>( 2つ以上のカーブを選択時のみ )</u><br>
-    アクティブなカーブオブジェクトのジオメトリパネルの設定を、他の選択カーブにコピーします。<br>
-    　<br>
-
 * **テーパーオブジェクトをアクティブに**　　<u>( テーパーオブジェクトが設定されたカーブを選択時のみ )</u><br>
     テーパーオブジェクトとして指定されているカーブをアクティブにします。<br>
     　<br>
 
+* **テーパーのカーブの解像度**　　<u>( テーパーオブジェクトが設定されたカーブを選択時のみ )</u><br>
+    テーパーオブジェクトとして指定されているカーブの解像度U(Resolution Preview U)を変更します。<br>
+    　<br>
+
 * **ベベルオブジェクトをアクティブに**　　<u>( ベベルオブジェクトが設定されたカーブを選択時のみ )</u><br>
     ベベルオブジェクトとして指定されているカーブをアクティブにします。<br>
+    　<br>
+
+* **ベベルのカーブの解像度**　　<u>( ベベルオブジェクトが設定されたカーブを選択時のみ )</u><br>
+    ベベルオブジェクトとして指定されているカーブの解像度U(Resolution Preview U)を変更します。<br>
     　<br>
 
 * **テーパー親をアクティブに**　　<u>( テーパーオブジェクトとして他のカーブに利用されているときのみ )</u><br>
@@ -63,6 +75,10 @@
 
 * **ベベル親をアクティブに**　　<u>( ベベルオブジェクトとして他のカーブに利用されているときのみ )</u><br>
     このカーブをベベルオブジェクトとして使っているカーブをアクティブにします。<br>
+    　<br>
+
+* **ジオメトリ設定をコピー**　　<u>( 2つ以上のカーブを選択時のみ )</u><br>
+    アクティブなカーブオブジェクトのジオメトリパネルの設定を、他の選択カーブにコピーします。<br>
     　<br>
 
 
