@@ -30,7 +30,7 @@
     Activate the curve that uses this curve as Bevel Object.<br>
     　<br>
 
-</details>
+</div></details>
 
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
@@ -66,4 +66,4 @@
     　<br>
 
 
-</details>
+</div></details>
