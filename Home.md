@@ -1,7 +1,7 @@
-<details><summary>nikogoliが変更した暫定版のページ 9/20 update</summary>
+<details><summary>nikogoliが変更した暫定版のページ　　9/26 update</summary>
 
 * **[ボーン(Bone)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%9C%E3%83%BC%E3%83%B3(Bone))**
-
+* **[カーブ(Curve)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/カーブ(Curve))**
 </details>
 
 ---------------------------------------
