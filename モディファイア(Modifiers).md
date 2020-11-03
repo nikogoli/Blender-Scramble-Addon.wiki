@@ -10,72 +10,86 @@
 
 </details>
 
-* **Apply All Modifiers**&emsp;&emsp;<u>(when )</u><br>
-    Applies to all modifiers of selected object.<br>
+#### Buttons at the tab
+
+* **Rename All**<br>
+    Set the names of all the selected objects' modifiers to the names of their target objects.<br>
     　<br>
 
-* **Remove All Modifiers**&emsp;&emsp;<u>(when )</u><br>
-    Remove all modifiers of selected object.<br>
+* **Apply All**<br>
+    Apply all the selected objects' modifiers.<br>
     　<br>
 
-* **Switch Modifiers Apply/Unapply to View**&emsp;&emsp;<u>(when )</u><br>
-    Shows or hides application to view all modifiers of selected object.<br>
+* **Remove All**<br>
+    Remove all the selected objects' modifiers.<br>
     　<br>
 
-* **Sync Modifiers Use**&emsp;&emsp;<u>(when )</u><br>
-    synchronized modifier used when rendering selection / view.<br>
+* **Show / Hide**<br>
+    Toggle display states in viewport of all the selected objects' modifiers.<br>
     　<br>
 
-* **Toggle all modifiers expand/close**&emsp;&emsp;<u>(when )</u><br>
-    Expand / collapse all modifiers of active objects to switch (toggle.<br>
+* **Expand / Close**<br>
+    Toggle all modifier panels' expansion-states of the active object.<br>
     　<br>
 
-* **Apply modifiers + join**&emsp;&emsp;<u>(when )</u><br>
-    integration from object's modifiers to apply all.<br>
+* **Match Display State**><br>
+    Match display states in viewport of all the selected objects' modifiers to the states during rendering, or vice verse.<br>
     　<br>
 
-* **Auto rename modifier names**&emsp;&emsp;<u>(when )</u><br>
-    Rename selected object modifier name refers to, for example,.<br>
+* **Apply Modifiers and Join Objects**<br>
+    Apply all the selected objects' modifiers, and join them into the active object.<br>
     　<br>
 
-* **Add Boolean**&emsp;&emsp;<u>(when )</u><br>
-    Additional Boolean selected objects to an active object.<br>
+
+#### Subdivision Surface Menu
+
+* **Add Subdivision Surface**<br>
+    Add Subdivision Surface modifiers to the selected objects.<br>
     　<br>
 
-* **Apply Boolean**&emsp;&emsp;<u>(when )</u><br>
-    Apply to Boolean objects and other active objects.<br>
+* **Delete Subdivision Surface**&emsp;&emsp;<u>(when objects with Subdivision Surface modifier are selected)</u><br>
+    Remove Subdivision Surface modifiers from the selected objects.<br>
     　<br>
 
-* **Set number of subdivision when rendering**&emsp;&emsp;<u>(when )</u><br>
-    Sets number of subdivisions during rendering of selected object subsurfmodifaia.<br>
+* **Set number of subdivisions when rendering**&emsp;&emsp;<u>(when objects with Subdivision Surface modifier are selected)</u><br>
+    Set 'number of subdivisions when rendering' property of the selected objects' Subdivision Surface modifiers.<br>
     　<br>
 
-* **Sync subsurf level preview or rendering**&emsp;&emsp;<u>(when )</u><br>
-    Set in same subdivision of subsurfmodifaia of selected object when you preview and rendering time.<br>
+* **Match number of subdivisions in viewport and rendering**&emsp;&emsp;<u>(when objects with Subdivision Surface modifier are selected)</u><br>
+    Match number of subdivisions in viewport to that during rendering, or vice verse, in each selected objects.<br>
     　<br>
 
-* **Set Optimization**&emsp;&emsp;<u>(when )</u><br>
-    Sets optimization of subsurfmodifaia of selected object.<br>
+* **Set Optimization**&emsp;&emsp;<u>(when objects with Subdivision Surface modifier are selected)</u><br>
+    Set 'Optimal Display' property of the selected objects' Subdivision Surface modifiers.<br>
     　<br>
 
-* **Delete Subsurfs selected objects**&emsp;&emsp;<u>(when )</u><br>
-    Removes selected object subsurfmodifaia.<br>
+
+#### Armature Menu
+
+* **Set 'Preserve Volume' property**&emsp;&emsp;<u>(when objects with Armature modifier are selected)</u><br>
+    Set 'Preserve Volume' property of the selected objects' Armature modifiers.<br>
     　<br>
 
-* **Add Subsurfs selected objects**&emsp;&emsp;<u>(when )</u><br>
-    Add subsurfmodifaia to selected object.<br>
+
+#### Boolean Menu
+
+* **Add Boolean**&emsp;&emsp;<u>(when two or more objects are selected)</u><br>
+    Add to the active object Boolean modifiers that refer to each of the other selected objects.<br>
     　<br>
 
-* **Set armature "Preserve Volume"**&emsp;&emsp;<u>(when )</u><br>
-    Armtuamodifaia selected objects keep volume together off and on the.<br>
+* **Add and Apply Boolean**&emsp;&emsp;<u>(when two or more objects are selected)</u><br>
+    Add and apply to the active object Boolean modifiers that refer to each of the other selected objects.<br>
     　<br>
 
-* **Quick Curve Transform**&emsp;&emsp;<u>(when )</u><br>
-    Quickly apply curve modifier.<br>
+
+#### Curve Menu
+
+* **Add Curve**&emsp;&emsp;<u>(when mesh and curve objects are selected)</u><br>
+    Add to the active object Curve modifier that refers to the selected curve object.<br>
     　<br>
 
-* **Quick Array + Curve Transform**&emsp;&emsp;<u>(when )</u><br>
-    Quickly apply curve modifier with modifiers array replication.<br>
+* **Add Array and Curve**&emsp;&emsp;<u>(when mesh and curve objects are selected)</u><br>
+    Add to the active object Array modifier and Curve modifier that refers to the selected curve object.<br>
     　<br>
 
 </div></details>
@@ -93,72 +107,86 @@
 
 </details>
 
-* **全モディファイア適用**　　<u>( のみ )</u><br>
-    選択オブジェクトの全てのモディファイアを適用します。<br>
+#### タブ内のボタン
+
+* **全てリネーム**　　<br>
+    選択された各オブジェクトにおいて、全てのモディファイア名をモディファイアの参照先オブジェクト名にリネームします。<br>
     　<br>
 
-* **全モディファイア削除**　　<u>( のみ )</u><br>
-    選択オブジェクトの全てのモディファイアを削除します。<br>
+* **全て適用**　　<br>
+    選択された各オブジェクトにおいて、全てのモディファイアを適用しま。<br>
     　<br>
 
-* **ビューへのモディファイア適用を切り替え**　　<u>( のみ )</u><br>
-    選択オブジェクトの全てのモディファイアのビューへの適用を切り替えます。<br>
+* **全て削除**　　<br>
+    選択された各オブジェクトにおいて、全てのモディファイアを削除します。<br>
     　<br>
 
-* **モディファイア使用を同期**　　<u>( のみ )</u><br>
-    選択オブジェクトのレンダリング時/ビュー時のモディファイア使用を同期します。<br>
+* **表示 / 非表示**　　<br>
+    選択された各オブジェクトにおいて、全てのモディファイアのビューでの表示状態を切り替えます。<br>
     　<br>
 
-* **全モディファイアの展開/閉じるを切り替え**　　<u>( のみ )</u><br>
-    アクティブオブジェクトの全モディファイアを展開/閉じるを切り替え(トグル)します。<br>
+* **展開 / 閉じる**　　<br>
+    アクティブなオブジェクトにおいて、全てのモディファイアのパネル展開状態を切り替えます。<br>
     　<br>
 
-* **モディファイア適用+統合**　　<u>( のみ )</u><br>
-    オブジェクトのモディファイアを全適用してから統合します。<br>
+* **表示設定を同期**　　<br>
+    選択された各オブジェクトの全てのモディファイアにおいて、ビューとレンダリングにおける表示状態をどちらかの状態に一致させます。<br>
     　<br>
 
-* **モディファイア名を自動でリネーム**　　<u>( のみ )</u><br>
-    選択オブジェクトのモディファイア名を参照先などの名前にリネームします。<br>
+* **モディファイア適用 + オブジェクト統合**　　<u>( 2つ以上のオブジェクトを選択時のみ )<br>
+    選択された各オブジェクトにおいて全てのモディファイアを適用し、アクティブなオブジェクトに統合します。<br>
     　<br>
 
-* **ブーリアンを追加**　　<u>( のみ )</u><br>
-    アクティブオブジェクトにその他選択オブジェクトのブーリアンを追加。<br>
+
+#### サブディビジョンサーフェスのメニュー
+
+* **サブディビジョンサーフェスを追加**　　<br>
+    選択された各オブジェクトにサブディビジョンサーフェスモディファイアを追加します。<br>
     　<br>
 
-* **ブーリアンを適用**　　<u>( のみ )</u><br>
-    アクティブオブジェクトにその他選択オブジェクトのブーリアンを適用。<br>
+* **サブディビジョンサーフェスを削除**　　<u>( サブディビジョンサーフェスが設定されたオブジェクトを選択時のみ )</u><br>
+    選択された各オブジェクトのサブディビジョンサーフェスモディファイアを削除します。<br>
     　<br>
 
-* **レンダリング時の細分化数を設定**　　<u>( のみ )</u><br>
-    選択したオブジェクトのサブサーフモディファイアのレンダリング時の細分化数を設定します。<br>
+* **レンダリング時の細分化数を設定**　　<u>( サブディビジョンサーフェスが設定されたオブジェクトを選択時のみ )</u><br>
+    選択された各オブジェクトのサブディビジョンサーフェスモディファイアの、レンダリング時の細分化数を設定します。<br>
     　<br>
 
-* **プレビュー・レンダリングの細分化数を同じに**　　<u>( のみ )</u><br>
-    選択したオブジェクトのサブサーフモディファイアのプレビュー時とレンダリング時の細分化数を同じに設定します。<br>
+* **プレビューとレンダリングの細分化数を揃える**　　<u>( サブディビジョンサーフェスが設定されたオブジェクトを選択時のみ )</u><br>
+    選択された各オブジェクトにおいて、サブディビジョンサーフェスモディファイアの細分化数をプレビュー時とレンダリング時のどちらかの状態に一致させます。<br>
     　<br>
 
-* **最適化表示を設定**　　<u>( のみ )</u><br>
-    選択したオブジェクトのサブサーフモディファイアの最適化表示を設定します。<br>
+* **最適化表示を設定**　　<u>( サブディビジョンサーフェスが設定されたオブジェクトを選択時のみ )</u><br>
+    選択された各オブジェクトのサブディビジョンサーフェスモディファイアの、最適化表示を設定します。<br>
     　<br>
 
-* **選択オブジェクトのサブサーフを削除**　　<u>( のみ )</u><br>
-    選択したオブジェクトのサブサーフモディファイアを削除します。<br>
+
+#### アーマチュアのメニュー
+
+* **「体積を維持」を設定**　　<u>( アーマチュアが設定されたオブジェクトを選択時のみ )</u><br>
+    選択された各オブジェクトのアーマチュアモディファイアの、「体積を維持」を設定します。<br>
     　<br>
 
-* **選択オブジェクトにサブサーフを追加**　　<u>( のみ )</u><br>
-    選択したオブジェクトにサブサーフモディファイアを追加します。<br>
+
+#### ブーリアンのメニュー
+
+* **ブーリアンを追加**　　<u>( 2つ以上のオブジェクトを選択時のみ )</u><br>
+    アクティブオブジェクトに対し、他の選択オブジェクトそれぞれを対象にしたブーリアンモディファイアを追加します。<br>
     　<br>
 
-* **アーマチュアの「体積を維持」をまとめて設定**　　<u>( のみ )</u><br>
-    選択したオブジェクトのアーマチュアモディファイアの「体積を維持」をまとめてオン/オフします。<br>
+* **ブーリアンを追加 + 適用**　　<u>( 2つ以上のオブジェクトを選択時のみ )</u><br>
+    アクティブオブジェクトに対し、他の選択オブジェクトそれぞれを対象にしたブーリアンモディファイアを追加し、適用します。<br>
     　<br>
 
-* **クイックカーブ変形**　　<u>( のみ )</u><br>
-    すばやくカーブモディファイアを適用します。<br>
+
+#### カーブのメニュー
+
+* **カーブを追加**　　<u>( メッシュオブジェクトとカーブオブジェクトを選択時のみ )</u><br>
+    アクティブなオブジェクトに対し、選択されたカーブオブジェクトを対象にしたカーブモディファイアを追加します。<br>
     　<br>
 
-* **クイック配列複製+カーブ変形**　　<u>( のみ )</u><br>
-    すばやく配列複製モディファイアとカーブモディファイアを適用します。<br>
+* **配列複製とカーブを追加**　　<u>( メッシュオブジェクトとカーブオブジェクトを選択時のみ )</u><br>
+    アクティブなオブジェクトに対して配列複製モディファイアを追加し、さらに選択されたカーブオブジェクトを対象にしたカーブモディファイアを追加します。<br>
     　<br>
 
 
