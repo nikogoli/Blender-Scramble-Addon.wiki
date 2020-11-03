@@ -57,7 +57,7 @@
     　<br>
 
 * **Match number of subdivisions in viewport and rendering**&emsp;&emsp;<u>(when objects with Subdivision Surface modifier are selected)</u><br>
-    Match number of subdivisions in viewport to that during rendering, or vice verse, in each selected objects.<br>
+    Match display states in viewport of all the selected objects' modifiers to the states during rendering, or vice verse.<br>
     　<br>
 
 * **Set Optimization**&emsp;&emsp;<u>(when objects with Subdivision Surface modifier are selected)</u><br>
@@ -118,7 +118,7 @@
     　<br>
 
 * **全て適用**　　<br>
-    選択された各オブジェクトにおいて、全てのモディファイアを適用しま。<br>
+    選択された各オブジェクトにおいて、全てのモディファイアを適用します。<br>
     　<br>
 
 * **全て削除**　　<br>
