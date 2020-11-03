@@ -39,9 +39,10 @@
 * **Apply Modifiers and Join Objects**<br>
     Apply all the selected objects' modifiers, and join them into the active object.<br>
     　<br>
+    　<br>
 
 
-#### Subdivision Surface Menu
+#### ◇Subdivision Surface Menu
 
 * **Add Subdivision Surface**<br>
     Add Subdivision Surface modifiers to the selected objects.<br>
@@ -62,16 +63,17 @@
 * **Set Optimization**&emsp;&emsp;<u>(when objects with Subdivision Surface modifier are selected)</u><br>
     Set 'Optimal Display' property of the selected objects' Subdivision Surface modifiers.<br>
     　<br>
+    　<br>
 
-
-#### Armature Menu
+#### ◇Armature Menu
 
 * **Set 'Preserve Volume' property**&emsp;&emsp;<u>(when objects with Armature modifier are selected)</u><br>
     Set 'Preserve Volume' property of the selected objects' Armature modifiers.<br>
     　<br>
+    　<br>
 
 
-#### Boolean Menu
+#### ◇Boolean Menu
 
 * **Add Boolean**&emsp;&emsp;<u>(when two or more objects are selected)</u><br>
     Add to the active object Boolean modifiers that refer to each of the other selected objects.<br>
@@ -80,9 +82,10 @@
 * **Add and Apply Boolean**&emsp;&emsp;<u>(when two or more objects are selected)</u><br>
     Add and apply to the active object Boolean modifiers that refer to each of the other selected objects.<br>
     　<br>
+    　<br>
 
 
-#### Curve Menu
+#### ◇Curve Menu
 
 * **Add Curve**&emsp;&emsp;<u>(when mesh and curve objects are selected)</u><br>
     Add to the active object Curve modifier that refers to the selected curve object.<br>
@@ -107,7 +110,8 @@
 
 </details>
 
-#### タブ内のボタン
+#### ◇タブ内のボタン
+---------------------------------------
 
 * **全てリネーム**　　<br>
     選択された各オブジェクトにおいて、全てのモディファイア名をモディファイアの参照先オブジェクト名にリネームします。<br>
@@ -133,12 +137,14 @@
     選択された各オブジェクトの全てのモディファイアにおいて、ビューとレンダリングにおける表示状態をどちらかの状態に一致させます。<br>
     　<br>
 
-* **モディファイア適用 + オブジェクト統合**　　<u>( 2つ以上のオブジェクトを選択時のみ )<br>
+* **モディファイア適用 + オブジェクト統合**　　<u>( 2つ以上のオブジェクトを選択時のみ )</u><br>
     選択された各オブジェクトにおいて全てのモディファイアを適用し、アクティブなオブジェクトに統合します。<br>
+    　<br>
     　<br>
 
 
-#### サブディビジョンサーフェスのメニュー
+#### ◇サブディビジョンサーフェスのメニュー
+---------------------------------------
 
 * **サブディビジョンサーフェスを追加**　　<br>
     選択された各オブジェクトにサブディビジョンサーフェスモディファイアを追加します。<br>
@@ -159,16 +165,21 @@
 * **最適化表示を設定**　　<u>( サブディビジョンサーフェスが設定されたオブジェクトを選択時のみ )</u><br>
     選択された各オブジェクトのサブディビジョンサーフェスモディファイアの、最適化表示を設定します。<br>
     　<br>
+    　<br>
 
 
-#### アーマチュアのメニュー
+#### ◇アーマチュアのメニュー
+---------------------------------------
+
 
 * **「体積を維持」を設定**　　<u>( アーマチュアが設定されたオブジェクトを選択時のみ )</u><br>
     選択された各オブジェクトのアーマチュアモディファイアの、「体積を維持」を設定します。<br>
     　<br>
+    　<br>
 
 
-#### ブーリアンのメニュー
+#### ◇ブーリアンのメニュー
+---------------------------------------
 
 * **ブーリアンを追加**　　<u>( 2つ以上のオブジェクトを選択時のみ )</u><br>
     アクティブオブジェクトに対し、他の選択オブジェクトそれぞれを対象にしたブーリアンモディファイアを追加します。<br>
@@ -177,9 +188,10 @@
 * **ブーリアンを追加 + 適用**　　<u>( 2つ以上のオブジェクトを選択時のみ )</u><br>
     アクティブオブジェクトに対し、他の選択オブジェクトそれぞれを対象にしたブーリアンモディファイアを追加し、適用します。<br>
     　<br>
+    　<br>
 
 
-#### カーブのメニュー
+#### ◇カーブのメニュー
 
 * **カーブを追加**　　<u>( メッシュオブジェクトとカーブオブジェクトを選択時のみ )</u><br>
     アクティブなオブジェクトに対し、選択されたカーブオブジェクトを対象にしたカーブモディファイアを追加します。<br>
