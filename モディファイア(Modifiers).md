@@ -6,11 +6,13 @@
 
 <details><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_menu_EG.png)
 
 </details>
 
 #### Buttons at the tab
+
+---------------------------------------
 
 * **Rename All**<br>
     Set the names of all the selected objects' modifiers to the names of their target objects.<br>
@@ -44,6 +46,14 @@
 
 #### ◇Subdivision Surface Menu
 
+---------------------------------------
+
+<details><summary>Sub menus (image)</summary>
+
+![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_subsurf_EG.png)
+
+</details>
+
 * **Add Subdivision Surface**<br>
     Add Subdivision Surface modifiers to the selected objects.<br>
     　<br>
@@ -67,6 +77,14 @@
 
 #### ◇Armature Menu
 
+---------------------------------------
+
+<details><summary>Sub menus (image)</summary>
+
+![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_armature_EG.png)
+
+</details>
+
 * **Set 'Preserve Volume' property**&emsp;&emsp;<u>(when objects with Armature modifier are selected)</u><br>
     Set 'Preserve Volume' property of the selected objects' Armature modifiers.<br>
     　<br>
@@ -74,6 +92,8 @@
 
 
 #### ◇Boolean Menu
+
+---------------------------------------
 
 * **Add Boolean**&emsp;&emsp;<u>(when two or more objects are selected)</u><br>
     Add to the active object Boolean modifiers that refer to each of the other selected objects.<br>
@@ -86,6 +106,8 @@
 
 
 #### ◇Curve Menu
+
+---------------------------------------
 
 * **Add Curve**&emsp;&emsp;<u>(when mesh and curve objects are selected)</u><br>
     Add to the active object Curve modifier that refers to the selected curve object.<br>
@@ -106,7 +128,7 @@
 
 <details><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_menu.png)
 
 </details>
 
@@ -146,6 +168,12 @@
 #### ◇サブディビジョンサーフェスのメニュー
 ---------------------------------------
 
+<details><summary>サブメニュー(画像)</summary>
+
+![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_subsurf.png)
+
+</details>
+
 * **サブディビジョンサーフェスを追加**　　<br>
     選択された各オブジェクトにサブディビジョンサーフェスモディファイアを追加します。<br>
     　<br>
@@ -171,6 +199,11 @@
 #### ◇アーマチュアのメニュー
 ---------------------------------------
 
+<details><summary>サブメニュー(画像)</summary>
+
+![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_armature.png)
+
+</details>
 
 * **「体積を維持」を設定**　　<u>( アーマチュアが設定されたオブジェクトを選択時のみ )</u><br>
     選択された各オブジェクトのアーマチュアモディファイアの、「体積を維持」を設定します。<br>
