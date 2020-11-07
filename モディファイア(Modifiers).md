@@ -11,7 +11,6 @@
 </details>
 
 #### Buttons at the tab
-
 ---------------------------------------
 
 * **Rename All**<br>
@@ -45,7 +44,6 @@
 
 
 #### ◇Subdivision Surface Menu
-
 ---------------------------------------
 
 <details><summary>Sub menus (image)</summary>
@@ -76,7 +74,6 @@
     　<br>
 
 #### ◇Armature Menu
-
 ---------------------------------------
 
 <details><summary>Sub menus (image)</summary>
@@ -92,7 +89,6 @@
 
 
 #### ◇Boolean Menu
-
 ---------------------------------------
 
 * **Add Boolean**&emsp;&emsp;<u>(when two or more objects are selected)</u><br>
@@ -106,7 +102,6 @@
 
 
 #### ◇Curve Menu
-
 ---------------------------------------
 
 * **Add Curve**&emsp;&emsp;<u>(when mesh and curve objects are selected)</u><br>
@@ -225,6 +220,7 @@
 
 
 #### ◇カーブのメニュー
+---------------------------------------
 
 * **カーブを追加**　　<u>( メッシュオブジェクトとカーブオブジェクトを選択時のみ )</u><br>
     アクティブなオブジェクトに対し、選択されたカーブオブジェクトを対象にしたカーブモディファイアを追加します。<br>
