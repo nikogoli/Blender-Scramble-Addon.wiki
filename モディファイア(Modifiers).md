@@ -33,7 +33,7 @@
     Toggle all modifier panels' expansion-states of the active object.<br>
     　<br>
 
-* **Match Display State**><br>
+* **Match Display State**<br>
     Match display states in viewport of all the selected objects' modifiers to the states during rendering, or vice verse.<br>
     　<br>
 
