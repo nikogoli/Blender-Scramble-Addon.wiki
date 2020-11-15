@@ -14,12 +14,12 @@
 
 </details>
 
-* **Pose Library Sort**&emsp;&emsp;<u>(when )</u><br>
-    Sorts by posing for an active pose library.<br>
+* **Move Pose**&emsp;&emsp;<u>(when two or more poses exist)</u><br>
+    Move the pose up or down in the active Pose Library.<br>
     　<br>
 
-* **To top/bottom pose of library**&emsp;&emsp;<u>(when )</u><br>
-    Active pose of pose library moves to top/bottom.<br>
+* **Move Pose to Top / Bottom**&emsp;&emsp;<u>(when two or more poses exist)</u><br>
+    Move the pose to top or bottom of the active Pose Library.<br>
     　<br>
 
 
@@ -32,8 +32,12 @@
 
 </details>
 
-* **View all bone layer**&emsp;&emsp;<u>(when )</u><br>
-    All bone layer and then displays the.<br>
+* **Show All Layers**<br>
+    Show all bone layers.<br>
+    　<br>
+
+* **Show for Bone Group**&emsp;&emsp;<u>(when one or more bone groups exist)</u><br>
+    Show layers containing the selected pose group.<br>
     　<br>
 
 
@@ -52,7 +56,7 @@
     　<br>
 
 * **Show only bone in the bones group**<br>
-    Show only the bones in the active Bone Group and hide other bones, or hide only the bones' in the group and show others.<br>
+    Show or hide ONLY the bones in the active Bone Group.<br>
     　<br>
 
 </div></details>
@@ -69,12 +73,12 @@
 
 </details>
 
-* **ポーズライブラリを並び替え**　　<u>( のみ )</u><br>
-    アクティブなポーズライブラリのポーズを並び替えます。<br>
+* **ポーズライブラリのポーズを移動**　　<u>( 2つ以上のポーズがある場合のみ )</u><br>
+    アクティブなポーズライブラリのポーズを上下に移動します。<br>
     　<br>
 
-* **ポーズライブラリのポーズを最上部/最下部へ**　　<u>( のみ )</u><br>
-    アクティブなポーズライブラリのポーズを最上部、もしくは最下部へ移動させます。<br>
+* **ポーズライブラリのポーズを最上部 / 最下部へ**　　<u>( 2つ以上のポーズがある場合のみ )</u><br>
+    アクティブなポーズライブラリのポーズを一番上、もしくは一番下へ移動させます。<br>
     　<br>
 
 
@@ -87,8 +91,12 @@
 
 </details>
 
-* **全ボーンレイヤーを表示**　　<u>( のみ )</u><br>
-    全てのボーンレイヤーをオンにして表示します。<br>
+* **全ボーンレイヤーを表示**　　<br>
+    全てのボーンレイヤーを表示します。<br>
+    　<br>
+
+* **ボーングループごとに表示**　　<u>( ボーングループがある場合のみ )</u><br>
+    選択されたボーングループを含むレイヤーを表示する。<br>
     　<br>
 
 
@@ -102,12 +110,12 @@
 
 </details>
 
-* **このボーングループのボーンを表示**<br>
+* **このボーングループのボーンを表示**　　<u>( ボーングループがある場合のみ )</u><br>
     アクティブなボーングループのボーンを表示、もしくは隠します。<br>
     　<br>
 
-* **このボーングループのボーンのみ表示**<br>
-    アクティブなボーングループのボーンのみを表示しそれ以外を隠す、もしくはアクティブなグループのボーンのみを隠しそれ以外を表示します。<br>
+* **このボーングループのボーンのみ表示**　　<u>( ボーングループがある場合のみ )</u><br>
+    アクティブなボーングループのボーンのみを表示、もしくはそれらのボーンのみを隠します。<br>
     　<br>
 
 </div></details>
