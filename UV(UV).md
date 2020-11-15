@@ -10,25 +10,22 @@
 
 </details>
 
-* **Altogether Rename UV**&emsp;&emsp;<u>(when )</u><br>
-    Renames selected objects within designated UV together.<br>
+* **Move UV**&emsp;&emsp;<u>(when two or more UV Maps exist)</u><br>
+    Move the UV up or down of the active object.<br>
     　<br>
 
-* **Delete UVs specify name**&emsp;&emsp;<u>(when )</u><br>
-    Removes selection from UV same name as specified.<br>
+* **Remove Unselected UV**&emsp;&emsp;<u>(when UV Map exists)</u><br>
+    Remove the unselected UV Maps of the active object.<br>
     　<br>
 
-* **Rename UV**&emsp;&emsp;<u>(when )</u><br>
-    Renames active UV (UV texture also changes accordingly.<br>
+* **Rename specific UVs Together**&emsp;&emsp;<u>(when two or more objects are selected)</u><br>
+    Rename the selected objects' UV Maps with specific name to the designated one.<br>
     　<br>
 
-* **Remove Unused UV**&emsp;&emsp;<u>(when )</u><br>
-    Active object material (UV is used in other parts disappear delete unused UV coordinates to all.<br>
+* **Delete specific UVs together**&emsp;&emsp;<u>(when two or more objects are selected)</u><br>
+    Removes the selected objects' UV Maps with specific name.<br>
     　<br>
 
-* **Move UV**&emsp;&emsp;<u>(when )</u><br>
-    Sorts, by moving active object's UV.<br>
-    　<br>
 
 </div></details>
 
@@ -45,24 +42,20 @@
 
 </details>
 
-* **まとめてUVをリネーム**　　<u>( のみ )</u><br>
-    選択オブジェクト内の指定UVをまとめて改名します。<br>
+* **UVを移動**　　<u>( 2つ以上のUVがある場合のみ )</u><br>
+    アクティブなオブジェクトのUVを上下に移動します。<br>
     　<br>
 
-* **まとめて指定名のUVを削除**　　<u>( のみ )</u><br>
-    指定した名前と同じ名のUVを、選択オブジェクトから削除します。<br>
+* **非選択なUVを削除**　　<u>( UVがある場合のみ )</u><br>
+    アクティブなオブジェクトのUVのうち、選択されていないものを削除します。<br>
     　<br>
 
-* **UV名を変更**　　<u>( のみ )</u><br>
-    アクティブなUVの名前を変更します(テクスチャのUV指定もそれに伴って変更します)。<br>
+* **特定の名前のUVをまとめてリネーム**　　<u>( 2つ以上のオブジェクトを選択時のみ )</u><br>
+    選択された各オブジェクトにおいて、特定の名前のUVを指定した名前に変更します。<br>
     　<br>
 
-* **未使用のUVを削除**　　<u>( のみ )</u><br>
-    アクティブなオブジェクトのマテリアルで未使用なUVを全削除します(他の部分に使われているUVは消してしまいます)。<br>
-    　<br>
-
-* **UVを移動**　　<u>( のみ )</u><br>
-    アクティブなオブジェクトのUVを移動して並び替えます。<br>
+* **特定の名前のUVをまとめて削除**　　<u>( 2つ以上のオブジェクトを選択時のみ )</u><br>
+    選択された各オブジェクトにおいて、特定の名前のUVを削除します。<br>
     　<br>
 
 
