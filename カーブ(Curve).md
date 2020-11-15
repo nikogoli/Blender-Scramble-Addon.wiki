@@ -1,6 +1,20 @@
 <details><summary><strong>English</strong></summary><div>
 
 
+### ◆ "Properties" Area > "Curve" Tab > "Shape" Panel
+---------------------------------------
+
+<details><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve_shape_EG.png)
+
+</details>
+
+* **Copy Shape Settings**&emsp;&emsp;<u>(when two or more curves are selected)</u><br>
+    Copy active curve's shape settings to other selected curves.<br>
+    　<br>
+
+
 ### ◆ "Properties" Area > "Curve" Tab > "Geometry" Panel
 ---------------------------------------
 
@@ -44,6 +58,20 @@
 
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「プロパティ」エリア > 「カーブデータ」タブ > 「シェイプ」パネル
+---------------------------------------
+
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve_shape.png)
+
+</details>
+
+* **シェイプ設定をコピー**　　<u>( 2つ以上のカーブを選択時のみ )</u><br>
+    アクティブなカーブのシェイプ設定を、他の選択カーブにコピーします。<br>
+    　<br>
 
 
 ### ◆ 「プロパティ」エリア > 「カーブデータ」タブ > 「ジオメトリ」パネル
