@@ -34,7 +34,7 @@
 
 * **Show for Bone Group**&emsp;&emsp;<u>(when one or more bone groups exist)</u><br>
     Show layers containing the selected pose group.<br>
-    by Shift + clicking, the number of selected bone groups can be changed.<br>
+    By Shift + clicking, the number of selected bone groups can be changed.<br>
     　<br>
 
 * **Show All Layers**<br>
