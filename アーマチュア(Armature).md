@@ -1,4 +1,4 @@
-<details><summary><strong>「プロパティ」エリア　　"Property" Area</strong></summary><div>
+<details><summary>#### 「プロパティ」エリア　　"Property" Area</summary><div>
 <details><summary><strong>English</strong></summary><div>
 
 
@@ -109,6 +109,10 @@
 
 </div></details>
 </div></details>
+
+---------------------------------------
+
+---------------------------------------
 
 <details><summary><strong>「3Dビュー」エリア　　"3D View" Area</strong></summary><div>
 <details><summary><strong>English</strong></summary><div>
