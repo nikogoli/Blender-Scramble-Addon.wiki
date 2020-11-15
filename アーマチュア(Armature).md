@@ -32,13 +32,13 @@
 
 </details>
 
-* **Show All Layers**<br>
-    Show all bone layers.<br>
-    　<br>
-
 * **Show for Bone Group**&emsp;&emsp;<u>(when one or more bone groups exist)</u><br>
     Show layers containing the selected pose group.<br>
     by Shift + clicking, the number of selected bone groups can be changed.<br>
+    　<br>
+
+* **Show All Layers**<br>
+    Show all bone layers.<br>
     　<br>
 
 
@@ -92,13 +92,13 @@
 
 </details>
 
-* **全ボーンレイヤーを表示**　　<br>
-    全てのボーンレイヤーを表示します。<br>
-    　<br>
-
 * **ボーングループごとに表示**　　<u>( ボーングループがある場合のみ )</u><br>
     選択されたボーングループを含むレイヤーを表示します。<br>
     shift + クリックによって、表示するボーングループの数を変更できます。<br>
+    　<br>
+
+* **全ボーンレイヤーを表示**　　<br>
+    全てのボーンレイヤーを表示します。<br>
     　<br>
 
 
