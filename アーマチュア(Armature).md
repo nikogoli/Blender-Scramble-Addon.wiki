@@ -10,7 +10,7 @@
 
 <details><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_library_EG.png)
 
 </details>
 
@@ -28,7 +28,7 @@
 
 <details><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_layer_EG.png)
 
 </details>
 
@@ -38,6 +38,7 @@
 
 * **Show for Bone Group**&emsp;&emsp;<u>(when one or more bone groups exist)</u><br>
     Show layers containing the selected pose group.<br>
+    by Shift + clicking, the number of selected bone groups can be changed.<br>
     　<br>
 
 
@@ -69,7 +70,7 @@
 
 <details><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_library.png)
 
 </details>
 
@@ -87,7 +88,7 @@
 
 <details><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_layer.png)
 
 </details>
 
@@ -96,7 +97,8 @@
     　<br>
 
 * **ボーングループごとに表示**　　<u>( ボーングループがある場合のみ )</u><br>
-    選択されたボーングループを含むレイヤーを表示する。<br>
+    選択されたボーングループを含むレイヤーを表示します。<br>
+    shift + クリックによって、表示するボーングループの数を変更できます。<br>
     　<br>
 
 
