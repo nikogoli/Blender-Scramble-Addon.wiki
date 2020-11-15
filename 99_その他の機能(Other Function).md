@@ -1,22 +1,6 @@
 <details><summary><strong>English</strong></summary><div>
 
 
-
-
-### ◆ "Properties" Area > "Armature" Tab > "Shape" Panel
----------------------------------------
-
-<details><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Copy Shape Settings**&emsp;&emsp;<u>(when )</u><br>
-    Copy selected curve other active curve shape settings.<br>
-    　<br>
-
-
 ### ◆ "Properties" Area > "Object" Tab > "Transform" Panel
 ---------------------------------------
 
@@ -307,20 +291,6 @@
 
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
-
-
-### ◆ 「プロパティ」エリア > 「カーブデータ」タブ > 「シェイプ」パネル
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **シェイプ設定をコピー**　　<u>( のみ )</u><br>
-    アクティブなカーブのシェイプ設定を、他の選択カーブにコピーします。<br>
-    　<br>
 
 
 ### ◆ 「プロパティ」エリア > 「オブジェクト」タブ > 「トランスフォーム」パネル
