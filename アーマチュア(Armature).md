@@ -1,6 +1,39 @@
 <details><summary><strong>「プロパティ」エリア　　"Property" Area</strong></summary><div>
 <details><summary><strong>English</strong></summary><div>
 
+
+### ◆ "Properties" Area > "Armature" Tab > "Pose Library" Panel
+---------------------------------------
+
+<details><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Pose Library Sort**&emsp;&emsp;<u>(when )</u><br>
+    Sorts by posing for an active pose library.<br>
+    　<br>
+
+* **To top/bottom pose of library**&emsp;&emsp;<u>(when )</u><br>
+    Active pose of pose library moves to top/bottom.<br>
+    　<br>
+
+
+### ◆ "Properties" Area > "Armature" Tab > "Skeleton" Panel
+---------------------------------------
+
+<details><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **View all bone layer**&emsp;&emsp;<u>(when )</u><br>
+    All bone layer and then displays the.<br>
+    　<br>
+
+
 ### ◆"Properties" Area > "Armature" Tab > "Bone Groups" Panel
 
 ---------------------------------------
@@ -21,7 +54,40 @@
 
 </div></details>
 
-<details><summary><strong>日本語</strong></summary><div>
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「プロパティ」エリア > 「アーマチュアデータ」タブ > 「ポーズライブラリ」パネル
+---------------------------------------
+
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **ポーズライブラリを並び替え**　　<u>( のみ )</u><br>
+    アクティブなポーズライブラリのポーズを並び替えます。<br>
+    　<br>
+
+* **ポーズライブラリのポーズを最上部/最下部へ**　　<u>( のみ )</u><br>
+    アクティブなポーズライブラリのポーズを最上部、もしくは最下部へ移動させます。<br>
+    　<br>
+
+
+### ◆ 「プロパティ」エリア > 「アーマチュアデータ」タブ > 「スケルトン」パネル
+---------------------------------------
+
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **全ボーンレイヤーを表示**　　<u>( のみ )</u><br>
+    全てのボーンレイヤーをオンにして表示します。<br>
+    　<br>
+
 
 ### ◆「プロパティ」エリア > 「アーマチュアデータ」タブ > 「ボーングループ」パネル
 
@@ -118,71 +184,70 @@
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
 
-    ### ◆ 「3Dビュー」エリア > 「アーマチュア編集」モード > 「W」キー
-    ---------------------------------------
+### ◆ 「3Dビュー」エリア > 「アーマチュア編集」モード > 「W」キー
+---------------------------------------
 
-    <details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
 
-    </details>
+</details>
 
-    * **選択ボーンをミラーリング**　　<u>( のみ )</u><br>
-        選択中のボーンを任意の軸でミラーリングします。<br>
-        　<br>
+* **選択ボーンをミラーリング**　　<u>( のみ )</u><br>
+    選択中のボーンを任意の軸でミラーリングします。<br>
+    　<br>
 
-    * **ボーン名をクリップボードにコピー**　　<u>( のみ )</u><br>
-        アクティブボーンの名前をクリップボードにコピーします。<br>
-        　<br>
+* **ボーン名をクリップボードにコピー**　　<u>( のみ )</u><br>
+    アクティブボーンの名前をクリップボードにコピーします。<br>
+    　<br>
 
-    * **ボーン名を正規表現で置換**　　<u>( のみ )</u><br>
-        (選択中の)ボーン名を正規表現に一致する部分で置換します。<br>
-        　<br>
+* **ボーン名を正規表現で置換**　　<u>( のみ )</u><br>
+    (選択中の)ボーン名を正規表現に一致する部分で置換します。<br>
+    　<br>
 
-    * **反対位置にあるボーンをリネーム**　　<u>( のみ )</u><br>
-        選択中ボーンのX軸反対側の位置にあるボーンを「○.R ○.L」のように対にします。<br>
-        　<br>
+* **反対位置にあるボーンをリネーム**　　<u>( のみ )</u><br>
+    選択中ボーンのX軸反対側の位置にあるボーンを「○.R ○.L」のように対にします。<br>
+    　<br>
 
-    * **ボーンを延長**　　<u>( のみ )</u><br>
-        選択ボーンの方向に新規ボーンを伸ばします。<br>
-        　<br>
-
-
-    ### ◆ 「3Dビュー」エリア > 「アーマチュア編集」モード > 「Shift + W」キー
-    ---------------------------------------
-
-    <details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-    </details>
-
-    * **ボーン名をまとめて設定**　　<u>( のみ )</u><br>
-        選択中のボーンの名前をまとめて設定します。<br>
-        　<br>
-
-    * **カーブボーンをまとめて設定**　　<u>( のみ )</u><br>
-        選択中のボーンのカーブボーン設定をします。<br>
-        　<br>
-
-    * **ロールをまとめて設定**　　<u>( のみ )</u><br>
-        選択中のボーンのロールを設定します。<br>
-        　<br>
+* **ボーンを延長**　　<u>( のみ )</u><br>
+    選択ボーンの方向に新規ボーンを伸ばします。<br>
+    　<br>
 
 
-    ### ◆ 「3Dビュー」エリア > 「アーマチュア編集」モード > 「アーマチュア」メニュー
-    ---------------------------------------
+### ◆ 「3Dビュー」エリア > 「アーマチュア編集」モード > 「Shift + W」キー
+---------------------------------------
 
-    <details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
 
-    </details>
+</details>
 
-    * **確認無しでボーンを削除**　　<u>( のみ )</u><br>
-        ボーンを確認無しで削除します。<br>
-        　<br>
+* **ボーン名をまとめて設定**　　<u>( のみ )</u><br>
+    選択中のボーンの名前をまとめて設定します。<br>
+    　<br>
 
+* **カーブボーンをまとめて設定**　　<u>( のみ )</u><br>
+    選択中のボーンのカーブボーン設定をします。<br>
+    　<br>
+
+* **ロールをまとめて設定**　　<u>( のみ )</u><br>
+    選択中のボーンのロールを設定します。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > 「アーマチュア編集」モード > 「アーマチュア」メニュー
+---------------------------------------
+
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **確認無しでボーンを削除**　　<u>( のみ )</u><br>
+    ボーンを確認無しで削除します。<br>
+    　<br>
 
 </div></details>
 </div></details>
