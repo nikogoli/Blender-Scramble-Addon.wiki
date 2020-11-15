@@ -5,7 +5,7 @@
 <details><summary><strong>English</strong></summary><div>
 
 
-### ◆ "Properties" Area > "Armature" Tab > "Pose Library" Panel
+### ◆ "Armature" Tab > "Pose Library" Panel
 ---------------------------------------
 
 <details><summary>Buttons' positions and sub menus (image)</summary>
@@ -23,7 +23,7 @@
     　<br>
 
 
-### ◆ "Properties" Area > "Armature" Tab > "Skeleton" Panel
+### ◆ "Armature" Tab > "Skeleton" Panel
 ---------------------------------------
 
 <details><summary>Buttons' positions and sub menus (image)</summary>
@@ -41,7 +41,7 @@
     　<br>
 
 
-### ◆"Properties" Area > "Armature" Tab > "Bone Groups" Panel
+### ◆ "Armature" Tab > "Bone Groups" Panel
 
 ---------------------------------------
 
@@ -64,7 +64,7 @@
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
 
-### ◆ 「プロパティ」エリア > 「アーマチュアデータ」タブ > 「ポーズライブラリ」パネル
+### ◆ 「アーマチュアデータ」タブ > 「ポーズライブラリ」パネル
 ---------------------------------------
 
 <details><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -82,7 +82,7 @@
     　<br>
 
 
-### ◆ 「プロパティ」エリア > 「アーマチュアデータ」タブ > 「スケルトン」パネル
+### ◆ 「アーマチュアデータ」タブ > 「スケルトン」パネル
 ---------------------------------------
 
 <details><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -100,7 +100,7 @@
     　<br>
 
 
-### ◆「プロパティ」エリア > 「アーマチュアデータ」タブ > 「ボーングループ」パネル
+### ◆ 「アーマチュアデータ」タブ > 「ボーングループ」パネル
 
 ---------------------------------------
 
