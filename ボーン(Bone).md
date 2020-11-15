@@ -107,31 +107,7 @@
     Copy active bone's lock of location / rotation / scale to other selected bones.<br>
     　<br>
 
-
-
-### ◆"Properties" Area > "Armature" Tab > "Bone Groups" Panel
-
----------------------------------------
-
-<details><summary>Buttons' positions (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/arma_group_EG.png)
-
-</details>
-
-* **Show bone in the bone group**<br>
-    Show or hide the bones in the active Bone Group.<br>
-    　<br>
-
-* **Show only bone in the bones group**<br>
-    Show only the bones in the active Bone Group and hide other bones, or hide only the bones' in the group and show others.<br>
-    　<br>
-
-
 </div></details>
-
-
-
 
 
 
@@ -247,25 +223,6 @@
 
 * **トランスフォームのロック設定をコピー**　　<u>( 2つ以上のボーンを選択時のみ )</u><br>
     アクティブなボーンの位置・回転・スケールのロック設定を、他の選択ボーンにコピーします<br>
-    　<br>
-
-
-### ◆「プロパティ」エリア > 「アーマチュアデータ」タブ > 「ボーングループ」パネル
-
----------------------------------------
-
-<details><summary>ボタンの位置(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/arma_group.png)
-
-</details>
-
-* **このボーングループのボーンを表示**<br>
-    アクティブなボーングループのボーンを表示、もしくは隠します。<br>
-    　<br>
-
-* **このボーングループのボーンのみ表示**<br>
-    アクティブなボーングループのボーンのみを表示しそれ以外を隠す、もしくはアクティブなグループのボーンのみを隠しそれ以外を表示します。<br>
     　<br>
 
 </div>
