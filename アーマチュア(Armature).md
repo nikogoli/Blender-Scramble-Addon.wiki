@@ -1,45 +1,141 @@
+<details><summary><strong>English</strong></summary><div>
 
-* **「3Dビュー」エリア > 「アーマチュア編集」モード > 「W」キー**
-* **―("3D View" Area > "Armature Editor" Mode > "W" Key)**
-    * **選択ボーンをミラーリング**
-    * **―(Select Bones Mirroring)**
-        * 選択中のボーンを任意の軸でミラーリングします
-        * ―(Mirrored at any axes selected bone)
-    * **ボーン名をクリップボードにコピー**
-    * **―(Bone name to Clipboard)**
-        * アクティブボーンの名前をクリップボードにコピーします
-        * ―(Copies Clipboard name of active bone)
-    * **ボーン名を正規表現で置換**
-    * **―(Replace bone names by regular expression)**
-        * (選択中の)ボーン名を正規表現に一致する部分で置換します
-        * ―(In bone name (of choice) to match regular expression replace)
-    * **反対位置にあるボーンをリネーム**
-    * **―(Rename bone symmetry position)**
-        * 選択中ボーンのX軸反対側の位置にあるボーンを「○.R ○.L」のように対にします
-        * ―(Bone is located opposite X axis selection in bone "1.R longs 1.L ' of so versus the)
-    * **ボーンを延長**
-    * **―(Extend Bone)**
-        * 選択ボーンの方向に新規ボーンを伸ばします
-        * ―(Stretch new bone in direction of selected bone)
 
-* **「3Dビュー」エリア > 「アーマチュア編集」モード > 「Shift + W」キー**
-* **―("3D View" Area > "Armature Editor" Mode > "Shift + W" Key)**
-    * **ボーン名をまとめて設定**
-    * **―(Set Bone Names)**
-        * 選択中のボーンの名前をまとめて設定します
-        * ―(name of selected bone sets together)
-    * **カーブボーンをまとめて設定**
-    * **―(Set Curve Bones)**
-        * 選択中のボーンのカーブボーン設定をします
-        * ―(Bones of selected curve born sets)
-    * **ロールをまとめて設定**
-    * **―(Set Rolls)**
-        * 選択中のボーンのロールを設定します
-        * ―(Set selected bone rolls)
+### ◆ "3D View" Area > "Armature Editor" Mode > "W" Key
+---------------------------------------
 
-* **「3Dビュー」エリア > 「アーマチュア編集」モード > 「アーマチュア」メニュー**
-* **―("3D View" Area > "Armature Editor" Mode > "Armature" Menu)**
-    * **確認無しでボーンを削除**
-    * **―(Delete bone without confirm)**
-        * ボーンを確認無しで削除します
-        * ―(Remove bones without confirm)
+<details><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Select Bones Mirroring**&emsp;&emsp;<u>(when )</u><br>
+    Mirrored at any axes selected bone.<br>
+    　<br>
+
+* **Bone name to Clipboard**&emsp;&emsp;<u>(when )</u><br>
+    Copies Clipboard name of active bone.<br>
+    　<br>
+
+* **Replace bone names by regular expression**&emsp;&emsp;<u>(when )</u><br>
+    In bone name (of choice to match regular expression replace.<br>
+    　<br>
+
+* **Rename bone symmetry position**&emsp;&emsp;<u>(when )</u><br>
+    Bone is located opposite X axis selection in bone "1.R longs 1.L ' of so versus the.<br>
+    　<br>
+
+* **Extend Bone**&emsp;&emsp;<u>(when )</u><br>
+    Stretch new bone in direction of selected bone.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "Armature Editor" Mode > "Shift + W" Key
+---------------------------------------
+
+<details><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Set Bone Names**&emsp;&emsp;<u>(when )</u><br>
+    name of selected bone sets together.<br>
+    　<br>
+
+* **Set Curve Bones**&emsp;&emsp;<u>(when )</u><br>
+    Bones of selected curve born sets.<br>
+    　<br>
+
+* **Set Rolls**&emsp;&emsp;<u>(when )</u><br>
+    Set selected bone rolls.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "Armature Editor" Mode > "Armature" Menu
+---------------------------------------
+
+<details><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Delete bone without confirm**&emsp;&emsp;<u>(when )</u><br>
+    Remove bones without confirm.<br>
+    　<br>
+
+</div></details>
+
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「3Dビュー」エリア > 「アーマチュア編集」モード > 「W」キー
+---------------------------------------
+
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **選択ボーンをミラーリング**　　<u>( のみ )</u><br>
+    選択中のボーンを任意の軸でミラーリングします。<br>
+    　<br>
+
+* **ボーン名をクリップボードにコピー**　　<u>( のみ )</u><br>
+    アクティブボーンの名前をクリップボードにコピーします。<br>
+    　<br>
+
+* **ボーン名を正規表現で置換**　　<u>( のみ )</u><br>
+    (選択中の)ボーン名を正規表現に一致する部分で置換します。<br>
+    　<br>
+
+* **反対位置にあるボーンをリネーム**　　<u>( のみ )</u><br>
+    選択中ボーンのX軸反対側の位置にあるボーンを「○.R ○.L」のように対にします。<br>
+    　<br>
+
+* **ボーンを延長**　　<u>( のみ )</u><br>
+    選択ボーンの方向に新規ボーンを伸ばします。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > 「アーマチュア編集」モード > 「Shift + W」キー
+---------------------------------------
+
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **ボーン名をまとめて設定**　　<u>( のみ )</u><br>
+    選択中のボーンの名前をまとめて設定します。<br>
+    　<br>
+
+* **カーブボーンをまとめて設定**　　<u>( のみ )</u><br>
+    選択中のボーンのカーブボーン設定をします。<br>
+    　<br>
+
+* **ロールをまとめて設定**　　<u>( のみ )</u><br>
+    選択中のボーンのロールを設定します。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > 「アーマチュア編集」モード > 「アーマチュア」メニュー
+---------------------------------------
+
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **確認無しでボーンを削除**　　<u>( のみ )</u><br>
+    ボーンを確認無しで削除します。<br>
+    　<br>
+
+
+</div></details>
