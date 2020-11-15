@@ -2,23 +2,6 @@
 
 
 
-### ◆ "Properties" Area > "Armature" Tab > "Pose Library" Panel
----------------------------------------
-
-<details><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Pose Library Sort**&emsp;&emsp;<u>(when )</u><br>
-    Sorts by posing for an active pose library.<br>
-    　<br>
-
-* **To top/bottom pose of library**&emsp;&emsp;<u>(when )</u><br>
-    Active pose of pose library moves to top/bottom.<br>
-    　<br>
-
 
 ### ◆ "Properties" Area > "Armature" Tab > "Shape" Panel
 ---------------------------------------
@@ -46,21 +29,6 @@
 * **Shape key name from object name**&emsp;&emsp;<u>(when )</u><br>
     Same as object name name of shape key.<br>
     　<br>
-
-
-### ◆ "Properties" Area > "Armature" Tab > "Skeleton" Panel
----------------------------------------
-
-<details><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **View all bone layer**&emsp;&emsp;<u>(when )</u><br>
-    All bone layer and then displays the.<br>
-    　<br>
-
 
 ### ◆ "Info" Area > "File" Menu > "External Data" Menu
 ---------------------------------------
@@ -341,25 +309,6 @@
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
 
-
-### ◆ 「プロパティ」エリア > 「アーマチュアデータ」タブ > 「ポーズライブラリ」パネル
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **ポーズライブラリを並び替え**　　<u>( のみ )</u><br>
-    アクティブなポーズライブラリのポーズを並び替えます。<br>
-    　<br>
-
-* **ポーズライブラリのポーズを最上部/最下部へ**　　<u>( のみ )</u><br>
-    アクティブなポーズライブラリのポーズを最上部、もしくは最下部へ移動させます。<br>
-    　<br>
-
-
 ### ◆ 「プロパティ」エリア > 「カーブデータ」タブ > 「シェイプ」パネル
 ---------------------------------------
 
@@ -385,20 +334,6 @@
 
 * **シェイプキー名をオブジェクト名に**　　<u>( のみ )</u><br>
     シェイプキーの名前をオブジェクト名と同じにします。<br>
-    　<br>
-
-
-### ◆ 「プロパティ」エリア > 「アーマチュアデータ」タブ > 「スケルトン」パネル
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **全ボーンレイヤーを表示**　　<u>( のみ )</u><br>
-    全てのボーンレイヤーをオンにして表示します。<br>
     　<br>
 
 
