@@ -10,16 +10,16 @@
 
 </details>
 
-* **Move Vertex Color**&emsp;&emsp;<u>(when )</u><br>
-    Move vertex color of active objects, sorts.<br>
+* **Move Vertex Color**&emsp;&emsp;<u>(when two or more vertex color layers exist)</u><br>
+    Move up or down the active vertex color layer.<br>
     　<br>
 
-* **Fill Vertex Color**&emsp;&emsp;<u>(when )</u><br>
-    Vertex color of active object with specified color fills.<br>
+* **Fill Vertex Color**&emsp;&emsp;<u>(when vertex color layer exists)</u><br>
+    Fill the active vertex color layer with the specified color.<br>
     　<br>
 
-* **Altogether add vertex colors**&emsp;&emsp;<u>(when )</u><br>
-    Specify color and name all selected mesh object, adds vertex color.<br>
+* **Add Vertex Colors Together**<br>
+    Add vertex colors with specified color and name to the selected objects.<br>
     　<br>
 
 </div></details>
@@ -37,16 +37,16 @@
 
 </details>
 
-* **頂点色を移動**　　<u>( のみ )</u><br>
-    アクティブなオブジェクトの頂点色を移動して並び替えます。<br>
+* **頂点カラーを移動**　　<u>( 2つ以上の頂点カラーレイヤーがある場合のみ )</u><br>
+    アクティブな頂点カラーレイヤーを上下に移動します。<br>
     　<br>
 
-* **頂点色を塗り潰す**　　<u>( のみ )</u><br>
-    アクティブなオブジェクトの頂点色を指定色で塗り潰します。<br>
+* **頂点カラーを塗り潰す**　　<u>( 頂点カラーレイヤーがある場合のみ )</u><br>
+    アクティブな頂点カラーレイヤーを指定色で塗り潰します。<br>
     　<br>
 
-* **頂点カラーを一括追加**　　<u>( のみ )</u><br>
-    選択中のメッシュオブジェクト全てに色と名前を指定して頂点カラーを追加します。<br>
+* **頂点カラーをまとめて追加**<br>
+    選択された各オブジェクトにおいて、色と名前を指定して頂点カラーを追加します。<br>
     　<br>
 
 
