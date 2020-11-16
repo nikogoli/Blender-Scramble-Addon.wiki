@@ -10,12 +10,12 @@
 
 </details>
 
-* **Delete KeyFrames (Non-Confirm**&emsp;&emsp;<u>(when )</u><br>
-    Delete without checking all selected keyframes.<br>
+* **Delete KeyFrames (without confirming)**<br>
+    Remove all selected keyframes without displaying the confirmation message.<br>
     　<br>
 
-* **Cleaning up all keyframes**&emsp;&emsp;<u>(when )</u><br>
-    Remove keyframe duplicates for all actions.<br>
+* **Delete Value-overlapping keyframes**<br>
+    表示状態の各オブジェクトのアクションにおいて、値が重複したキーフレームを削除します.<br>
     　<br>
 
 </div></details>
@@ -33,12 +33,12 @@
 
 </details>
 
-* **キーフレームを削除 (確認しない)**　　<u>( のみ )</u><br>
-    選択した全てのキーフレームを確認せずに削除します。<br>
+* **キーフレームを削除 (確認しない)**<br>
+    確認用のメーセージを表示せずに、選択した全てのキーフレームを削除します。<br>
     　<br>
 
-* **全キーフレームを大掃除**　　<u>( のみ )</u><br>
-    全てのアクションの重複したキーフレームを削除します。<br>
+* **値が重複するキーフレームを削除**<br>
+    表示状態の各オブジェクトのアクションにおいて、値が重複したキーフレームを削除します。<br>
     　<br>
 
 
