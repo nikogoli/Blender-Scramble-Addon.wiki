@@ -4,6 +4,8 @@
 ### ◆ "UV/Image Editor" Area > "Image" Menu
 ---------------------------------------
 
+<details ><div>
+
 <details><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
@@ -102,6 +104,7 @@
     Change size active image.<br>
     　<br>
 
+</div></details>
 
 ### ◆ "UV/Image Editor" Area > "Select" Menu
 ---------------------------------------
@@ -172,6 +175,8 @@
 
 ### ◆ 「UV/画像エディター」エリア > 「画像」メニュー
 ---------------------------------------
+
+<details><div>
 
 <details><summary>ボタンの位置とサブメニュー(画像)</summary>
 
@@ -271,6 +276,7 @@
     アクティブな画像のサイズを変更します。<br>
     　<br>
 
+</div></details>
 
 ### ◆ 「UV/画像エディター」エリア > 「選択」メニュー
 ---------------------------------------
