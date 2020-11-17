@@ -4,7 +4,7 @@
 ### ◆ "UV/Image Editor" Area > "Image" Menu
 ---------------------------------------
 
-<details ><div>
+<details ><summary>  </summary><div>
 
 <details><summary>Buttons' positions and sub menus (image)</summary>
 
@@ -176,7 +176,7 @@
 ### ◆ 「UV/画像エディター」エリア > 「画像」メニュー
 ---------------------------------------
 
-<details><div>
+<details><summary>  </summary><div>
 
 <details><summary>ボタンの位置とサブメニュー(画像)</summary>
 
