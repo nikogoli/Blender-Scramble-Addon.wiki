@@ -1,6 +1,6 @@
-
-* [「プロパティ」エリアの機能　/　Functions in "Property" Area](#property)
-* [「3Dビュー」エリアの機能　/　Functions in "3D View" Area](#3dview)
+> ページ内リンク
+> * [「プロパティ」エリアの機能　/　Functions in "Property" Area](#property)
+> * [「3Dビュー」エリアの機能　/　Functions in "3D View" Area](#3dview)
 
 <h2 id="property">「プロパティ」エリア　　"Property" Area</h2>
 
