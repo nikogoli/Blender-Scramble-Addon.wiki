@@ -1,9 +1,8 @@
-<details><summary>nikogoliが変更した暫定版のページ　　11/16 update</summary>
+<details><summary>nikogoliが変更した暫定版のページ　　11/18 update</summary>
 
 * **[UV(UV)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/UV(UV))**
 * **[アーマチュア(Armature)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%A2%E3%83%BC%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2(Armature))**
 * **[キーフレーム(Keyframe)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%AD%E3%83%BC%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0(Keyframe))**
-* **[ボーン(Bone)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%9C%E3%83%BC%E3%83%B3(Bone))**
 * **[カーブ(Curve)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/カーブ(Curve))**
 * **[頂点カラー(Vertex Colors)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E9%A0%82%E7%82%B9%E3%82%AB%E3%83%A9%E3%83%BC(Vertex-Colors))**
 </details>
