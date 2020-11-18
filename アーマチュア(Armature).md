@@ -2,8 +2,7 @@
 * [「プロパティ」エリアの機能　/　Functions in "Property" Area](#property)
 * [「3Dビュー」エリアの機能　/　Functions in "3D View" Area](#3dview)
 
-## 「プロパティ」エリア　　"Property" Area
-<div id="property"></div>
+<h2 id="property">「プロパティ」エリア　　"Property" Area</h2>
 
 <details><summary><strong>English</strong></summary><div>
 
@@ -129,8 +128,7 @@
 
 ---------------------------------------
 
-## 「3Dビュー」エリア　　"3D View" Area
-<div id="3dview"></div>
+<h2 id="3dview">「3Dビュー」エリア　　"3D View" Area</h2>
 
 <details><summary><strong>English</strong></summary><div>
 
