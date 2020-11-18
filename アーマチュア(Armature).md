@@ -1,10 +1,6 @@
-<div style="border: solid 1px">
-<ul>
-    <li>[「プロパティ」エリアの機能　/　Functions in "Property" Area](#property)</li>
-    <li>[「3Dビュー」エリアの機能　/　Functions in "3D View" Area](#3dview)</li>
-</ul>
-</div>
 
+* [「プロパティ」エリアの機能　/　Functions in "Property" Area](#property)
+* [「3Dビュー」エリアの機能　/　Functions in "3D View" Area](#3dview)
 
 ## 「プロパティ」エリア　　"Property" Area
 <div id="property"></div>
