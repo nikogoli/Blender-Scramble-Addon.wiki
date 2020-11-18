@@ -1,6 +1,13 @@
-<details><summary><strong>「プロパティ」エリア　　"Property" Area</strong></summary><div>
+<div style="border: solid 1px; padding: 20px;">
+<ul>
+    <li><a href="property"> 「プロパティ」エリアの機能　/　Functions in "Property" Area </a></li>
+    <li><a href="3dview"> 「3Dビュー」エリアの機能　/　Functions in "3D View" Area </a></li>
+</ul>
+</div>
 
----------------------------------------
+
+## 「プロパティ」エリア　　"Property" Area
+<a id="property"></a>
 
 <details><summary><strong>English</strong></summary><div>
 
@@ -121,83 +128,81 @@
     　<br>
 
 </div></details>
-</div></details>
 
 ---------------------------------------
 
 ---------------------------------------
 
-<details><summary><strong>「3Dビュー」エリア　　"3D View" Area</strong></summary><div>
-
----------------------------------------
+## 「3Dビュー」エリア　　"3D View" Area
+<a id="property"></a>
 
 <details><summary><strong>English</strong></summary><div>
 
 
-    ### ◆ "3D View" Area > "Armature Editor" Mode > "W" Key
-    ---------------------------------------
+### ◆ "3D View" Area > "Armature Editor" Mode > "W" Key
+---------------------------------------
 
-    <details><summary>Buttons' positions and sub menus (image)</summary>
+<details><summary>Buttons' positions and sub menus (image)</summary>
 
-    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
 
-    </details>
+</details>
 
-    * **Select Bones Mirroring**&emsp;&emsp;<u>(when )</u><br>
-        Mirrored at any axes selected bone.<br>
-        　<br>
+* **Select Bones Mirroring**&emsp;&emsp;<u>(when )</u><br>
+    Mirrored at any axes selected bone.<br>
+    　<br>
 
-    * **Bone name to Clipboard**&emsp;&emsp;<u>(when )</u><br>
-        Copies Clipboard name of active bone.<br>
-        　<br>
+* **Bone name to Clipboard**&emsp;&emsp;<u>(when )</u><br>
+    Copies Clipboard name of active bone.<br>
+    　<br>
 
-    * **Replace bone names by regular expression**&emsp;&emsp;<u>(when )</u><br>
-        In bone name (of choice to match regular expression replace.<br>
-        　<br>
+* **Replace bone names by regular expression**&emsp;&emsp;<u>(when )</u><br>
+    In bone name (of choice to match regular expression replace.<br>
+    　<br>
 
-    * **Rename bone symmetry position**&emsp;&emsp;<u>(when )</u><br>
-        Bone is located opposite X axis selection in bone "1.R longs 1.L ' of so versus the.<br>
-        　<br>
+* **Rename bone symmetry position**&emsp;&emsp;<u>(when )</u><br>
+    Bone is located opposite X axis selection in bone "1.R longs 1.L ' of so versus the.<br>
+    　<br>
 
-    * **Extend Bone**&emsp;&emsp;<u>(when )</u><br>
-        Stretch new bone in direction of selected bone.<br>
-        　<br>
-
-
-    ### ◆ "3D View" Area > "Armature Editor" Mode > "Shift + W" Key
-    ---------------------------------------
-
-    <details><summary>Buttons' positions and sub menus (image)</summary>
-
-    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-    </details>
-
-    * **Set Bone Names**&emsp;&emsp;<u>(when )</u><br>
-        name of selected bone sets together.<br>
-        　<br>
-
-    * **Set Curve Bones**&emsp;&emsp;<u>(when )</u><br>
-        Bones of selected curve born sets.<br>
-        　<br>
-
-    * **Set Rolls**&emsp;&emsp;<u>(when )</u><br>
-        Set selected bone rolls.<br>
-        　<br>
+* **Extend Bone**&emsp;&emsp;<u>(when )</u><br>
+    Stretch new bone in direction of selected bone.<br>
+    　<br>
 
 
-    ### ◆ "3D View" Area > "Armature Editor" Mode > "Armature" Menu
-    ---------------------------------------
+### ◆ "3D View" Area > "Armature Editor" Mode > "Shift + W" Key
+---------------------------------------
 
-    <details><summary>Buttons' positions and sub menus (image)</summary>
+<details><summary>Buttons' positions and sub menus (image)</summary>
 
-    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
 
-    </details>
+</details>
 
-    * **Delete bone without confirm**&emsp;&emsp;<u>(when )</u><br>
-        Remove bones without confirm.<br>
-        　<br>
+* **Set Bone Names**&emsp;&emsp;<u>(when )</u><br>
+    name of selected bone sets together.<br>
+    　<br>
+
+* **Set Curve Bones**&emsp;&emsp;<u>(when )</u><br>
+    Bones of selected curve born sets.<br>
+    　<br>
+
+* **Set Rolls**&emsp;&emsp;<u>(when )</u><br>
+    Set selected bone rolls.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "Armature Editor" Mode > "Armature" Menu
+---------------------------------------
+
+<details><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Delete bone without confirm**&emsp;&emsp;<u>(when )</u><br>
+    Remove bones without confirm.<br>
+    　<br>
 
 </div></details>
 
