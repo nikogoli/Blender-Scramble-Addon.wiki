@@ -1,12 +1,13 @@
 <div style="border: solid 1px">
 <ul>
-    <li>[「プロパティ」エリアの機能　/　Functions in "Property" Area](#「プロパティ」エリア　　"Property" Area)</li>
-    <li>[「3Dビュー」エリアの機能　/　Functions in "3D View" Area](#「3Dビュー」エリア　　"3D View" Area)</li>
+    <li>[「プロパティ」エリアの機能　/　Functions in "Property" Area](#property)</li>
+    <li>[「3Dビュー」エリアの機能　/　Functions in "3D View" Area](#3dview)</li>
 </ul>
 </div>
 
 
 ## 「プロパティ」エリア　　"Property" Area
+<div id="property"></div>
 
 <details><summary><strong>English</strong></summary><div>
 
@@ -133,9 +134,9 @@
 ---------------------------------------
 
 ## 「3Dビュー」エリア　　"3D View" Area
+<div id="3dview"></div>
 
 <details><summary><strong>English</strong></summary><div>
-
 
 ### ◆ "3D View" Area > "Armature Editor" Mode > "W" Key
 ---------------------------------------
