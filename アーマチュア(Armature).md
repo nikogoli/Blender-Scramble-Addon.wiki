@@ -1,7 +1,7 @@
-<div style="border: solid 1px; padding: 20px;">
+<div style="border: solid 1px">
 <ul>
-    <li><a href="property"> 「プロパティ」エリアの機能　/　Functions in "Property" Area </a></li>
-    <li><a href="3dview"> 「3Dビュー」エリアの機能　/　Functions in "3D View" Area </a></li>
+    <li><a href="#property"> 「プロパティ」エリアの機能　/　Functions in "Property" Area </a></li>
+    <li><a href="#3dview"> 「3Dビュー」エリアの機能　/　Functions in "3D View" Area </a></li>
 </ul>
 </div>
 
