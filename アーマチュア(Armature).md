@@ -7,7 +7,7 @@
 
 
 ## 「プロパティ」エリア　　"Property" Area
-<a id="property"></a>
+<div id="property"></div>
 
 <details><summary><strong>English</strong></summary><div>
 
@@ -134,7 +134,7 @@
 ---------------------------------------
 
 ## 「3Dビュー」エリア　　"3D View" Area
-<a id="property"></a>
+<div id="property"></div>
 
 <details><summary><strong>English</strong></summary><div>
 
