@@ -1,15 +1,15 @@
 > ページ内リンク　(Internal Links)
-> * [「画像」メニューの機能　/　Functions in "Image" Menu](#image)
-> * [「選択」メニューの機能　/　Functions in "Select" Menu](#select)
-> * [「UV」メニューの機能　/　Functions in "UV" Menu](#UV)
-> * [「ビュー」メニューの機能　/　Functions in "View" Menu](#view)
+> * [画像エディターの「画像」メニューの機能　/　Functions in "Image" Menu at Image Editor](#image)
+> * [UVエディターの「選択」メニューの機能　/　Functions in "Select" Menu at UV Editor](#select)
+> * [UVエディターの「UV」メニューの機能　/　Functions in "UV" Menu at UV Editor](#UV)
+> * [UV/画像エディターの「ビュー」メニューの機能　/　Functions in "View" Menu at UV/Image Editor](#view)
 > 　　
 
-<h2 id="image">「画像」メニュー　　"Image" Menu</h2>
+<h2 id="image">画像エディターの「画像」メニュー　　"Image" Menu at Image Editor</h2>
 
 <details><summary><strong>English</strong></summary><div>
 
-### ◆ "UV/Image Editor" Area > "Image" Menu
+### ◆ "Image Editor" Area > "Image" Menu
 ---------------------------------------
 
 <details><summary>Buttons' positions(image)</summary>
@@ -122,7 +122,7 @@
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
-### ◆ 「UV/画像エディター」エリア > 「画像」メニュー
+### ◆ 「画像エディター」エリア > 「画像」メニュー
 ---------------------------------------
 
 <details><summary>ボタンの位置(画像)</summary>
@@ -235,11 +235,11 @@
 
 ---------------------------------------
 
-<h2 id="select">「選択」メニュー　　"Select" Menu</h2>
+<h2 id="select">UVエディターの「選択」メニュー　　"Select" Menu at UV Editor</h2>
 
 <details><summary><strong>English</strong></summary><div>
 
-### ◆ "UV/Image Editor" Area > "Select" Menu
+### ◆ "UV Editor" Area > "Select" Menu
 ---------------------------------------
 
 <details><summary>Buttons' positions and sub menus (image)</summary>
@@ -256,7 +256,7 @@
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
-### ◆ 「UV/画像エディター」エリア > 「選択」メニュー
+### ◆ 「UVエディター」エリア > 「選択」メニュー
 ---------------------------------------
 
 <details><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -275,11 +275,11 @@
 
 ---------------------------------------
 
-<h2 id="UV">「UV」メニュー　　"UV" Menu</h2>
+<h2 id="UV">UVエディターの「UV」メニュー　　"UV" Menu at UV Editor</h2>
 
 <details><summary><strong>English</strong></summary><div>
 
-### ◆ "UV/Image Editor" Area > "UV" Menu
+### ◆ "UV Editor" Area > "UV" Menu
 ---------------------------------------
 
 <details><summary>Buttons' positions and sub menus (image)</summary>
@@ -300,7 +300,7 @@
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
-### ◆ 「UV/画像エディター」エリア > 「UV」メニュー
+### ◆ 「UVエディター」エリア > 「UV」メニュー
 ---------------------------------------
 
 <details><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -323,7 +323,7 @@
 
 ---------------------------------------
 
-<h2 id="view">「ビュー」メニュー　　"View" Menu</h2>
+<h2 id="view">UV/画像エディターの「ビュー」メニュー　　"View" Menu at UV/Image Editor</h2>
 
 <details><summary><strong>English</strong></summary><div>
 
