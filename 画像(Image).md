@@ -32,7 +32,7 @@
     　<br>
 
 * **Edit with External Editors**<br>
-    Edit the active image with image editors referenced at User Preference.<br>
+    Edit the active image with image editors referenced at "File path" tab in User Preference.<br>
     The active image must have a linked image file.<br>
     　<br>
 
@@ -145,7 +145,7 @@
     　<br>
 
 * **外部のエディターで編集**<br>
-    ユーザー設定で設定された画像エディターでアクティブな画像を編集します。<br>
+    ユーザー設定の「ファイルパス」タブで設定された画像エディターで、アクティブな画像を編集します。<br>
     アクティブな画像にリンクされた画像ファイルが存在することが必要です。<br>
     　<br>
 
