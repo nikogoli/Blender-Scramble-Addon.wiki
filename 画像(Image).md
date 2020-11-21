@@ -1,10 +1,16 @@
-<details><summary><strong>English</strong></summary><div>
+> ページ内リンク　(Internal Links)
+> * [「画像」メニューの機能　/　Functions in "Image" Menu](#image)
+> * [「選択」メニューの機能　/　Functions in "Select" Menu](#select)
+> * [「UV」メニューの機能　/　Functions in "UV" Menu](#UV)
+> * [「ビュー」メニューの機能　/　Functions in "View" Menu](#view)
+> 　　
 
+<h2 id="image">「画像」メニュー　　"Image" Menu</h2>
+
+<details><summary><strong>English</strong></summary><div>
 
 ### ◆ "UV/Image Editor" Area > "Image" Menu
 ---------------------------------------
-
-<details ><summary>  </summary><div>
 
 <details><summary>Buttons' positions and sub menus (image)</summary>
 
@@ -108,77 +114,11 @@
 
 </div></details>
 
-### ◆ "UV/Image Editor" Area > "Select" Menu
----------------------------------------
-
-<details><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Select Vertex Isolated**&emsp;&emsp;<u>(when )</u><br>
-    Select vertices are isolated by seam.<br>
-    　<br>
-
-
-### ◆ "UV/Image Editor" Area > "UV" Menu
----------------------------------------
-
-<details><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Convert UV to mesh**&emsp;&emsp;<u>(when )</u><br>
-    Converts new mesh to UV active.<br>
-    　<br>
-
-* **Resize UV Islands**&emsp;&emsp;<u>(when )</u><br>
-    UV island into central position and resize.<br>
-    　<br>
-
-
-### ◆ "UV/Image Editor" Area > "View" Menu
----------------------------------------
-
-<details><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Reset Cursor Position**&emsp;&emsp;<u>(when )</u><br>
-    Move 2D cursor in the lower left.<br>
-    　<br>
-
-* **Toggle Panel (mode A**&emsp;&emsp;<u>(when )</u><br>
-    properties/tool shelf "both display" / "both hide" toggle.<br>
-    　<br>
-
-* **Toggle Panel (mode B**&emsp;&emsp;<u>(when )</u><br>
-    "Panel both hide" => show only tool shelf => show only properties => "Panel both display" for toggle.<br>
-    　<br>
-
-* **Toggle Panel (mode C**&emsp;&emsp;<u>(when )</u><br>
-    "Panel both hide" => "show only tool shelf => show only properties. toggle.<br>
-    　<br>
-
-* **Switch panel pie menu**&emsp;&emsp;<u>(when )</u><br>
-    Toggle panel pie menu.<br>
-    　<br>
-
-</div></details>
-
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
-
 ### ◆ 「UV/画像エディター」エリア > 「画像」メニュー
 ---------------------------------------
-
-<details><summary>  </summary><div>
 
 <details><summary>ボタンの位置とサブメニュー(画像)</summary>
 
@@ -196,7 +136,7 @@
 
 * **外部のエディターで編集**<br>
     ユーザー設定で設定された画像エディターでアクティブな画像を編集します。<br>
-    アクティブな画像にリンクされた画像ファイルが存在することが必要です。
+    アクティブな画像にリンクされた画像ファイルが存在することが必要です。<br>
     　<br>
 
 * **画像を複製**<br>
@@ -281,6 +221,31 @@
 
 </div></details>
 
+---------------------------------------
+
+---------------------------------------
+
+<h2 id="select">「選択」メニュー　　"Select" Menu</h2>
+
+<details><summary><strong>English</strong></summary><div>
+
+### ◆ "UV/Image Editor" Area > "Select" Menu
+---------------------------------------
+
+<details><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Select Vertex Isolated**&emsp;&emsp;<u>(when )</u><br>
+    Select vertices are isolated by seam.<br>
+    　<br>
+
+</div></details>
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
 ### ◆ 「UV/画像エディター」エリア > 「選択」メニュー
 ---------------------------------------
 
@@ -294,6 +259,36 @@
     シームによって分離している頂点を選択します。<br>
     　<br>
 
+</div></details>
+
+---------------------------------------
+
+---------------------------------------
+
+<h2 id="UV">「UV」メニュー　　"UV" Menu</h2>
+
+<details><summary><strong>English</strong></summary><div>
+
+### ◆ "UV/Image Editor" Area > "UV" Menu
+---------------------------------------
+
+<details><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Convert UV to mesh**&emsp;&emsp;<u>(when )</u><br>
+    Converts new mesh to UV active.<br>
+    　<br>
+
+* **Resize UV Islands**&emsp;&emsp;<u>(when )</u><br>
+    UV island into central position and resize.<br>
+    　<br>
+
+</div></details>
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
 
 ### ◆ 「UV/画像エディター」エリア > 「UV」メニュー
 ---------------------------------------
@@ -312,6 +307,48 @@
     UVを島ごとに中心位置を変えてリサイズします。<br>
     　<br>
 
+</div></details>
+
+---------------------------------------
+
+---------------------------------------
+
+<h2 id="view">「ビュー」メニュー　　"View" Menu</h2>
+
+<details><summary><strong>English</strong></summary><div>
+
+### ◆ "UV/Image Editor" Area > "View" Menu
+---------------------------------------
+
+<details><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Reset Cursor Position**&emsp;&emsp;<u>(when )</u><br>
+    Move 2D cursor in the lower left.<br>
+    　<br>
+
+* **Toggle Panel (mode A**&emsp;&emsp;<u>(when )</u><br>
+    properties/tool shelf "both display" / "both hide" toggle.<br>
+    　<br>
+
+* **Toggle Panel (mode B**&emsp;&emsp;<u>(when )</u><br>
+    "Panel both hide" => show only tool shelf => show only properties => "Panel both display" for toggle.<br>
+    　<br>
+
+* **Toggle Panel (mode C**&emsp;&emsp;<u>(when )</u><br>
+    "Panel both hide" => "show only tool shelf => show only properties. toggle.<br>
+    　<br>
+
+* **Switch panel pie menu**&emsp;&emsp;<u>(when )</u><br>
+    Toggle panel pie menu.<br>
+    　<br>
+
+</div></details>
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
 
 ### ◆ 「UV/画像エディター」エリア > 「ビュー」メニュー
 ---------------------------------------
@@ -342,5 +379,5 @@
     パネル表示切り替えのパイメニューです。<br>
     　<br>
 
-
+</div></details>
 </div></details>
