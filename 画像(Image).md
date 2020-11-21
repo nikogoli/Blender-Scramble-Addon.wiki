@@ -12,9 +12,14 @@
 ### ◆ "UV/Image Editor" Area > "Image" Menu
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details><summary>Buttons' positions(image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_image_EG.png)
+
+</details>
+<details><summary>Sub menus (image)</summary>
+
+![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_menu_EG.png)
 
 </details>
 
@@ -120,9 +125,14 @@
 ### ◆ 「UV/画像エディター」エリア > 「画像」メニュー
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details><summary>ボタンの位置(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_image.png)
+
+</details>
+<details><summary>サブメニュー(画像)</summary>
+
+![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_menu.png)
 
 </details>
 
