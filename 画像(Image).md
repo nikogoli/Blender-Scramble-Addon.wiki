@@ -12,96 +12,98 @@
 
 </details>
 
-* **Image name from file name**&emsp;&emsp;<u>(when )</u><br>
-    External images are using name of active image file name.<br>
+* **"Create New UV Grid Image**<br>
+    Download an UV grid image from WEB and add it as new image.<br>
     　<br>
 
-* **Change all image names to used file name**&emsp;&emsp;<u>(when )</u><br>
-    Names of all images using external image file name.<br>
+* **Create New Noise Image**<br>
+    Create a noise image with specified settings and add it as new image.<br>
     　<br>
 
-* **Reload All Images**&emsp;&emsp;<u>(when )</u><br>
-    Reloads all image data referring to external file.<br>
+* **Edit with External Editors**<br>
+    Edit the active image with image editors referenced at User Preference.<br>
+    The active image must have a linked image file.<br>
     　<br>
 
-* **Override Color**&emsp;&emsp;<u>(when )</u><br>
-    All over colors you specify active image.<br>
+* **Duplicate Image**<br>
+    Duplicate the active image.<br>
     　<br>
 
-* **Fill With Color**&emsp;&emsp;<u>(when )</u><br>
-    Fill with color image active all.<br>
+* **Change Size of Image's Frame**<br>
+    Change size of the active image's frame.<br>
     　<br>
 
-* **Fill Transparent**&emsp;&emsp;<u>(when )</u><br>
-    transparent parts of image are active in specified color fills.<br>
+* **Resize Image**<br>
+    Resize the active image.<br>
     　<br>
 
-* **Normalize Image**&emsp;&emsp;<u>(when )</u><br>
-    Normalize Active Image.<br>
+* **Lay out Shrunken Images**<br>
+    Shrink and lay out the active image.<br>
     　<br>
 
-* **Change name of image file**&emsp;&emsp;<u>(when )</u><br>
-    Change file name of active image.<br>
+* **Normalize Image**<br>
+    Normalize the active image.<br>
     　<br>
 
-* **Blur image (Note heavy**&emsp;&emsp;<u>(when )</u><br>
-    Blur Active Image.<br>
+* **Convert to Grayscale**<br>
+    Convert the active image to grayscale.<br>
     　<br>
 
-* **Flip Horizontally**&emsp;&emsp;<u>(when )</u><br>
-    Reverse this image horizontally.<br>
+* **Convert to One-color Image**<br>
+    Convert the active image to one-color image of specified color.<br>
     　<br>
 
-* **Flip Vertically**&emsp;&emsp;<u>(when )</u><br>
-    Reverse this image verticaliy.<br>
+* **Fill With Color**<br>
+    Fill the active image with specified color.<br>
     　<br>
 
-* **Rotate 90 Degrees**&emsp;&emsp;<u>(when )</u><br>
-    Rotate active image 90 degrees.<br>
+* **Fill Transparent Part**<br>
+    Fill the active image's transparent parts with specified color.<br>
     　<br>
 
-* **Rotate 180 Degrees**&emsp;&emsp;<u>(when )</u><br>
-    Rotate active image 180 degrees.<br>
+* **Flip Vertically**<br>
+    Flip the active image vertically.<br>
     　<br>
 
-* **Rotate 270 Degrees**&emsp;&emsp;<u>(when )</u><br>
-    Rotate active image 270 degrees.<br>
+* **Flip Horizontally**<br>
+    Flip the active image horizontally.<br>
     　<br>
 
-* **Edit by external editor (Advance**&emsp;&emsp;<u>(when )</u><br>
-    Open image in an external editor of additional files page of custom.<br>
+* **Rotate by 90 Degrees**<br>
+    Rotate the active image by 90 degrees.<br>
     　<br>
 
-* **Resize Image**&emsp;&emsp;<u>(when )</u><br>
-    Resize Active Image.<br>
+* **Rotate by 180 Degrees**<br>
+    Rotate the active image by 180 degrees.<br>
     　<br>
 
-* **Copy Image**&emsp;&emsp;<u>(when )</u><br>
-    Duplicate Active Image.<br>
+* **Rotate by 270 Degrees**<br>
+    Rotate the active image by 270 degrees.<br>
     　<br>
 
-* **New UV Grid**&emsp;&emsp;<u>(when )</u><br>
-    UV grid to download from WEB, and create new images.<br>
+* **Blur Image (Fast)**<br>
+    Blur the active image.<br>
     　<br>
 
-* **Tile Image**&emsp;&emsp;<u>(when )</u><br>
-    Array and scale-down active image.<br>
+* **Blur image (Slow)**<br>
+    Blur the active image (Caution：it takes some time).<br>
     　<br>
 
-* **Blur Image Fast**&emsp;&emsp;<u>(when )</u><br>
-    active image blur fast do.<br>
+* **Rename linked Image File**&emsp;&emsp;<u>(when the active image has a linked file)</u><br>
+    Rename the image file linked to the active image.<br>
     　<br>
 
-* **Create new noise image**&emsp;&emsp;<u>(when )</u><br>
-    Add new noise image.<br>
+* **Match Image Name to File Name**&emsp;&emsp;<u>(when the active image has a linked file)</u><br>
+    Change the active image's name to its linked file's name.<br>
     　<br>
 
-* **Decolorize**&emsp;&emsp;<u>(when )</u><br>
-    This decolor active image.<br>
+* **Match ALL Image Names to File Names**&emsp;&emsp;<u>(when some images have linked files)</u><br>
+    Change all images' names to their linked files' names.<br>
+    Names of the images that have no links are not changed.<br>
     　<br>
 
-* **Change size of image**&emsp;&emsp;<u>(when )</u><br>
-    Change size active image.<br>
+* **Reload All Images**&emsp;&emsp;<u>(when some images have linked files)</u><br>
+    Reload all images from their linked files.<br>
     　<br>
 
 </div></details>
@@ -184,96 +186,97 @@
 
 </details>
 
-* **画像名を使用するファイル名に**　　<u>( のみ )</u><br>
-    アクティブな画像の名前を、使用している外部画像のファイル名にします。<br>
+* **UVグリッドを新規作成**<br>
+    WEBからUVグリッド画像をダウンロードし、新規画像として追加します。<br>
     　<br>
 
-* **全ての画像名を使用するファイル名に**　　<u>( のみ )</u><br>
-    全ての画像の名前を、使用している外部画像のファイル名にします。<br>
+* **ノイズ画像を新規作成**<br>
+    設定を指定してノイズ画像を作成し、新規画像として追加します。<br>
     　<br>
 
-* **全ての画像を再読み込み**　　<u>( のみ )</u><br>
-    外部ファイルを参照している画像データを全て読み込み直します。<br>
+* **外部のエディターで編集**<br>
+    ユーザー設定で設定された画像エディターでアクティブな画像を編集します。<br>
+    アクティブな画像にリンクされた画像ファイルが存在することが必要です。
     　<br>
 
-* **指定色で上書き**　　<u>( のみ )</u><br>
-    アクティブな画像を指定した色で全て上書きします。<br>
-    　<br>
-
-* **指定色で塗り潰す**　　<u>( のみ )</u><br>
-    アクティブな画像を指定した色で全て塗り潰します。<br>
-    　<br>
-
-* **透明部分を塗り潰し**　　<u>( のみ )</u><br>
-    アクティブな画像の透明部分を指定色で塗り潰します。<br>
-    　<br>
-
-* **画像の正規化**　　<u>( のみ )</u><br>
-    アクティブな画像を正規化します。<br>
-    　<br>
-
-* **画像ファイル名を変更**　　<u>( のみ )</u><br>
-    アクティブな画像のファイル名を変更します。<br>
-    　<br>
-
-* **画像をぼかす (重いので注意)**　　<u>( のみ )</u><br>
-    アクティブな画像をぼかします。<br>
-    　<br>
-
-* **水平反転**　　<u>( のみ )</u><br>
-    アクティブな画像を水平方向に反転します。<br>
-    　<br>
-
-* **垂直反転**　　<u>( のみ )</u><br>
-    アクティブな画像を垂直方向に反転します。<br>
-    　<br>
-
-* **90°回転**　　<u>( のみ )</u><br>
-    アクティブな画像を90°回転します。<br>
-    　<br>
-
-* **180°回転**　　<u>( のみ )</u><br>
-    アクティブな画像を180°回転します。<br>
-    　<br>
-
-* **270°回転**　　<u>( のみ )</u><br>
-    アクティブな画像を270°回転します。<br>
-    　<br>
-
-* **外部エディターで編集 (拡張)**　　<u>( のみ )</u><br>
-    ユーザー設定のファイルタブで設定した追加の外部エディターで画像を開きます。<br>
-    　<br>
-
-* **画像の拡大/縮小**　　<u>( のみ )</u><br>
-    アクティブな画像をリサイズします。<br>
-    　<br>
-
-* **画像の複製**　　<u>( のみ )</u><br>
+* **画像を複製**<br>
     アクティブな画像を複製します。<br>
     　<br>
 
-* **UVグリッドを新規作成**　　<u>( のみ )</u><br>
-    WEBからUVグリッドをダウンロードし、画像として新規作成します。<br>
+* **画像の枠のサイズを変更**<br>
+    アクティブな画像の枠のサイズを変更します。<br>
     　<br>
 
-* **画像を並べる**　　<u>( のみ )</u><br>
+* **画像をリサイズ**<br>
+    アクティブな画像のサイズを変更します。<br>
+    　<br>
+
+* **縮小した画像を並べる**<br>
     アクティブな画像を小さくして並べます。<br>
     　<br>
 
-* **画像の高速ぼかし**　　<u>( のみ )</u><br>
-    アクティブな画像に高速なぼかし処理を行います。<br>
+* **画像の正規化**<br>
+    アクティブな画像を正規化します。<br>
     　<br>
 
-* **ノイズ画像を新規作成**　　<u>( のみ )</u><br>
-    ノイズ画像を新規画像として追加します。<br>
+* **グレースケールに変換**<br>
+    アクティブな画像をグレースケールに変換します。<br>
     　<br>
 
-* **画像を脱色**　　<u>( のみ )</u><br>
-    アクティブな画像をモノクロにします。<br>
+* **単色画像に変換**<br>
+    アクティブな画像を指定した色の単色画像に変換します。<br>
     　<br>
 
-* **画像のサイズ変更**　　<u>( のみ )</u><br>
-    アクティブな画像のサイズを変更します。<br>
+* **指定色で塗り潰す**<br>
+    アクティブな画像を指定した色で塗り潰します。<br>
+    　<br>
+
+* **透明部分を塗り潰す**<br>
+    アクティブな画像の透明部分を指定色で塗り潰します。<br>
+    　<br>
+
+* **垂直反転**<br>
+    アクティブな画像を垂直方向に反転します。<br>
+    　<br>
+
+* **水平反転**<br>
+    アクティブな画像を水平方向に反転します。<br>
+    　<br>
+
+* **90°回転**<br>
+    アクティブな画像を90°回転します。<br>
+    　<br>
+
+* **180°回転**<br>
+    アクティブな画像を180°回転します。<br>
+    　<br>
+
+* **270°回転**<br>
+    アクティブな画像を270°回転します。<br>
+    　<br>
+
+* **画像をぼかす (高速)**<br>
+    アクティブな画像をぼかします。<br>
+    　<br>
+
+* **画像をぼかす (低速)**<br>
+    アクティブな画像をぼかします (注意：処理に時間がかかります)。<br>
+    　<br>
+
+* **画像ファイル名を変更**　　<u>( リンクされた画像ファイルがある場合のみ )</u><br>
+    アクティブな画像のファイル名を変更します。<br>
+    　<br>
+
+* **画像名をファイル名に揃える**　　<u>( リンクされた画像ファイルがある場合のみ )</u><br>
+    アクティブな画像の名前を、リンク先の画像ファイルの名前に変更します。<br>
+    　<br>
+
+* **全ての画像名をファイル名に揃える**　　<u>( リンクされた画像ファイルがある場合のみ )</u><br>
+    全ての画像の名前を、リンク先の画像ファイルの名前に変更します。<br>
+    　<br>
+
+* **全ての画像を再読み込み**　　<u>( リンクされた画像ファイルがある場合のみ )</u><br>
+    全ての画像をリンク先のファイルから再度読み込みます。<br>
     　<br>
 
 </div></details>
