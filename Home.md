@@ -5,6 +5,7 @@
 * **[キーフレーム(Keyframe)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%AD%E3%83%BC%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0(Keyframe))**
 * **[カーブ(Curve)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/カーブ(Curve))**
 * **[頂点カラー(Vertex Colors)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E9%A0%82%E7%82%B9%E3%82%AB%E3%83%A9%E3%83%BC(Vertex-Colors))**
+* **[画像(Image)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E7%94%BB%E5%83%8F(Image))**
 </details>
 
 ---------------------------------------
