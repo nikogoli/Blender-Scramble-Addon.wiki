@@ -248,8 +248,12 @@
 
 </details>
 
-* **Select Vertex Isolated**&emsp;&emsp;<u>(when )</u><br>
-    Select vertices are isolated by seam.<br>
+* **Select The OTHER Separated Vertices**<br>
+    Select other vertices referencing the same part of the mesh as the selected ones do.<br>
+    　<br>
+
+* **Select ALL Separated Vertices**<br>
+    Select all vertices linked to seam edges and separated when unwrapping.<br>
     　<br>
 
 </div></details>
@@ -265,8 +269,12 @@
 
 </details>
 
-* **分離している頂点を選択**　　<u>( のみ )</u><br>
-    シームによって分離している頂点を選択します。<br>
+* **分割された頂点の「もう一方」を選択**<br>
+    選択された頂点とメッシュ上の同じ部分を参照する別の頂点を選択します。<br>
+    　<br>
+
+* **分離している頂点を選択**<br>
+    シームが設定された辺に含まれ、UV展開時に分離された頂点を全て選択します。<br>
     　<br>
 
 </div></details>
@@ -288,12 +296,12 @@
 
 </details>
 
-* **Convert UV to mesh**&emsp;&emsp;<u>(when )</u><br>
-    Converts new mesh to UV active.<br>
+* **Convert UV to Plane Mesh**<br>
+    Convert the active UV to a plane mesh object.<br>
     　<br>
 
-* **Resize UV Islands**&emsp;&emsp;<u>(when )</u><br>
-    UV island into central position and resize.<br>
+* **Resize UV Islands**<br>
+    Resize UV island using their median points as scaling pivots.<br>
     　<br>
 
 </div></details>
@@ -309,12 +317,12 @@
 
 </details>
 
-* **UVをメッシュに変換**　　<u>( のみ )</u><br>
-    アクティブなUVを新規メッシュに変換します。<br>
+* **UVを平面メッシュに変換**<br>
+    アクティブなUVを平面メッシュオブジェクトに変換します。<br>
     　<br>
 
-* **UVを島ごとにリサイズ**　　<u>( のみ )</u><br>
-    UVを島ごとに中心位置を変えてリサイズします。<br>
+* **UVを島ごとにリサイズ**<br>
+    中点を中心にしてUVを島ごとにリサイズします。<br>
     　<br>
 
 </div></details>
@@ -336,24 +344,24 @@
 
 </details>
 
-* **Reset Cursor Position**&emsp;&emsp;<u>(when )</u><br>
-    Move 2D cursor in the lower left.<br>
+* **Set 2DCursor Position**&emsp;&emsp;<u>(only at UV Editor)</u><br>
+    Move 2D cursor to a designated position.<br>
     　<br>
 
-* **Toggle Panel (mode A**&emsp;&emsp;<u>(when )</u><br>
-    properties/tool shelf "both display" / "both hide" toggle.<br>
+* **Toggle Panel : 'BOTH'**<br>
+    Toggele "Show BOTH of Sidebar and Toolbar" and "Hide BOTH of them".<br>
     　<br>
 
-* **Toggle Panel (mode B**&emsp;&emsp;<u>(when )</u><br>
-    "Panel both hide" => show only tool shelf => show only properties => "Panel both display" for toggle.<br>
+* **Toggle Panel : 'IN-TURN'**<br>
+    Switch "Hide BOTH of sidebar and toolbar" to "Show ONLY toolbar" to "Show ONLY sidebar" to "Show BOTH".<br>
     　<br>
 
-* **Toggle Panel (mode C**&emsp;&emsp;<u>(when )</u><br>
-    "Panel both hide" => "show only tool shelf => show only properties. toggle.<br>
+* **Toggle Panel : 'ONE-SIDE'**<br>
+    Switch "Hide BOTH of sidebar and toolbar" to "Show ONLY toolbar" to "Show ONLY sidebar".<br>
     　<br>
 
-* **Switch panel pie menu**&emsp;&emsp;<u>(when )</u><br>
-    Toggle panel pie menu.<br>
+* **Pie menu : Sidebar/Toolbar**<br>
+    Toggle sidebar and toolbar's display states.<br>
     　<br>
 
 </div></details>
@@ -369,24 +377,24 @@
 
 </details>
 
-* **カーソルの位置をリセット**　　<u>( のみ )</u><br>
-    2Dカーソルの位置を左下に移動させます。<br>
+* **2Dカーソルの位置を設定**　　<u>( UVエディターのみ )</u><br>
+    2Dカーソルを指定の位置に移動させます。<br>
     　<br>
 
-* **パネル表示切り替え(モードA)**　　<u>( のみ )</u><br>
-    プロパティ/ツールシェルフの「両方表示」/「両方非表示」をトグルします。<br>
+* **パネル表示切り替え：「両方」**<br>
+    『サイドバー/ツールバーの両方を表示』と『両方を隠す』を切り替えます。<br>
     　<br>
 
-* **パネル表示切り替え(モードB)**　　<u>( のみ )</u><br>
-    「パネル両方非表示」→「ツールシェルフのみ表示」→「プロパティのみ表示」→「パネル両方表示」のトグル。<br>
+* **パネル表示切り替え：「順番」**<br>
+    「両方を隠す → ツールバーのみ表示 → サイドバーのみ表示 → 両方を表示」の順で切り替えます。<br>
     　<br>
 
-* **パネル表示切り替え(モードC)**　　<u>( のみ )</u><br>
-    「パネル両方非表示」→「ツールシェルフのみ表示」→「プロパティのみ表示」... のトグル。<br>
+* **パネル表示切り替え：「片方」**<br>
+    「両方を隠す → ツールバーのみ表示 → サイドバーのみ表示」の順で切り替えます。<br>
     　<br>
 
-* **パネル切り替えのパイメニュー**　　<u>( のみ )</u><br>
-    パネル表示切り替えのパイメニューです。<br>
+* **パイメニュー：サイドバー/ツールバー**<br>
+    サイドバーやツールバーの表示を切り替えます。<br>
     　<br>
 
 </div></details>
