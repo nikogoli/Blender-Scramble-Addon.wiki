@@ -4,7 +4,7 @@
 ### ◆ "Properties" Area > "Curve" Tab > "Shape" Panel
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve_shape_EG.png)
 
@@ -18,7 +18,7 @@
 ### ◆ "Properties" Area > "Curve" Tab > "Geometry" Panel
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve_EG.png)
 
@@ -63,7 +63,7 @@
 ### ◆ 「プロパティ」エリア > 「カーブデータ」タブ > 「シェイプ」パネル
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve_shape.png)
 
@@ -77,7 +77,7 @@
 ### ◆ 「プロパティ」エリア > 「カーブデータ」タブ > 「ジオメトリ」パネル
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve.png)
 
