@@ -4,17 +4,17 @@
 ### ◆ "Properties" Area > "Mesh" Tab > "Vertex Colors" Panel
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/vertex_color_EG.png)
 
 </details>
 
-* **Move Vertex Color**&emsp;&emsp;<u>(when two or more vertex color layers exist)</u><br>
+* **Move Vertex Color**<br>
     Move up or down the active vertex color layer.<br>
     　<br>
 
-* **Fill Vertex Color**&emsp;&emsp;<u>(when vertex color layer exists)</u><br>
+* **Fill Vertex Color**<br>
     Fill the active vertex color layer with the specified color.<br>
     　<br>
 
@@ -31,17 +31,17 @@
 ### ◆ 「プロパティ」エリア > 「メッシュデータ」タブ > 「頂点色」パネル
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/vertex_color.png)
 
 </details>
 
-* **頂点カラーを移動**　　<u>( 2つ以上の頂点カラーレイヤーがある場合のみ )</u><br>
+* **頂点カラーを移動**<br>
     アクティブな頂点カラーレイヤーを上下に移動します。<br>
     　<br>
 
-* **頂点カラーを塗り潰す**　　<u>( 頂点カラーレイヤーがある場合のみ )</u><br>
+* **頂点カラーを塗り潰す**<br>
     アクティブな頂点カラーレイヤーを指定色で塗り潰します。<br>
     　<br>
 
