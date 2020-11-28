@@ -10,7 +10,7 @@
 
 </details>
 
-* **Copy Shape Settings**&emsp;&emsp;<u>(when two or more curves are selected)</u><br>
+* **Copy Shape Settings**<br>
     Copy active curve's shape settings to other selected curves.<br>
     　<br>
 
@@ -24,33 +24,33 @@
 
 </details>
 
-* **Activate taper object**&emsp;&emsp;<u>(only when a curve with taper object is selected)</u><br>
+* **Activate taper object**<br>
     Activate the taper object of this curve.<br>
     　<br>
 
-* **Taper object's Resolution U**&emsp;&emsp;<u>(only when a curve with taper object is selected)</u><br>
+* **Taper object's Resolution U**<br>
     Change 'Resolution preview U' of the curve used as this curve's taper object.<br>
     　<br>
 
-* **Activate bevel object**&emsp;&emsp;<u>(only when a curve with bevel object is selected)</u><br>
+* **Activate bevel object**<br>
     Activate the bevel object of this curve.<br>
     　<br>
 
-* **Bevel object's Resolution U**&emsp;&emsp;<u>(only when a curve with bevel object is selected)</u><br>
+* **Bevel object's Resolution U**<br>
     Change 'Resolution preview U' of the curve used as this curve's bevel object.<br>
     　<br>
 
-* **Activate Taper-parent**&emsp;&emsp;<u>(only when a curve used as taper object by others is selected)</u><br>
-    Activate the curve that uses this curve as Taper Object.<br>
+* **Activate Taper-parent**<br>
+    Activate a curve that uses this curve as Taper Object.<br>
     If this curve is used by two or more curves, activation is failed.<br>
     　<br>
 
-* **Activate Bevel-parent**&emsp;&emsp;<u>(only when a curve used as bevel object by others is selected)</u><br>
-    Activate the curve that uses this curve as Bevel Object.<br>
+* **Activate Bevel-parent**<br>
+    Activate a curve that uses this curve as Bevel Object.<br>
     If this curve is used by two or more curves, activation is failed.<br>
     　<br>
 
-* **Copy Geometry Settings**&emsp;&emsp;<u>(only when two or more curves are selected)</u><br>
+* **Copy Geometry Settings**<br>
     Copy active curve's geometry settings to other selected curves.<br>
     　<br>
 
@@ -69,7 +69,7 @@
 
 </details>
 
-* **シェイプ設定をコピー**　　<u>( 2つ以上のカーブを選択時のみ )</u><br>
+* **シェイプ設定をコピー**<br>
     アクティブなカーブのシェイプ設定を、他の選択カーブにコピーします。<br>
     　<br>
 
@@ -83,35 +83,34 @@
 
 </details>
 
-* **テーパーオブジェクトをアクティブに**　　<u>( テーパーオブジェクトが設定されたカーブを選択時のみ )</u><br>
+* **テーパーオブジェクトをアクティブに**<br>
     テーパーオブジェクトとして指定されているカーブをアクティブにします。<br>
     　<br>
 
-* **テーパーのカーブの解像度**　　<u>( テーパーオブジェクトが設定されたカーブを選択時のみ )</u><br>
+* **テーパーのカーブの解像度**<br>
     テーパーオブジェクトとして指定されているカーブの解像度U(Resolution Preview U)を変更します。<br>
     　<br>
 
-* **ベベルオブジェクトをアクティブに**　　<u>( ベベルオブジェクトが設定されたカーブを選択時のみ )</u><br>
+* **ベベルオブジェクトをアクティブに**<br>
     ベベルオブジェクトとして指定されているカーブをアクティブにします。<br>
     　<br>
 
-* **ベベルのカーブの解像度**　　<u>( ベベルオブジェクトが設定されたカーブを選択時のみ )</u><br>
+* **ベベルのカーブの解像度**<br>
     ベベルオブジェクトに設定されているカーブの解像度U(Resolution Preview U)を変更します。<br>
     　<br>
 
-* **テーパー親をアクティブに**　　<u>( テーパーオブジェクトとして他のカーブに利用されているときのみ )</u><br>
+* **テーパー親をアクティブに**<br>
     このカーブをテーパーオブジェクトとして使っているカーブをアクティブにします。<br>
     複数のカーブに使用されている場合はエラーとなります。<br>
     　<br>
 
-* **ベベル親をアクティブに**　　<u>( ベベルオブジェクトとして他のカーブに利用されているときのみ )</u><br>
+* **ベベル親をアクティブに**<br>
     このカーブをベベルオブジェクトとして使っているカーブをアクティブにします。<br>
     複数のカーブに使用されている場合はエラーとなります。<br>
     　<br>
 
-* **ジオメトリ設定をコピー**　　<u>( 2つ以上のカーブを選択時のみ )</u><br>
+* **ジオメトリ設定をコピー**<br>
     アクティブなカーブオブジェクトのジオメトリパネルの設定を、他の選択カーブにコピーします。<br>
     　<br>
-
 
 </div></details>
