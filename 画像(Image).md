@@ -12,12 +12,12 @@
 ### ◆ "Image Editor" Area > "Image" Menu
 ---------------------------------------
 
-<details><summary>Buttons' positions(image)</summary>
+<details open="True"><summary>Buttons' positions(image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_image_EG.png)
 
 </details>
-<details><summary>Sub menus (image)</summary>
+<details open="True"><summary>Sub menus (image)</summary>
 
 ![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_menu_EG.png)
 
@@ -100,20 +100,20 @@
     Blur the active image (Caution：it takes some time).<br>
     　<br>
 
-* **Rename linked Image File**&emsp;&emsp;<u>(when the active image has a linked file)</u><br>
+* **Rename linked Image File**<br>
     Rename the image file linked to the active image.<br>
     　<br>
 
-* **Match Image Name to File Name**&emsp;&emsp;<u>(when the active image has a linked file)</u><br>
+* **Match Image Name to File Name**<br>
     Change the active image's name to its linked file's name.<br>
     　<br>
 
-* **Match ALL Image Names to File Names**&emsp;&emsp;<u>(when some images have linked files)</u><br>
+* **Match ALL Image Names to File Names**<br>
     Change all images' names to their linked files' names.<br>
     Names of the images that have no links are not changed.<br>
     　<br>
 
-* **Reload All Images**&emsp;&emsp;<u>(when some images have linked files)</u><br>
+* **Reload All Images**<br>
     Reload all images from their linked files.<br>
     　<br>
 
@@ -125,12 +125,12 @@
 ### ◆ 「画像エディター」エリア > 「画像」メニュー
 ---------------------------------------
 
-<details><summary>ボタンの位置(画像)</summary>
+<details open="True"><summary>ボタンの位置(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_image.png)
 
 </details>
-<details><summary>サブメニュー(画像)</summary>
+<details open="True"><summary>サブメニュー(画像)</summary>
 
 ![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_menu.png)
 
@@ -213,19 +213,19 @@
     アクティブな画像をぼかします (注意：処理に時間がかかります)。<br>
     　<br>
 
-* **画像ファイル名を変更**　　<u>( リンクされた画像ファイルがある場合のみ )</u><br>
-    アクティブな画像のファイル名を変更します。<br>
+* **画像ファイル名を変更**<br>
+    アクティブな画像がリンクされている画像ファイルの名前を変更します。<br>
     　<br>
 
-* **画像名をファイル名に揃える**　　<u>( リンクされた画像ファイルがある場合のみ )</u><br>
+* **画像名をファイル名に揃える**<br>
     アクティブな画像の名前を、リンク先の画像ファイルの名前に変更します。<br>
     　<br>
 
-* **全ての画像名をファイル名に揃える**　　<u>( リンクされた画像ファイルがある場合のみ )</u><br>
+* **全ての画像名をファイル名に揃える**<br>
     全ての画像の名前を、リンク先の画像ファイルの名前に変更します。<br>
     　<br>
 
-* **全ての画像を再読み込み**　　<u>( リンクされた画像ファイルがある場合のみ )</u><br>
+* **全ての画像を再読み込み**<br>
     全ての画像をリンク先のファイルから再度読み込みます。<br>
     　<br>
 
@@ -242,7 +242,7 @@
 ### ◆ "UV Editor" Area > "Select" Menu
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_select_EG.png)
 
@@ -263,7 +263,7 @@
 ### ◆ 「UVエディター」エリア > 「選択」メニュー
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_select.png)
 
@@ -290,7 +290,7 @@
 ### ◆ "UV Editor" Area > "UV" Menu
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_UV_EG.png)
 
@@ -311,7 +311,7 @@
 ### ◆ 「UVエディター」エリア > 「UV」メニュー
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_UV.png)
 
@@ -338,14 +338,15 @@
 ### ◆ "UV/Image Editor" Area > "View" Menu
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_view_EG.png)
 
 </details>
 
-* **Set 2DCursor Position**&emsp;&emsp;<u>(only at UV Editor)</u><br>
+* **Set 2DCursor Position**<br>
     Move 2D cursor to a designated position.<br>
+    (Enabled only at UV Editor)<br>
     　<br>
 
 * **Toggle Panel : 'BOTH'**<br>
@@ -371,14 +372,15 @@
 ### ◆ 「UV/画像エディター」エリア > 「ビュー」メニュー
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_view.png)
 
 </details>
 
-* **2Dカーソルの位置を設定**　　<u>( UVエディターのみ )</u><br>
+* **2Dカーソルの位置を設定**<br>
     2Dカーソルを指定の位置に移動させます。<br>
+    ( UVエディターでのみ実行可能 )<br>
     　<br>
 
 * **パネル表示切り替え：「両方」**<br>
