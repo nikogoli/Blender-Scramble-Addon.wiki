@@ -3,7 +3,7 @@
 ### ◆"Properties" Area > "Bone Constraints" Tab
 ---------------------------------------
 
-<details><summary>Buttons' positions (image)</summary>
+<details open="True"><summary>Buttons' positions (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_const_EG.png)
 
@@ -28,7 +28,7 @@
 
 ### ◆"Properties" Area > "Bone" Tab
 ---------------------------------------
-<details><summary>Buttons' positions (image)</summary>
+<details open="True"><summary>Buttons' positions (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_name_EG.png)
 
@@ -52,7 +52,7 @@
 ### ◆"Properties" Area > "Bone" Tab > "Inverse Kinematics" Panel
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_IK_EG.png)
 
@@ -79,7 +79,7 @@
 ### ◆"Properties" Area > "Bone" Tab > "Relations" Panel
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_relations_EG.png)
 
@@ -94,7 +94,7 @@
 
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_trans_EG.png)
 
@@ -118,7 +118,7 @@
 ### ◆「プロパティ」エリア > 「ボーンコンストレイント」タブ 
 ---------------------------------------
 
-<details><summary>ボタンの位置(画像)</summary>
+<details open="True"><summary>ボタンの位置(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_const.png)
 
@@ -145,7 +145,7 @@
 ### ◆「プロパティ」エリア > 「ボーン」タブ
 ---------------------------------------
 
-<details><summary>ボタンの位置(画像)</summary>
+<details open="True"><summary>ボタンの位置(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_name.png)
 
@@ -169,7 +169,7 @@
 ### ◆「プロパティ」エリア > 「ボーン」タブ > 「インバースキネマティクス (IK)」パネル
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_IK.png)
 
@@ -198,7 +198,7 @@
 ### ◆「プロパティ」エリア > 「ボーン」タブ > 「関係」パネル
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_relations.png)
 
@@ -213,7 +213,7 @@
 
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_trans.png)
 
