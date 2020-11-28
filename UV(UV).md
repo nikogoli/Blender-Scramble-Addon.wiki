@@ -4,26 +4,28 @@
 ### ◆ "Properties" Area > "Mesh" Tab > "UV Maps" Panel
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/UV_slot_EG.png)
 
 </details>
 
-* **Move UV**&emsp;&emsp;<u>(when two or more UV Maps exist)</u><br>
+* **Move UV**<br>
     Move the UV up or down of the active object.<br>
     　<br>
 
-* **Remove Unselected UV**&emsp;&emsp;<u>(when UV Map exists)</u><br>
+* **Remove Unselected UV**<br>
     Remove the unselected UV Maps of the active object.<br>
     　<br>
 
-* **Rename specific UVs Together**&emsp;&emsp;<u>(when two or more objects are selected)</u><br>
+* **Rename specific UVs Together**<br>
     Rename the selected objects' UV Maps with specific name to the designated one.<br>
+    (Enabled when two or more objects are selected)<br>
     　<br>
 
-* **Delete specific UVs together**&emsp;&emsp;<u>(when two or more objects are selected)</u><br>
+* **Delete specific UVs together**<br>
     Removes the selected objects' UV Maps with specific name.<br>
+    (Enabled when two or more objects are selected)<br>
     　<br>
 
 
@@ -36,27 +38,28 @@
 ### ◆ 「プロパティ」エリア > 「メッシュデータ」タブ > 「UVマップ」パネル
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/UV_slot.png)
 
 </details>
 
-* **UVを移動**　　<u>( 2つ以上のUVがある場合のみ )</u><br>
+* **UVを移動**<br>
     アクティブなオブジェクトのUVを上下に移動します。<br>
     　<br>
 
-* **非選択なUVを削除**　　<u>( UVがある場合のみ )</u><br>
+* **非選択なUVを削除**<br>
     アクティブなオブジェクトのUVのうち、選択されていないものを削除します。<br>
     　<br>
 
-* **特定の名前のUVをまとめてリネーム**　　<u>( 2つ以上のオブジェクトを選択時のみ )</u><br>
+* **特定の名前のUVをまとめてリネーム**<br>
     選択された各オブジェクトにおいて、特定の名前のUVを指定した名前に変更します。<br>
+    ( 2つ以上のオブジェクトを選択時のみ実行可能 )<br>
     　<br>
 
-* **特定の名前のUVをまとめて削除**　　<u>( 2つ以上のオブジェクトを選択時のみ )</u><br>
+* **特定の名前のUVをまとめて削除**<br>
     選択された各オブジェクトにおいて、特定の名前のUVを削除します。<br>
+    ( 2つ以上のオブジェクトを選択時のみ実行可能 )<br>
     　<br>
-
 
 </div></details>
