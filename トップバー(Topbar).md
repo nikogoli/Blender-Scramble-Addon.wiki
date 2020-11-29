@@ -387,12 +387,12 @@
 
 </details>
 
-* **Update Blender-Scramble-Addon**<br>
-    Download 'Blender-Scramble-Addon' and update to it.<br>
-    　<br>
-
 * **Toggle Display of 'On/Off Additional Items'**<br>
     Show or hide 'turn on/off additional items' buttons displayed at end of menus added by the add-on.<br>
+    　<br>
+
+* **Update Blender-Scramble-Addon**<br>
+    Download 'Blender-Scramble-Addon' and update to it.<br>
     　<br>
 
 </div></details>
@@ -409,12 +409,12 @@
 
 </details>
 
-* **Blender-Scramble-Addonを更新**<br>
-    Blender-Scramble-Addonをダウンロードし、更新します。<br>
-    　<br>
-
 * **「追加項目のオン/オフ」の表示を切り替え**<br>
     アドオンで追加されたメニューの末尾にある、「追加項目のオン/オフ」ボタンの表示/非表示を切り替えます。<br>
+    　<br>
+
+* **Blender-Scramble-Addonを更新**<br>
+    Blender-Scramble-Addonをダウンロードし、更新します。<br>
     　<br>
 
 </div></details>
