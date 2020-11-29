@@ -1,6 +1,7 @@
 > ページ内リンク　(Internal Links)
 > * [「ファイル」メニューの機能　/　Functions in "File" Menu](#file)
 > * [「ファイル→外部ファイル」メニューの機能　/　Functions in "File => External File" Menu](#external)
+> * [「レンダー」メニューの機能　/　Functions in "Render" Menu](#render)
 > * [「ウィンドウ」メニューの機能　/　Functions in "Window" Menu](#window)
 > * [「ヘルプ」メニューの機能　/　Functions in "Help" Menu](#help)
 > 　
