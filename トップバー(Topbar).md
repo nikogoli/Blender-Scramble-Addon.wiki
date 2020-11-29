@@ -13,9 +13,13 @@
 ### ◆ Topbar> "File" Menu
 ---------------------------------------
 
-<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+<details open='True'><summary>Buttons' positions (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/file_file_menu_EG.png)
+</details>
+
+<details open='True'><summary>Sub menus (image)</summary>
+
 ![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/file_file_func_EG.png)
 </details>
 
@@ -90,11 +94,14 @@
 ### ◆ トップバー> 「ファイル」メニュー
 ---------------------------------------
 
-<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open='True'><summary>ボタンの位置(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/file_file_menu.png)
-![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/file_file_func.png)
+</details>
 
+<details open='True'><summary>サブメニュー(画像)</summary>
+
+![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/file_file_func.png)
 </details>
 
 * **最後に使ったファイルを開く**<br>
