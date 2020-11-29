@@ -176,20 +176,20 @@
 
 </details>
 
-* **Resave textures folder, all images**<br>
-    All external files referenced by image data to resave textures folder.<br>
+* **Save All Image Files in 'textures' Folder**<br>
+    Create 'textures' folder at the directory where the blend file exists, or Select the folder if it already exists, and then, copy all the image files used as images in it.<br>
     　<br>
 
-* **isolate unused files in textures folder**<br>
-    Files in textures folder with Blend files, do not use isolates them in backup folder.<br>
+* **Isolate Unused Image Files in 'textures' Folder**<br>
+    Crate 'backup' folder in the existed 'textures' folder, and move image files that exist in the 'textures' folder but are not used into the 'backup' folder.<br>
     　<br>
 
-* **Open Text "Recent Files"**<br>
-    Open "recent files" in Blender text editor.<br>
+* **Display List of 'Open Recent' as Text**<br>
+    Display the list of recently-opened files in Blender's text editor.<br>
     　<br>
 
-* **Open Text "Bookmarks"**<br>
-    Blender text editor open file browser bookmarks.<br>
+* **Display List of 'Bookmarks' as Text**<br>
+    Display the list of bookmarked files at file browser in Blender's text editor.<br>
     　<br>
 
 </div></details>
@@ -205,20 +205,105 @@
 
 </details>
 
-* **全ての画像をtexturesフォルダに保存し直す**<br>
-    外部ファイルを参照している画像データを全てtexturesフォルダに保存し直します。<br>
+* **全ての画像ファイルをtexturesフォルダに保存する**<br>
+    blendファイルがあるディレクトリにある「textures」フォルダを選択する、あるいは新規に作成し、画像として使用されている全ての画像ファイルをその中にコピーします。<br>
     　<br>
 
-* **texturesフォルダ内の未使用ファイルを隔離**<br>
-    このBlendファイルのあるフォルダのtextures内で、使用していないファイルをbackupフォルダに隔離します。<br>
+* **texturesフォルダ内の未使用の画像ファイルを隔離する**<br>
+    既存の「textures」フォルダの中に「backup」フォルダを作成し、「textures」フォルダの中にあるが使用されていない画像ファイルを「backup」フォルダに移動させます。<br>
     　<br>
 
-* **「最近使ったファイル」をテキストで開く**<br>
-    「最近使ったファイル」をBlenderのテキストエディタで開きます。<br>
+* **「最近使用したファイル」のリストをテキストで表示**<br>
+    「最近使用したファイル」のリストをBlenderのテキストエディターに表示します。<br>
     　<br>
 
-* **「ブックマーク」をテキストで開く**<br>
-    ファイルブラウザのブックマークをBlenderのテキストエディタで開きます。<br>
+* **「ブックマーク」のリストをテキストで表示**<br>
+    ファイルブラウザのブックマークのリストをBlenderのテキストエディターに表示します。<br>
+    　<br>
+
+</div></details>
+
+---------------------------------------
+
+---------------------------------------
+
+<h2 id="render">トップバーの「レンダー」メニュー　　"Render" Menu at Topbar</h2>
+
+<details><summary><strong>English</strong></summary><div>
+
+
+### ◆ Topbar > "Render" Menu
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Set Rendering Image's Size (%)**<br>
+    Set rendering's size as a percentage of the resolution settings.<br>
+    　<br>
+
+* **Set Render Slot**<br>
+    Change the render slot.<br>
+    　<br>
+
+* **Change Number of Threads**<br>
+    Toggles thread number of CPUS used to render.<br>
+    (Enabled only when render engine is 'Cycles')<br>
+    　<br>
+
+* **Set Subsurfs' Subdivisions when Rendering**<br>
+    Set "numbers of subdivisions when rendering" of all subdivision surface modifiers together.<br>
+    　<br>
+
+* **Set Subdivisions Based on Number in Viewport**<br>
+    Set "number of subdivisions when rendering" of all subdivision surface modifiers based on "number in viewport".<br>
+    　<br>
+
+* **Change 'Simpify' Settings**<br>
+    Change render's 'simpify' settings.<br>
+    　<br>
+
+</div></details>
+
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ トップバー > 「レンダー」メニュー
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **レンダリング画像のサイズ(%)を設定**<br>
+    設定解像度に対するレンダリング結果の大きさをパーセンテージで設定します。<br>
+    　<br>
+
+* **レンダースロットを設定**<br>
+    レンダリングスロットを変更します。<br>
+    　<br>
+
+* **スレッド数を切り替え**<br>
+    レンダリングに使用するCPUのスレッド数を変更します。<br>
+    (レンダリングエンジンが Cycles であるときのみ実行可能)<br>
+    　<br>
+
+* **レンダリング時のサブサーフの細分化数を設定**<br>
+    全てのサブディビジョンサーフェスモディファイアの「レンダリング時の細分化数」をまとめて設定します。<br>
+    　<br>
+
+* **ビューポートの細分化数を基準にして設定**<br>
+    全てのサブディビジョンサーフェスモディファイアの「レンダリング時の細分化数」を、「ビューポートでの細分化数」を基準にして設定します。<br>
+    　<br>
+
+* **「簡略化」設定を変更**<br>
+    レンダリングの「簡略化」設定を変更します。<br>
     　<br>
 
 </div></details>
