@@ -7,7 +7,7 @@
 * **[頂点カラー(Vertex Colors)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E9%A0%82%E7%82%B9%E3%82%AB%E3%83%A9%E3%83%BC(Vertex-Colors))**
 * **[画像(Image)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E7%94%BB%E5%83%8F(Image))**
 * **[トップバー(Topbar)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%88%E3%83%83%E3%83%97%E3%83%90%E3%83%BC(Topbar))**　ファイル(File)とレンダー(Render)はトップバー(Topbar)に統合
-* **[モディファイア(Modifiers)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%A2%E3%83%87%E3%82%A3%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2(Modifiers)))**
+* **[モディファイア(Modifiers)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%A2%E3%83%87%E3%82%A3%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2(Modifiers))**
 </details>
 
 ---------------------------------------
@@ -43,49 +43,50 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 
 ## もくじ(Index)
 
+◇：未変更　　◆：変更済み
 
 * **[01_インストール (Installation)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/01_%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-(Installation))**
 * **[02_使い方 (How to use)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/02_%E4%BD%BF%E3%81%84%E6%96%B9-(How-to-use))**
 * **[99_[2.7x] 機能一覧 (List of functions)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/99_%5B2.7x%5D-%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7-(List-of-functions))**
 * **[99_ライセンス (License)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/99_%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-(License))**
-* **[UV(UV)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/UV(UV))**
+* **[◆　UV(UV)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/UV(UV))**
 * **[その他(Other)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%81%9D%E3%81%AE%E4%BB%96(Other))**
-* **[アーマチュア(Armature)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%A2%E3%83%BC%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2(Armature))**
-* **[ウィンドウ(Window)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%89%E3%82%A6(Window))**
-* **[ウェイトペイント(Paint Weight)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88%E3%83%9A%E3%82%A4%E3%83%B3%E3%83%88(Paint-Weight))**
-* **[オブジェクト(Object)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88(Object))**
-* **[カーブ(Curve)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%AB%E3%83%BC%E3%83%96(Curve))**
-* **[キーフレーム(Keyframe)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%AD%E3%83%BC%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0(Keyframe))**
-* **[クロス(Cloth)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%AF%E3%83%AD%E3%82%B9(Cloth))**
-* **[コンストレイント(Constraints)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%B3%E3%83%B3%E3%82%B9%E3%83%88%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%88(Constraints))**
-* **[シェイプキー(Shape Keys)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%97%E3%82%AD%E3%83%BC(Shape-Keys))**
-* **[スナップ(Snap)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%B9%E3%83%8A%E3%83%83%E3%83%97(Snap))**
-* **[ソフトボディ(Softbody)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%83%9C%E3%83%87%E3%82%A3(Softbody))**
-* **[ダイナミックペイント(Dynamic Paint)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%80%E3%82%A4%E3%83%8A%E3%83%9F%E3%83%83%E3%82%AF%E3%83%9A%E3%82%A4%E3%83%B3%E3%83%88(Dynamic-Paint))**
-* **[テキスト(Text)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88(Text))**
-* **[テクスチャ(Texture)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3(Texture))**
-* **[トランスフォーム(Transform)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0(Transform))**
-* **[ノード(Node)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%8E%E3%83%BC%E3%83%89(Node))**
-* **[ビュー(View)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%93%E3%83%A5%E3%83%BC(View))**
-* **[ファイル(File)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB(File))**
-* **[フィールド(Field)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89(Field))**
-* **[フォースフィールド(Force Field)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%95%E3%82%A9%E3%83%BC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89(Force-Field))**
-* **[ベイク(Bake)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%99%E3%82%A4%E3%82%AF(Bake))**
-* **[ボーン(Bone)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%9C%E3%83%BC%E3%83%B3(Bone))**
-* **[ポーズ(Pose)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%9D%E3%83%BC%E3%82%BA(Pose))**
-* **[マテリアル(Material)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%9E%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB(Material))**
-* **[メッシュ(Mesh)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5(Mesh))**
-* **[モディファイア(Modifiers)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%A2%E3%83%87%E3%82%A3%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2(Modifiers))**
-* **[ユーザー設定(User Prefences)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E8%A8%AD%E5%AE%9A(User-Prefences))**
-* **[リジットボディ(Rigid Body World)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%9C%E3%83%87%E3%82%A3(Rigid-Body-World))**
-* **[リジットボディ(Rigid Body)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%9C%E3%83%87%E3%82%A3(Rigid-Body))**
-* **[リジットボディコンストレイント(Rigid Body Constraint)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%9C%E3%83%87%E3%82%A3%E3%82%B3%E3%83%B3%E3%82%B9%E3%83%88%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%88(Rigid-Body-Constraint))**
-* **[レンダー(Render)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC(Render))**
-* **[物理演算(Physics)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E7%89%A9%E7%90%86%E6%BC%94%E7%AE%97(Physics))**
-* **[画像(Image)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E7%94%BB%E5%83%8F(Image))**
-* **[表示(Display)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E8%A1%A8%E7%A4%BA(Display))**
-* **[頂点カラー(Vertex Colors)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E9%A0%82%E7%82%B9%E3%82%AB%E3%83%A9%E3%83%BC(Vertex-Colors))**
-* **[頂点グループ(Vertex Group)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E9%A0%82%E7%82%B9%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97(Vertex-Group))**
+* **[◇　アーマチュア(Armature)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%A2%E3%83%BC%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2(Armature))**
+* **[◇　ウィンドウ(Window)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%89%E3%82%A6(Window))**
+* **[◇　ウェイトペイント(Paint Weight)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88%E3%83%9A%E3%82%A4%E3%83%B3%E3%83%88(Paint-Weight))**
+* **[◇　オブジェクト(Object)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88(Object))**
+* **[◆　カーブ(Curve)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%AB%E3%83%BC%E3%83%96(Curve))**
+* **[◆　キーフレーム(Keyframe)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%AD%E3%83%BC%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0(Keyframe))**
+* **[◇　クロス(Cloth)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%AF%E3%83%AD%E3%82%B9(Cloth))**
+* **[◇　コンストレイント(Constraints)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%B3%E3%83%B3%E3%82%B9%E3%83%88%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%88(Constraints))**
+* **[◇　シェイプキー(Shape Keys)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%97%E3%82%AD%E3%83%BC(Shape-Keys))**
+* **[◇　スナップ(Snap)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%B9%E3%83%8A%E3%83%83%E3%83%97(Snap))**
+* **[◇　ソフトボディ(Softbody)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%BD%E3%83%95%E3%83%88%E3%83%9C%E3%83%87%E3%82%A3(Softbody))**
+* **[◇　ダイナミックペイント(Dynamic Paint)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%80%E3%82%A4%E3%83%8A%E3%83%9F%E3%83%83%E3%82%AF%E3%83%9A%E3%82%A4%E3%83%B3%E3%83%88(Dynamic-Paint))**
+* **[◇　テキスト(Text)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88(Text))**
+* **[◇　テクスチャ(Texture)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3(Texture))**
+* **[◇　トランスフォーム(Transform)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A0(Transform))**
+* **[◇　ノード(Node)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%8E%E3%83%BC%E3%83%89(Node))**
+* **[◇　ビュー(View)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%93%E3%83%A5%E3%83%BC(View))**
+* **[◇　ファイル(File)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB(File))**
+* **[◇　フィールド(Field)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89(Field))**
+* **[◇　フォースフィールド(Force Field)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%95%E3%82%A9%E3%83%BC%E3%82%B9%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89(Force-Field))**
+* **[◇　ベイク(Bake)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%99%E3%82%A4%E3%82%AF(Bake))**
+* **[◆　ボーン(Bone)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%9C%E3%83%BC%E3%83%B3(Bone))**
+* **[◇　ポーズ(Pose)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%9D%E3%83%BC%E3%82%BA(Pose))**
+* **[◇　マテリアル(Material)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%9E%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB(Material))**
+* **[◇　メッシュ(Mesh)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5(Mesh))**
+* **[◆　モディファイア(Modifiers)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%A2%E3%83%87%E3%82%A3%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2(Modifiers))**
+* **[◇　ユーザー設定(User Prefences)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E8%A8%AD%E5%AE%9A(User-Prefences))**
+* **[◇　リジットボディ(Rigid Body World)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%9C%E3%83%87%E3%82%A3(Rigid-Body-World))**
+* **[◇　リジットボディ(Rigid Body)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%9C%E3%83%87%E3%82%A3(Rigid-Body))**
+* **[◇　リジットボディコンストレイント(Rigid Body Constraint)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%AA%E3%82%B8%E3%83%83%E3%83%88%E3%83%9C%E3%83%87%E3%82%A3%E3%82%B3%E3%83%B3%E3%82%B9%E3%83%88%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%88(Rigid-Body-Constraint))**
+* **[◇　レンダー(Render)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC(Render))**
+* **[◇　物理演算(Physics)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E7%89%A9%E7%90%86%E6%BC%94%E7%AE%97(Physics))**
+* **[◆　画像(Image)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E7%94%BB%E5%83%8F(Image))**
+* **[◇　表示(Display)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E8%A1%A8%E7%A4%BA(Display))**
+* **[◆　頂点カラー(Vertex Colors)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E9%A0%82%E7%82%B9%E3%82%AB%E3%83%A9%E3%83%BC(Vertex-Colors))**
+* **[◇　頂点グループ(Vertex Group)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E9%A0%82%E7%82%B9%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97(Vertex-Group))**
 
 
 
