@@ -1,84 +1,57 @@
+<h2 id="mesh">3Dビューポートの「追加→メッシュ」メニュー　　"Add => Mesh" Menu at 3D Viewport</h2>
+
 <details><summary><strong>English</strong></summary><div>
 
-
-### ◆ "Properties" Area > "Object" Tab > "Transform" Panel
+### ◆ "3D Viewport" Area > "Add" Menu > "Mesh" Menu
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_add_EG.png)
 
 </details>
 
-* **Shape key name from object name**&emsp;&emsp;<u>(when )</u><br>
-    Same as object name name of shape key.<br>
+* **Squared-Polygon Sphere**<br>
+    Add a sphere mesh composed of only quadrilateral polygons.<br>
     　<br>
 
-### ◆ "Info" Area > "File" Menu > "External Data" Menu
+* **Only One Vertex**<br>
+    Add a mesh composed of only one vertex at the 3D cursor's location.<br>
+    　<br>
+
+* **Separated Copy**<br>
+    Add the active mesh's copy separated into parts based on its vertex groups.<br>
+    　<br>
+
+</div></details>
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+### ◆ 「3Dビュー」エリア > 「追加」メニュー > 「メッシュ」メニュー
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_add.png)
 
 </details>
 
-* **Resave textures folder, all images**&emsp;&emsp;<u>(when )</u><br>
-    All external files referenced by image data to resave textures folder.<br>
+* **四角ポリゴン球**<br>
+    四角ポリゴンのみで構成された球体メッシュを追加します。<br>
     　<br>
 
-* **isolate unused files in textures folder**&emsp;&emsp;<u>(when )</u><br>
-    Files in textures folder with Blend files, do not use isolates them in backup folder.<br>
+* **1つの頂点のみ**<br>
+    1頂点のみで構成されたメッシュを3Dカーソルの位置に作成します。<br>
     　<br>
 
-* **Open Text "Recent Files"**&emsp;&emsp;<u>(when )</u><br>
-    Open "recent files" in Blender text editor.<br>
+* **分割されたコピー**<br>
+    アクティブなメッシュの、頂点グループごとに分割されたコピーを作成します。<br>
     　<br>
 
-* **Open Text "Bookmarks"**&emsp;&emsp;<u>(when )</u><br>
-    Blender text editor open file browser bookmarks.<br>
-    　<br>
+</div></details>
 
 
-### ◆ "3D View" Area > "Add" Menu > "Mesh" Menu
----------------------------------------
-
-<details><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Square Polygon Sphere**&emsp;&emsp;<u>(when )</u><br>
-    Add sphere mesh is composed only of quadrilateral polygon.<br>
-    　<br>
-
-* **Only Vertex**&emsp;&emsp;<u>(when )</u><br>
-    Only 1 vertex meshes 3D adds to position of cursor.<br>
-    　<br>
-
-* **Isolate by vertex groups**&emsp;&emsp;<u>(when )</u><br>
-    Create separate each part of vertex groups applied mesh group.<br>
-    　<br>
-
-
-
-### ◆ "Info" Area > "Window" Menu
----------------------------------------
-
-<details><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Editor Type**&emsp;&emsp;<u>(when )</u><br>
-    This is a pie menu of editor type change.<br>
-    　<br>
-
-* **Switch UI English/Japanese**&emsp;&emsp;<u>(when )</u><br>
-    Switch interface English, Japan,.<br>
-    　<br>
+<details><summary><strong>English</strong></summary><div>
 
 
 ### ◆ "Properties" Area > Header
@@ -90,7 +63,7 @@
 
 </details>
 
-* **Switch Properties Tab**&emsp;&emsp;<u>(when )</u><br>
+* **Switch Properties Tab**<br>
     Switch properties tab in turn.<br>
     　<br>
 
@@ -104,7 +77,7 @@
 
 </details>
 
-* **New image for bake**&emsp;&emsp;<u>(when )</u><br>
+* **New image for bake**<br>
     New images used to bake quickly, is available.<br>
     　<br>
 
@@ -118,7 +91,7 @@
 
 </details>
 
-* **Background Rendering**&emsp;&emsp;<u>(when )</u><br>
+* **Background Rendering**<br>
     Renders current blend file from command line.<br>
     　<br>
 
@@ -132,11 +105,11 @@
 
 </details>
 
-* **Recreate RigidBody World**&emsp;&emsp;<u>(when )</u><br>
+* **Recreate RigidBody World**<br>
     Keep setting, recreate rigid world.<br>
     　<br>
 
-* **Set start/end frames rigid body world**&emsp;&emsp;<u>(when )</u><br>
+* **Set start/end frames rigid body world**<br>
     Start / end frame rigid world of sets to start / end frame rendering.<br>
     　<br>
 
@@ -150,7 +123,7 @@
 
 </details>
 
-* **Edit with external editor**&emsp;&emsp;<u>(when )</u><br>
+* **Edit with external editor**<br>
     Open text in an external editor you set on files page of custom.<br>
     　<br>
 
@@ -164,7 +137,7 @@
 
 </details>
 
-* **Scroll End**&emsp;&emsp;<u>(when )</u><br>
+* **Scroll End**<br>
     Scroll to bottom of screen.<br>
     　<br>
 
@@ -179,11 +152,11 @@
 
 </details>
 
-* **Select Vertex X=0**&emsp;&emsp;<u>(when )</u><br>
+* **Select Vertex X=0**<br>
     Select vertex of X=0.<br>
     　<br>
 
-* **Select Right Half**&emsp;&emsp;<u>(when )</u><br>
+* **Select Right Half**<br>
     Select right half of mesh (other settings too.<br>
     　<br>
 
@@ -197,15 +170,15 @@
 
 </details>
 
-* **3D Cursor Snap to Mesh**&emsp;&emsp;<u>(when )</u><br>
+* **3D Cursor Snap to Mesh**<br>
     (Please use shortcuts mesh surface under mouse move 3D cursor.<br>
     　<br>
 
-* **3D cursor to view**&emsp;&emsp;<u>(when )</u><br>
+* **3D cursor to view**<br>
     Move 3D cursor to location of center point of.<br>
     　<br>
 
-* **Hide 3D Cursor (move far**&emsp;&emsp;<u>(when )</u><br>
+* **Hide 3D Cursor (move far**<br>
     Pretend to hide 3D cursor to move far far away.<br>
     　<br>
 
@@ -219,7 +192,7 @@
 
 </details>
 
-* **Copy from other UV**&emsp;&emsp;<u>(when )</u><br>
+* **Copy from other UV**<br>
     Active UV unwrapping of selection can be copied from other UV.<br>
     　<br>
 
@@ -233,7 +206,7 @@
 
 </details>
 
-* **Toggle Show/Hide Groups**&emsp;&emsp;<u>(when )</u><br>
+* **Toggle Show/Hide Groups**<br>
     Switch Show / Hide group has.<br>
     　<br>
 
@@ -247,7 +220,7 @@
 
 </details>
 
-* **Paint Active Texture Slot**&emsp;&emsp;<u>(when )</u><br>
+* **Paint Active Texture Slot**<br>
     active texture slot slot active paint.<br>
     　<br>
 
@@ -261,7 +234,7 @@
 
 </details>
 
-* **Quick Edit (Advance**&emsp;&emsp;<u>(when )</u><br>
+* **Quick Edit (Advance**<br>
     Do quick editing in an external editor of additional files page of custom.<br>
     　<br>
 
@@ -275,15 +248,15 @@
 
 </details>
 
-* **Save View**&emsp;&emsp;<u>(when )</u><br>
+* **Save View**<br>
     Save current 3D view perspective.<br>
     　<br>
 
-* **Load View**&emsp;&emsp;<u>(when )</u><br>
+* **Load View**<br>
     Load to current 3D view perspective.<br>
     　<br>
 
-* **Delete View Save**&emsp;&emsp;<u>(when )</u><br>
+* **Delete View Save**<br>
     Removes all view save data.<br>
     　<br>
 
@@ -292,86 +265,6 @@
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
-
-### ◆ 「プロパティ」エリア > 「オブジェクト」タブ > 「トランスフォーム」パネル
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **シェイプキー名をオブジェクト名に**　　<u>( のみ )</u><br>
-    シェイプキーの名前をオブジェクト名と同じにします。<br>
-    　<br>
-
-
-### ◆ 「情報」エリア > 「ファイル」メニュー > 「外部データ」メニュー
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **全ての画像をtexturesフォルダに保存し直す**　　<u>( のみ )</u><br>
-    外部ファイルを参照している画像データを全てtexturesフォルダに保存し直します。<br>
-    　<br>
-
-* **texturesフォルダ内の未使用ファイルを隔離**　　<u>( のみ )</u><br>
-    このBlendファイルのあるフォルダのtextures内で、使用していないファイルをbackupフォルダに隔離します。<br>
-    　<br>
-
-* **「最近使ったファイル」をテキストで開く**　　<u>( のみ )</u><br>
-    「最近使ったファイル」をBlenderのテキストエディタで開きます。<br>
-    　<br>
-
-* **「ブックマーク」をテキストで開く**　　<u>( のみ )</u><br>
-    ファイルブラウザのブックマークをBlenderのテキストエディタで開きます。<br>
-    　<br>
-
-
-### ◆ 「3Dビュー」エリア > 「追加」メニュー > 「メッシュ」メニュー
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **四角ポリゴン球**　　<u>( のみ )</u><br>
-    四角ポリゴンのみで構成された球体メッシュを追加します。<br>
-    　<br>
-
-* **頂点のみ**　　<u>( のみ )</u><br>
-    1頂点のみのメッシュオブジェクトを3Dカーソルの位置に追加します。<br>
-    　<br>
-
-* **頂点グループごとに分離**　　<u>( のみ )</u><br>
-    頂点グループの適用されている部分ごとに分離したメッシュ群を作成します。<br>
-    　<br>
-
-
-
-### ◆ 「情報」エリア > 「ウィンドウ」メニュー
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **エディタータイプ**　　<u>( のみ )</u><br>
-    エディタータイプ変更のパイメニューです。<br>
-    　<br>
-
-* **UIの英語・日本語 切り替え**　　<u>( のみ )</u><br>
-    インターフェイスの英語と日本語を切り替えます。<br>
-    　<br>
 
 
 ### ◆ 「プロパティ」エリア > ヘッダー
@@ -383,7 +276,7 @@
 
 </details>
 
-* **プロパティタブを切り替え**　　<u>( のみ )</u><br>
+* **プロパティタブを切り替え**<br>
     プロパティのタブを順番に切り替えます。<br>
     　<br>
 
@@ -397,7 +290,7 @@
 
 </details>
 
-* **ベイク用の画像を作成**　　<u>( のみ )</u><br>
+* **ベイク用の画像を作成**<br>
     ベイクに使う新規画像を素早く用意可能です。<br>
     　<br>
 
@@ -411,7 +304,7 @@
 
 </details>
 
-* **バックグラウンドでレンダリング**　　<u>( のみ )</u><br>
+* **バックグラウンドでレンダリング**<br>
     コマンドラインから現在のblendファイルをレンダリングします。<br>
     　<br>
 
@@ -425,11 +318,11 @@
 
 </details>
 
-* **剛体ワールドを作り直す**　　<u>( のみ )</u><br>
+* **剛体ワールドを作り直す**<br>
     設定は維持して剛体ワールドを作り直します。<br>
     　<br>
 
-* **剛体ワールドの開始/終了フレームをセット**　　<u>( のみ )</u><br>
+* **剛体ワールドの開始/終了フレームをセット**<br>
     剛体ワールドの開始/終了フレームをレンダリングの開始/終了フレームへと設定します。<br>
     　<br>
 
@@ -443,7 +336,7 @@
 
 </details>
 
-* **外部エディターで編集**　　<u>( のみ )</u><br>
+* **外部エディターで編集**<br>
     ユーザー設定のファイルタブで設定した外部エディターでテキストを開きます。<br>
     　<br>
 
@@ -457,7 +350,7 @@
 
 </details>
 
-* **最後までスクロール**　　<u>( のみ )</u><br>
+* **最後までスクロール**<br>
     画面の一番下までスクロールします。<br>
     　<br>
 
@@ -472,11 +365,11 @@
 
 </details>
 
-* **X=0の頂点を選択**　　<u>( のみ )</u><br>
+* **X=0の頂点を選択**<br>
     X=0の頂点を選択する。<br>
     　<br>
 
-* **右半分を選択**　　<u>( のみ )</u><br>
+* **右半分を選択**<br>
     メッシュの右半分を選択します(その他設定も有)。<br>
     　<br>
 
@@ -490,15 +383,15 @@
 
 </details>
 
-* **メッシュに3Dカーソルをスナップ**　　<u>( のみ )</u><br>
+* **メッシュに3Dカーソルをスナップ**<br>
     マウス下のメッシュ面上に3Dカーソルを移動させます(ショートカットに登録してお使い下さい)。<br>
     　<br>
 
-* **視点位置に3Dカーソル移動**　　<u>( のみ )</u><br>
+* **視点位置に3Dカーソル移動**<br>
     視点の中心位置に3Dカーソルを移動させます。<br>
     　<br>
 
-* **3Dカーソルを非表示に(遥か遠くに)**　　<u>( のみ )</u><br>
+* **3Dカーソルを非表示に(遥か遠くに)**<br>
     3Dカーソルを遥か遠くに移動させて非表示のように見せかけます。<br>
     　<br>
 
@@ -512,7 +405,7 @@
 
 </details>
 
-* **他のUVからコピー**　　<u>( のみ )</u><br>
+* **他のUVからコピー**<br>
     選択部分のアクティブなUV展開を、他のUVからコピーしてきます。<br>
     　<br>
 
@@ -526,7 +419,7 @@
 
 </details>
 
-* **グループで表示/非表示を切り替え**　　<u>( のみ )</u><br>
+* **グループで表示/非表示を切り替え**<br>
     所属しているグループで表示/非表示を切り替えます。<br>
     　<br>
 
@@ -540,7 +433,7 @@
 
 </details>
 
-* **アクティブなテクスチャスロットを塗る**　　<u>( のみ )</u><br>
+* **アクティブなテクスチャスロットを塗る**<br>
     アクティブなペイントスロットをアクティブなテクスチャスロットにします。<br>
     　<br>
 
@@ -554,7 +447,7 @@
 
 </details>
 
-* **クイック編集 (拡張)**　　<u>( のみ )</u><br>
+* **クイック編集 (拡張)**<br>
     ユーザー設定のファイルタブで設定した追加の外部エディターでクイック編集を行います。<br>
     　<br>
 
@@ -568,15 +461,15 @@
 
 </details>
 
-* **視点のセーブ**　　<u>( のみ )</u><br>
+* **視点のセーブ**<br>
     現在の3Dビューの視点をセーブします。<br>
     　<br>
 
-* **視点のロード**　　<u>( のみ )</u><br>
+* **視点のロード**<br>
     現在の3Dビューに視点をロードします。<br>
     　<br>
 
-* **視点セーブを破棄**　　<u>( のみ )</u><br>
+* **視点セーブを破棄**<br>
     全ての視点セーブデータを削除します。<br>
     　<br>
 
