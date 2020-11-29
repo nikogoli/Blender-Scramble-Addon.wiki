@@ -11,11 +11,11 @@
 ### ◆ "Armature" Tab > "Pose Library" Panel
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_library_EG.png)
 
-</details open="True">
+</details>
 
 * **Move Pose**<br>
     Move the pose up or down in the active Pose Library.<br>
