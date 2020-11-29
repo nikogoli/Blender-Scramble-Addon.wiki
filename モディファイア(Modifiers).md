@@ -4,7 +4,7 @@
 ### ◆ "Properties" Area > "Modifiers" Tab
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_menu_EG.png)
 
@@ -46,7 +46,7 @@
 #### ◇Subdivision Surface Menu
 ---------------------------------------
 
-<details><summary>Sub menus (image)</summary>
+<details open="True"><summary>Sub menus (image)</summary>
 
 ![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_subsurf_EG.png)
 
@@ -56,19 +56,19 @@
     Add Subdivision Surface modifiers to the selected objects.<br>
     　<br>
 
-* **Delete Subdivision Surface**&emsp;&emsp;<u>(when objects with Subdivision Surface modifier are selected)</u><br>
+* **Delete Subdivision Surface**<br>
     Remove Subdivision Surface modifiers from the selected objects.<br>
     　<br>
 
-* **Set number of subdivisions when rendering**&emsp;&emsp;<u>(when objects with Subdivision Surface modifier are selected)</u><br>
+* **Set number of subdivisions when rendering**<br>
     Set 'number of subdivisions when rendering' property of the selected objects' Subdivision Surface modifiers.<br>
     　<br>
 
-* **Match number of subdivisions in viewport and rendering**&emsp;&emsp;<u>(when objects with Subdivision Surface modifier are selected)</u><br>
+* **Match number of subdivisions in viewport and rendering**<br>
     Match display states in viewport of all the selected objects' modifiers to the states during rendering, or vice verse.<br>
     　<br>
 
-* **Set Optimization**&emsp;&emsp;<u>(when objects with Subdivision Surface modifier are selected)</u><br>
+* **Set Optimization**<br>
     Set 'Optimal Display' property of the selected objects' Subdivision Surface modifiers.<br>
     　<br>
     　<br>
@@ -76,13 +76,13 @@
 #### ◇Armature Menu
 ---------------------------------------
 
-<details><summary>Sub menus (image)</summary>
+<details open="True"><summary>Sub menus (image)</summary>
 
 ![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_armature_EG.png)
 
 </details>
 
-* **Set 'Preserve Volume' property**&emsp;&emsp;<u>(when objects with Armature modifier are selected)</u><br>
+* **Set 'Preserve Volume' property**<br>
     Set 'Preserve Volume' property of the selected objects' Armature modifiers.<br>
     　<br>
     　<br>
@@ -91,11 +91,11 @@
 #### ◇Boolean Menu
 ---------------------------------------
 
-* **Add Boolean**&emsp;&emsp;<u>(when two or more objects are selected)</u><br>
+* **Add Boolean**<br>
     Add to the active object Boolean modifiers that refer to each of the other selected objects.<br>
     　<br>
 
-* **Add and Apply Boolean**&emsp;&emsp;<u>(when two or more objects are selected)</u><br>
+* **Add and Apply Boolean**<br>
     Add and apply to the active object Boolean modifiers that refer to each of the other selected objects.<br>
     　<br>
     　<br>
@@ -104,11 +104,11 @@
 #### ◇Curve Menu
 ---------------------------------------
 
-* **Add Curve**&emsp;&emsp;<u>(when mesh and curve objects are selected)</u><br>
+* **Add Curve**<br>
     Add to the active object Curve modifier that refers to the selected curve object.<br>
     　<br>
 
-* **Add Array and Curve**&emsp;&emsp;<u>(when mesh and curve objects are selected)</u><br>
+* **Add Array and Curve**<br>
     Add to the active object Array modifier and Curve modifier that refers to the selected curve object.<br>
     　<br>
 
@@ -121,7 +121,7 @@
 ### ◆ 「プロパティ」エリア > 「モディファイア」タブ
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_menu.png)
 
@@ -154,7 +154,7 @@
     選択された各オブジェクトの全てのモディファイアにおいて、ビューとレンダリングにおける表示状態をどちらかの状態に一致させます。<br>
     　<br>
 
-* **モディファイア適用 + オブジェクト統合**　　<u>( 2つ以上のオブジェクトを選択時のみ )</u><br>
+* **モディファイア適用 + オブジェクト統合**<br>
     選択された各オブジェクトにおいて全てのモディファイアを適用し、アクティブなオブジェクトに統合します。<br>
     　<br>
     　<br>
@@ -163,7 +163,7 @@
 #### ◇サブディビジョンサーフェスのメニュー
 ---------------------------------------
 
-<details><summary>サブメニュー(画像)</summary>
+<details open="True"><summary>サブメニュー(画像)</summary>
 
 ![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_subsurf.png)
 
@@ -173,19 +173,19 @@
     選択された各オブジェクトにサブディビジョンサーフェスモディファイアを追加します。<br>
     　<br>
 
-* **サブディビジョンサーフェスを削除**　　<u>( サブディビジョンサーフェスが設定されたオブジェクトを選択時のみ )</u><br>
+* **サブディビジョンサーフェスを削除**<br>
     選択された各オブジェクトのサブディビジョンサーフェスモディファイアを削除します。<br>
     　<br>
 
-* **レンダリング時の細分化数を設定**　　<u>( サブディビジョンサーフェスが設定されたオブジェクトを選択時のみ )</u><br>
+* **レンダリング時の細分化数を設定**<br>
     選択された各オブジェクトのサブディビジョンサーフェスモディファイアの、レンダリング時の細分化数を設定します。<br>
     　<br>
 
-* **プレビューとレンダリングの細分化数を揃える**　　<u>( サブディビジョンサーフェスが設定されたオブジェクトを選択時のみ )</u><br>
+* **プレビューとレンダリングの細分化数を揃える**<br>
     選択された各オブジェクトにおいて、サブディビジョンサーフェスモディファイアの細分化数をプレビュー時とレンダリング時のどちらかの状態に一致させます。<br>
     　<br>
 
-* **最適化表示を設定**　　<u>( サブディビジョンサーフェスが設定されたオブジェクトを選択時のみ )</u><br>
+* **最適化表示を設定**<br>
     選択された各オブジェクトのサブディビジョンサーフェスモディファイアの、最適化表示を設定します。<br>
     　<br>
     　<br>
@@ -194,13 +194,13 @@
 #### ◇アーマチュアのメニュー
 ---------------------------------------
 
-<details><summary>サブメニュー(画像)</summary>
+<details open="True"><summary>サブメニュー(画像)</summary>
 
 ![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_armature.png)
 
 </details>
 
-* **「体積を維持」を設定**　　<u>( アーマチュアが設定されたオブジェクトを選択時のみ )</u><br>
+* **「体積を維持」を設定**<br>
     選択された各オブジェクトのアーマチュアモディファイアの、「体積を維持」を設定します。<br>
     　<br>
     　<br>
@@ -209,11 +209,11 @@
 #### ◇ブーリアンのメニュー
 ---------------------------------------
 
-* **ブーリアンを追加**　　<u>( 2つ以上のオブジェクトを選択時のみ )</u><br>
+* **ブーリアンを追加**<br>
     アクティブオブジェクトに対し、他の選択オブジェクトそれぞれを対象にしたブーリアンモディファイアを追加します。<br>
     　<br>
 
-* **ブーリアンを追加 + 適用**　　<u>( 2つ以上のオブジェクトを選択時のみ )</u><br>
+* **ブーリアンを追加 + 適用**<br>
     アクティブオブジェクトに対し、他の選択オブジェクトそれぞれを対象にしたブーリアンモディファイアを追加し、適用します。<br>
     　<br>
     　<br>
@@ -222,11 +222,11 @@
 #### ◇カーブのメニュー
 ---------------------------------------
 
-* **カーブを追加**　　<u>( メッシュオブジェクトとカーブオブジェクトを選択時のみ )</u><br>
+* **カーブを追加**<br>
     アクティブなオブジェクトに対し、選択されたカーブオブジェクトを対象にしたカーブモディファイアを追加します。<br>
     　<br>
 
-* **配列複製とカーブを追加**　　<u>( メッシュオブジェクトとカーブオブジェクトを選択時のみ )</u><br>
+* **配列複製とカーブを追加**<br>
     アクティブなオブジェクトに対して配列複製モディファイアを追加し、さらに選択されたカーブオブジェクトを対象にしたカーブモディファイアを追加します。<br>
     　<br>
 
