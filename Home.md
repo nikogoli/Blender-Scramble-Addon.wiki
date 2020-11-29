@@ -1,4 +1,4 @@
-<details><summary>nikogoliが変更した暫定版のページ　　11/18 update</summary>
+<details><summary>nikogoliが変更した暫定版のページ　　11/29 update</summary>
 
 * **[UV(UV)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/UV(UV))**
 * **[アーマチュア(Armature)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%A2%E3%83%BC%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2(Armature))**
@@ -6,6 +6,8 @@
 * **[カーブ(Curve)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/カーブ(Curve))**
 * **[頂点カラー(Vertex Colors)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E9%A0%82%E7%82%B9%E3%82%AB%E3%83%A9%E3%83%BC(Vertex-Colors))**
 * **[画像(Image)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E7%94%BB%E5%83%8F(Image))**
+* **[トップバー(Topbar)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%88%E3%83%83%E3%83%97%E3%83%90%E3%83%BC(Topbar))**
+* ファイル(File)とレンダー(Render)はトップバー(Topbar)に統合
 </details>
 
 ---------------------------------------
