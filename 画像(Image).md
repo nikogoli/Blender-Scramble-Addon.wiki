@@ -110,7 +110,7 @@
 
 * **Match ALL Image Names to File Names**<br>
     Change all images' names to their linked files' names.<br>
-    Names of the images that have no links are not changed.<br>
+    Names of images that have no links are not changed.<br>
     　<br>
 
 * **Reload All Images**<br>
@@ -223,6 +223,7 @@
 
 * **全ての画像名をファイル名に揃える**<br>
     全ての画像の名前を、リンク先の画像ファイルの名前に変更します。<br>
+    リンク先がない画像の名前は変更されません。<br>
     　<br>
 
 * **全ての画像を再読み込み**<br>
