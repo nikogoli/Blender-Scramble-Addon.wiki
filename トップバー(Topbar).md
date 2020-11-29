@@ -179,7 +179,7 @@
 ### ◆ Topbar > "File" Menu > "External Data" Menu
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/file_external_EG.png)
 
