@@ -326,13 +326,15 @@
 
 </details>
 
-* **Editor Type**<br>
-    This is a pie menu of editor type change.<br>
+* **Switch UI Language (English/Japanese)**<br>
+    Switch interface language between English and Japanese.<br>
     　<br>
 
-* **Switch UI English/Japanese**<br>
-    Switch interface English, Japan,.<br>
+* **Pie menu : Editor Type**<br>
+    Switch editor types of the area.<br>
+    This function cannot use in Topbar, so please use this by assigning shortcut.<br>
     　<br>
+
 
 </div></details>
 
@@ -348,13 +350,15 @@
 
 </details>
 
-* **エディタータイプ**<br>
-    エディタータイプ変更のパイメニューです。<br>
+* **UIの言語を切り替え (英語⇔日本語)**<br>
+    インターフェイスの表示言語を、英語と日本語で切り替えます。<br>
     　<br>
 
-* **UIの英語・日本語 切り替え**<br>
-    インターフェイスの英語と日本語を切り替えます。<br>
+* **パイメニュー：エディター**<br>
+    そのエリアのエディタータイプを切り替えます。<br>
+    この機能はトップバーでは使えないため、ショートカットを登録して利用してください。<br>
     　<br>
+
 
 </div></details>
 
@@ -375,12 +379,12 @@
 
 </details>
 
-* **Editor Type**<br>
-    This is a pie menu of editor type change.<br>
+* **Update Blender-Scramble-Addon**<br>
+    Download 'Blender-Scramble-Addon' and update to it.<br>
     　<br>
 
-* **Switch UI English/Japanese**<br>
-    Switch interface English, Japan,.<br>
+* **Toggle Display of 'On/Off Additional Items'**<br>
+    Show or hide 'turn on/off additional items' buttons displayed at end of menus added by the add-on.<br>
     　<br>
 
 </div></details>
@@ -397,12 +401,12 @@
 
 </details>
 
-* **エディタータイプ**<br>
-    エディタータイプ変更のパイメニューです。<br>
+* **Blender-Scramble-Addonを更新**<br>
+    Blender-Scramble-Addonをダウンロードし、更新します。<br>
     　<br>
 
-* **UIの英語・日本語 切り替え**<br>
-    インターフェイスの英語と日本語を切り替えます。<br>
+* **「追加項目のオン/オフ」の表示を切り替え**<br>
+    アドオンで追加されたメニューの末尾にある、「追加項目のオン/オフ」ボタンの表示/非表示を切り替えます。<br>
     　<br>
 
 </div></details>
