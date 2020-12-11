@@ -19,7 +19,7 @@
     　<br>
 
 * **Remove Empty Material Slots**<br>
-    Remove all material slots that any material has not been assigned to.<br>
+    Remove all material slots of the active object that any material has not been assigned to.<br>
     　<br>
 
 * **Remove Unassigned Material**<br>
@@ -56,7 +56,7 @@
     　<br>
 
 * **空のマテリアルスロット削除**<br>
-    マテリアルが割り当てられていないマテリアルスロットを全て削除します。<br>
+    アクティブなオブジェクトにおいて、マテリアルが割り当てられていないマテリアルスロットを全て削除します。<br>
     　<br>
 
 * **使用されていないマテリアルを削除**<br>
