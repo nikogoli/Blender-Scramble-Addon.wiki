@@ -1,10 +1,10 @@
 > ページ内リンク　(Internal Links)
-> * [シェーダーエディターの「ビュー」メニューの機能　/　Functions in "View" Menu at Shader Editor](#view)
 > * [シェーダーエディターの「ノード」メニューの機能　/　Functions in "Node" Menu at Shader Editor](#node)
+> * [シェーダーエディターの「ビュー」メニューの機能　/　Functions in "View" Menu at Shader Editor](#view)
 > 　　
 
-<h2 id="view">シェーダーエディターの「ビュー」メニューの機能　/　Functions in "View" Menu at Shader Editor</h2>
-
+<h2 id="node">シェーダーエディターの「ノード」メニューの機能</h2>
+<h2>Functions in "Node" Menu at Shader Editor</h2>
 
 <details><summary><strong>English</strong></summary><div>
 
@@ -13,7 +13,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/node_node_EG.png)
 
 </details>
 
@@ -31,12 +31,12 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/node_node.png)
 
 </details>
 
 * **ノードツリーを他のマテリアルにコピー**<br>
-    表示しているシェーダーノードを他のマテリアルにコピーします。<br>
+    アクティブなマテリアルの全てのノードを他のマテリアルにコピーします。<br>
     　<br>
 
 </div></details>
@@ -46,7 +46,9 @@
 ---------------------------------------
 
 
-<h2 id="view">シェーダーエディターの「ノード」メニューの機能　/　Functions in "Node" Menu at Shader Editor</h2>
+<h2 id="view">シェーダーエディターの「ビュー」メニューの機能</h2>
+<h2>Functions in "View" Menu at Shader Editor</h2>
+
 
 <details><summary><strong>English</strong></summary><div>
 
@@ -55,7 +57,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/node_view_EG.png)
 
 </details>
 
@@ -80,7 +82,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/node_view.png)
 
 </details>
 
