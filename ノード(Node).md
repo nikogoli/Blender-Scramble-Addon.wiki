@@ -3,8 +3,7 @@
 > * [シェーダーエディターの「ビュー」メニューの機能　/　Functions in "View" Menu at Shader Editor](#view)
 > 　　
 
-<h2 id="node">シェーダーエディターの「ノード」メニューの機能</h2>
-<h2>Functions in "Node" Menu at Shader Editor</h2>
+<h2 id="node">シェーダーエディターの「ノード」メニューの機能<br>Functions in "Node" Menu at Shader Editor</h2>
 
 <details><summary><strong>English</strong></summary><div>
 
@@ -46,8 +45,7 @@
 ---------------------------------------
 
 
-<h2 id="view">シェーダーエディターの「ビュー」メニューの機能</h2>
-<h2>Functions in "View" Menu at Shader Editor</h2>
+<h2 id="view">シェーダーエディターの「ビュー」メニューの機能<br>Functions in "View" Menu at Shader Editor</h2>
 
 
 <details><summary><strong>English</strong></summary><div>
