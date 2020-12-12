@@ -1,22 +1,100 @@
+> ページ内リンク　(Internal Links)
+> * [シェーダーエディターの「ビュー」メニューの機能　/　Functions in "View" Menu at Shader Editor](#view)
+> * [シェーダーエディターの「ノード」メニューの機能　/　Functions in "Node" Menu at Shader Editor](#node)
+> 　　
 
-* **「ノードエディター」エリア > 「ノード」メニュー**
-* **―("Node Editor" Area > "Node" Menu)**
-    * **このシェーダーノードを他マテリアルにコピー**
-    * **―(Copy to other material shader node)**
-        * 表示しているシェーダーノードを他のマテリアルにコピーします
-        * ―(Copies of other material shader nodes are displayed)
+<h2 id="view">シェーダーエディターの「ビュー」メニューの機能　/　Functions in "View" Menu at Shader Editor</h2>
 
-* **「ノードエディター」エリア > 「ビュー」メニュー**
-* **―("Node Editor" Area > "View" Menu)**
-    * **パネル表示切り替え(モードA)**
-    * **―(Toggle Panel (mode A))**
-        * プロパティ/ツールシェルフの「両方表示」/「両方非表示」をトグルします
-        * ―(properties/tool shelf "both display" / "both hide" toggle)
-    * **パネル表示切り替え(モードB)**
-    * **―(Toggle Panel (mode B))**
-        * 「パネル両方非表示」→「ツールシェルフのみ表示」→「プロパティのみ表示」→「パネル両方表示」のトグル
-        * ―("Panel both hide" => show only tool shelf => show only properties => "Panel both display" for toggle)
-    * **パネル表示切り替え(モードC)**
-    * **―(Toggle Panel (mode C))**
-        * 「パネル両方非表示」→「ツールシェルフのみ表示」→「プロパティのみ表示」... のトグル
-        * ―("Panel both hide" => "show only tool shelf => show only properties. toggle)
+
+<details><summary><strong>English</strong></summary><div>
+
+### ◆ "Shader Editor" Area > "Node" Menu
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Copy Node Tree to Other Materials**<br>
+    Copy all of active material's nodes to other material.<br>
+    　<br>
+
+</div></details>
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「シェーダーエディター」エリア > 「ノード」メニュー
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **ノードツリーを他のマテリアルにコピー**<br>
+    表示しているシェーダーノードを他のマテリアルにコピーします。<br>
+    　<br>
+
+</div></details>
+
+---------------------------------------
+
+---------------------------------------
+
+
+<h2 id="view">シェーダーエディターの「ノード」メニューの機能　/　Functions in "Node" Menu at Shader Editor</h2>
+
+<details><summary><strong>English</strong></summary><div>
+
+### ◆ "Shader Editor" Area > "View" Menu
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Toggle Panel : 'BOTH'**<br>
+    Toggele "Show BOTH of Sidebar and Toolbar" and "Hide BOTH of them".<br>
+    　<br>
+
+* **Toggle Panel : 'IN-TURN'**<br>
+    Switch "Hide BOTH of sidebar and toolbar" to "Show ONLY toolbar" to "Show ONLY sidebar" to "Show BOTH".<br>
+    　<br>
+
+* **Toggle Panel : 'ONE-SIDE'**<br>
+    Switch "Hide BOTH of sidebar and toolbar" to "Show ONLY toolbar" to "Show ONLY sidebar".<br>
+    　<br>
+
+</div></details>
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+### ◆ 「シェーダーエディター」エリア > 「ビュー」メニュー
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **パネル表示切り替え：「両方」**<br>
+    『サイドバー/ツールバーの両方を表示』と『両方を隠す』を切り替えます。<br>
+    　<br>
+
+* **パネル表示切り替え：「順番」**<br>
+    「両方を隠す → ツールバーのみ表示 → サイドバーのみ表示 → 両方を表示」の順で切り替えます。<br>
+    　<br>
+
+* **パネル表示切り替え：「片方」**<br>
+    「両方を隠す → ツールバーのみ表示 → サイドバーのみ表示」の順で切り替えます。<br>
+    　<br>
+
+
+</div></details>
