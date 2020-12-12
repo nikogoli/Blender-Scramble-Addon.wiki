@@ -86,6 +86,14 @@
 
 </details>
 
+* **With Selected Vetices**<br>
+    Create a new vertex group which selected vertices are assigned to.<br>
+    　<br>
+
+* **Active Only**<br>
+    Select vertices in the active group only.<br>
+    　<br>
+
 * **Remove Groups with Specific Name**<br>
     Removes all vertex groups that contain a designated text.<br>
     　<br>
@@ -120,6 +128,14 @@
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/vert_group_panel.png)
 
 </details>
+
+* **選択した頂点で作成**<br>
+    選択している頂点が割り当てられた頂点グループを、新規に作成します。<br>
+    　<br>
+
+* **アクティブのみ**<br>
+    アクティブな頂点グループの頂点のみが選択された状態にします。<br>
+    　<br>
 
 * **特定の名前の頂点グループを削除**<br>
     指定した文字列が名前に含まれている頂点グループを全て削除します。<br>
