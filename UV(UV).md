@@ -24,7 +24,7 @@
     　<br>
 
 * **Delete specific UVs together**<br>
-    Removes the selected objects' UV Maps with specific name.<br>
+    Remove the selected objects' UV Maps with specific name.<br>
     (Enabled when two or more objects are selected)<br>
     　<br>
 

@@ -95,7 +95,7 @@
     　<br>
 
 * **Remove Groups with Specific Name**<br>
-    Removes all vertex groups that contain a designated text.<br>
+    Remove all vertex groups that contain a designated text.<br>
     　<br>
 
 * **Remove Empty Vertex Groups**<br>
@@ -103,7 +103,7 @@
     　<br>
 
 * **Remove Zero-Weight Vertices from All Groups**<br>
-    Removes vertices which weights are zero from all vertex groups.<br>
+    Remove vertices which weights are zero from all vertex groups.<br>
     　<br>
 
 * **Normalize All Vertex Groups**<br>
@@ -111,7 +111,7 @@
     　<br>
 
 * **Remove Low-Weight Vertices**<br>
-    Removes vertices which weights are below a limit from the active vertex group.<br>
+    Remove vertices which weights are below a limit from the active vertex group.<br>
     　<br>
 
 </div></details>
