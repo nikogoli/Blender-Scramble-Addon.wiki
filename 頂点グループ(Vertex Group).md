@@ -94,6 +94,10 @@
     Select vertices in the active group only.<br>
     　<br>
 
+* **Add Mirrored**<br>
+    For the active vertex group, add its copy with flipped weight and name.<br>
+    　<br>
+
 * **Remove Groups with Specific Name**<br>
     Remove all vertex groups that contain a designated text.<br>
     　<br>
@@ -135,6 +139,10 @@
 
 * **アクティブのみ**<br>
     アクティブな頂点グループの頂点のみが選択された状態にします。<br>
+    　<br>
+
+* **反転コピー追加**<br>
+    アクティブな頂点グループについて、ウェイトおよび名前を反転したコピーを追加します。<br>
     　<br>
 
 * **特定の名前の頂点グループを削除**<br>
