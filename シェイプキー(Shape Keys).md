@@ -1,31 +1,163 @@
+> ページ内リンク　(Internal Links)
+> * [シェイプキーリストの「▼ボタン」メニューの機能　/　Functions in "▼ Button" at Shape Key List](#special)
+> * [オブジェクトデータタブの「シェイプキー」パネルの機能　/　Functions in "Shape Key" Panel at Object Tab](#panel)
+> 　　
 
-* **「プロパティ」エリア > 「オブジェクトデータ」タブ > シェイプキーリスト右の▼**
-* **―("Properties" Area > "Object" Tab > ShapeKeys List Right ▼)**
-    * **シェイプキーを複製**
-    * **―(Duplicate Shape Key)**
-        * アクティブなシェイプキーを複製します
-        * ―(Duplicate active shape key)
-    * **全てのシェイプにキーフレームを打つ**
-    * **―(Insert keyframes to all shapes)**
-        * 現在のフレームに、全てのシェイプのキーフレームを挿入します
-        * ―(Inserts keyframe for all shapes on current frame)
-    * **最上段を選択**
-    * **―(Select Top)**
-        * 一番上のシェイプキーを選択します
-        * ―(Select top shape key)
-    * **最下段を選択**
-    * **―(Select Bottom)**
-        * 一番下のシェイプキーを選択します
-        * ―(Select bottom shape key)
-    * **現在の形状を保持して全シェイプ削除**
-    * **―(Remove all shapes and hold current configuration)**
-        * 現在のメッシュの形状を保持しながら全シェイプキーを削除します
-        * ―(Remove all shape key while maintaining shape of current mesh)
-    * **同名のシェイプキー同士をドライバでリンク**
-    * **―(Link shape keys same name by driver)**
-        * 他の選択オブジェクトのシェイプキーの動作を、アクティブなオブジェクトにドライバでリンクします
-        * ―(Behavior of selection of other shape key drivers link active object)
-    * **全シェイプを無効化/有効化**
-    * **―(Disable/Enable All Shapes)**
-        * 全てのシェイプキーを無効化、もしくは有効化します
-        * ―(All shape key to disable or enable the)
+
+<h2 id="special">シェイプキーリストの「▼ボタン」メニューの機能<br>Functions in "▼ Button" at Shape Key List</h2>
+
+<details><summary><strong>English</strong></summary><div>
+
+
+### ◆ "Properties" Area > "Object" Tab > ▼ Button
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Duplicate Shape Key**<br>
+    Duplicate active shape key.<br>
+    　<br>
+
+* **Link Shape Keys with Same Name by Driverr**<br>
+    Add drivers to selected objects' shape keys, and make them follow the active object's shape keys with same name.<br>
+    　<br>
+
+* **Select Top / Bottom**<br>
+    Select the top / bottom vertex groups.<br>
+    　<br>
+
+
+</div></details>
+
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「プロパティ」エリア > 「オブジェクトデータ」タブ > ▼ボタン
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **シェイプキーを複製**<br>
+    アクティブなシェイプキーを複製します。<br>
+    　<br>
+
+* **同名のシェイプキー同士をドライバでリンク**<br>
+    選択された各オブジェクトのシェイプキーにドライバーを追加し、アクティブなオブジェクトが持つ同名のシェイプキーの値に追随させます。<br>
+    　<br>
+
+* **一番上 / 下を選択**<br>
+    一番上 / 下の頂点グループを選択します。<br>
+    　<br>
+
+
+</div></details>
+
+
+<h2 id="panel">オブジェクトデータタブの「シェイプキー」パネルの機能<br>Functions in "Shape Key" Panel at Object Data Tab</h2>
+
+<details><summary><strong>English</strong></summary><div>
+
+
+### ◆ "Properties" Area > "Object Data" Tab > "Shape Key" Panel
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Disable / Enable All Shapes**<br>
+    Enable or disable all shape keys.<br>
+    　<br>
+
+* **Merge All Keys into Basis**<br>
+    Merge all shape keys and make the current shape as the mesh's basis shape.<br>
+    　<br>
+
+* **Merge All Keys and Switch with Basis**<br>
+    Merge all shape keys into a new basis key and set the original basis key as a new shape key.<br>
+    　<br>
+
+* **Insert keyframes to all shapes**<br>
+    Inserts keyframe for all shapes on current frame.<br>
+    　<br>
+
+* **Merge All Non-Basis Keys into One**<br>
+    Merge all non-basis shape keys into a new key.<br>
+    　<br>
+
+* **Merge Non-Basis Keys Above Active into One**<br>
+    Merge non-basis shape keys above the active key into a new one.<br>
+    　<br>
+
+* **Insert Keyframes for All Shapes**<br>
+    Insert keyframe for all shapes' values on the current frame.<br>
+    　<br>
+
+* **Insert Keyframes for Each with Interval**<br>
+    Insert zero-and-positive-value keyframes for each shape keys with designated interval.<br>
+    　<br>
+
+* **Insert Keyframe for Active with Interval**<br>
+    Insert zero-and-positive-value keyframes for active shape key with designated interval.<br>
+    　<br>
+
+</div></details>
+
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「プロパティ」エリア > 「オブジェクトデータ」タブ > 「シェイプキー」パネル
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **全シェイプを無効化/有効化**<br>
+    全てのシェイプキーを無効化、もしくは有効化します。<br>
+    　<br>
+
+* **全てのキーをベースキーに統合**<br>
+    全てのシェイプキーを統合し、メッシュの基本の形状を現在のシェイプに変更します。<br>
+    　<br>
+
+* **全てのキーを統合＋ベースキーと入れ替え**<br>
+    全てのシェイプキーを統合したものをベースキーとし、元のベースキーを新しいシェイプキーに設定します。<br>
+    　<br>
+
+* **ベース以外の全てのキーを1つに統合**<br>
+    ベースキー以外の全てのシェイプキーを統合し、新しいシェイプキーを作成します。<br>
+    　<br>
+
+* **アクティブより上のキーを1つに統合**<br>
+    アクティブなシェイプキーよりも上に位置するベースキー以外のシェイプキーを統合し、新しいシェイプキーを作成します。<br>
+    　<br>
+
+* **全てのシェイプにキーフレームを挿入**<br>
+    現在のフレームにおいて、それぞれのシェイプの値にキーフレームを挿入します。<br>
+    　<br>
+
+* **一定の間隔で各シェイプにキーフレームを挿**<br>
+    それぞれのシェイプキーについて、指定した間隔で0と正の値のキーフレームを挿入します。<br>
+    　<br>
+
+* **一定の間隔でアクティブなシェイプにキーフレームを挿入**<br>
+    アクティブなシェイプキーに対して、指定した間隔で0と正の値のキーフレームを挿入します。<br>
+    　<br>
+
+
+</div></details>
