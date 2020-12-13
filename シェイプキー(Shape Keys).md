@@ -9,12 +9,12 @@
 <details><summary><strong>English</strong></summary><div>
 
 
-### ◆ "Properties" Area > "Object" Tab > ▼ Button
+### ◆ "Properties" Area > "Shape Key" List > ▼ Button
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key_special.png)
 
 </details>
 
@@ -37,12 +37,12 @@
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
 
-### ◆ 「プロパティ」エリア > 「オブジェクトデータ」タブ > ▼ボタン
+### ◆ 「プロパティ」エリア > 「シェイプキー」リスト > ▼ボタン
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key_list.png)
 
 </details>
 
@@ -72,7 +72,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key_panel_EG.png)
 
 </details>
 
@@ -123,7 +123,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key_panel.png)
 
 </details>
 
@@ -151,7 +151,7 @@
     現在のフレームにおいて、それぞれのシェイプの値にキーフレームを挿入します。<br>
     　<br>
 
-* **一定の間隔で各シェイプにキーフレームを挿**<br>
+* **一定の間隔で各シェイプにキーフレームを挿入**<br>
     それぞれのシェイプキーについて、指定した間隔で0と正の値のキーフレームを挿入します。<br>
     　<br>
 
