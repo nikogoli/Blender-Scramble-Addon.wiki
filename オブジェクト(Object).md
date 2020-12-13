@@ -1,33 +1,4 @@
 
-* **「プロパティ」エリア > 「オブジェクト」タブ**
-* **―("Properties" Area > "Object" Tab)**
-    * **オブジェクト名をデータ名に**
-    * **―(Object name to data name)**
-        * オブジェクト名をリンクしているデータ名に設定します
-        * ―(Set data name linked to object name)
-    * **データ名をオブジェクト名に**
-    * **―(Data name to object name)**
-        * データ名をリンクしているオブジェクト名に設定します
-        * ―(Sets data linked to object name)
-    * **オブジェクト名をコピー**
-    * **―(Copy Object Name)**
-        * オブジェクト名をクリップボードにコピーします
-        * ―(Copy to Clipboard object name)
-    * **データ名をコピー**
-    * **―(Copy Data Name)**
-        * データ名をクリップボードにコピーします
-        * ―(Copies data to Clipboard)
-
-* **「プロパティ」エリア > 「オブジェクト」タブ > 「表示」パネル**
-* **―("Properties" Area > "Object" Tab > "Display" Panel)**
-    * **表示設定をコピー**
-    * **―(Copy Display Setting)**
-        * この表示設定を他の選択オブジェクトにコピーします
-        * ―(Copy selected objects of other display settings)
-
-
-
-
 * **「3Dビュー」エリア > 「オブジェクト」モード > 「Ctrl + L」キー**
 * **―("3D View" Area > "Object" Mode > "Ctrl + L" Key)**
     * **オブジェクト名を同じに**
