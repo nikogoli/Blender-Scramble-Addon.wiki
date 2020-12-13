@@ -14,7 +14,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key_special.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key_special_EG.png)
 
 </details>
 
@@ -42,7 +42,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key_list.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key_special.png)
 
 </details>
 
@@ -72,7 +72,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key_panel_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key_menu_EG.png)
 
 </details>
 
@@ -123,7 +123,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key_panel.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key_menu.png)
 
 </details>
 
