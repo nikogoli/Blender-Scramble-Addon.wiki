@@ -1,4 +1,4 @@
-<h2 id="mesh">3Dビューポートの「追加→メッシュ」メニュー　　"Add => Mesh" Menu at 3D Viewport</h2>
+<h2 id="mesh">3Dビューポートの「追加→メッシュ」メニュー /<br> "Add => Mesh" Menu at 3D Viewport</h2>
 
 <details><summary><strong>English</strong></summary><div>
 
@@ -51,6 +51,8 @@
 </div></details>
 
 
+<h2 id="property">プロパティエリアのヘッダー / Header at Property Area</h2>
+
 <details><summary><strong>English</strong></summary><div>
 
 
@@ -67,33 +69,30 @@
     Switch properties tab in turn.<br>
     　<br>
 
+</div></details>
 
-### ◆ "Properties" Area > "Render" Tab > "Bake" Panel
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「プロパティ」エリア > ヘッダー
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
 
 </details>
 
-* **New image for bake**<br>
-    New images used to bake quickly, is available.<br>
+* **プロパティタブを切り替え**<br>
+    プロパティのタブを順番に切り替えます。<br>
     　<br>
 
+</div></details>
 
-### ◆ "Properties" Area > "Render" Tab > "Render" Panel
----------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Background Rendering**<br>
-    Renders current blend file from command line.<br>
-    　<br>
+<details><summary><strong>English</strong></summary><div>
 
 
 ### ◆ "Properties" Area > "Scene" Tab > "Rigid Body World" Panel
@@ -264,49 +263,6 @@
 
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
-
-
-
-### ◆ 「プロパティ」エリア > ヘッダー
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **プロパティタブを切り替え**<br>
-    プロパティのタブを順番に切り替えます。<br>
-    　<br>
-
-
-### ◆ 「プロパティ」エリア > 「レンダー」タブ > 「ベイク」パネル
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **ベイク用の画像を作成**<br>
-    ベイクに使う新規画像を素早く用意可能です。<br>
-    　<br>
-
-
-### ◆ 「プロパティ」エリア > 「レンダー」タブ > 「レンダー」パネル
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **バックグラウンドでレンダリング**<br>
-    コマンドラインから現在のblendファイルをレンダリングします。<br>
-    　<br>
 
 
 ### ◆ 「プロパティ」エリア > 「シーン」タブ > 「剛体ワールド」パネル
