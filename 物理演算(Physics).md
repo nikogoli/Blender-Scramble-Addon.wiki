@@ -9,8 +9,8 @@
 
 </details>
 
-* **Copy ForceField Settings**<br>
-    Copy selection of other force field for active object.<br>
+* **Copy Force Field Setting**<br>
+    Copy active object's Force Field settings to  other selected objects.<br>
     　<br>
 
 
@@ -23,8 +23,8 @@
 
 </details>
 
-* **Link Cloth Setting**<br>
-    Cloth simulation for active object copies to other selected objects.<br>
+* **Copy Cloth Setting**<br>
+    Copy active object's Cloth simulation settings to other selected objects.<br>
     　<br>
 
 
@@ -37,8 +37,8 @@
 
 </details>
 
-* **Copy Dynamic Paint Settings**<br>
-    Dynamic paint on an active object copies to other selected objects.<br>
+* **Copy Dynamic Paint Setting**<br>
+    Copy active object's Dynamic paint settings to other selected objects.<br>
     　<br>
 
 
@@ -51,8 +51,8 @@
 
 </details>
 
-* **Copy Soft Body Settings**<br>
-    Sets active object soft copies to other selected objects.<br>
+* **Copy Soft Body Setting**<br>
+    Copy active object's Soft Body settings to other selected objects.<br>
     　<br>
 
 
@@ -65,8 +65,8 @@
 
 </details>
 
-* **Copy rigid body setting**<br>
-    Copy selected objects of other rigid set of active objects.<br>
+* **Copy Rigid Body Setting**<br>
+    Copy active object's Rigid Body settings to other selected objects.<br>
     　<br>
 
 
@@ -79,16 +79,16 @@
 
 </details>
 
-* **Copy rigidbody constraints settings**<br>
-    Copies selected objects for other rigid constraints on active object.<br>
+* **Copy Rigid Body Constraint Setting**<br>
+    Copy active object's Rigid Body Constraint settings to other selected objects.<br>
     　<br>
 
-* **Reset rigid body constraint limits**<br>
-    Initializes rigid constraints of active object limit settings group.<br>
+* **Reset Rigid Body Constraint's Limit Setting**<br>
+    Initialize 'Limits' settings of the active object's rigid body constraint.<br>
     　<br>
 
-* **Invert rigidbody constraints limits**<br>
-    Minimum limit settings of rigid constraints of active object and reverses maximum.<br>
+* **Reverse Rigid Body Constraint's Limit Setting**<br>
+    Reverse Minimum abd Maximum values in the 'Limits' settings of the active object's rigid body constraint.<br>
     　<br>
 
 
@@ -123,7 +123,7 @@
 </details>
 
 * **クロスの設定をリンク**<br>
-    アクティブオブジェクトのクロスシミュレーション設定を、他の選択オブジェクトにコピーします。<br>
+    アクティブなオブジェクトのクロスシミュレーションの設定を、他の選択オブジェクトにコピーします。<br>
     　<br>
 
 
@@ -164,8 +164,8 @@
 
 </details>
 
-* **剛体設定をコピー**<br>
-    アクティブなオブジェクトの剛体設定を、他の選択オブジェクトにコピーします。<br>
+* **リジッドボディの設定をコピー**<br>
+    アクティブなオブジェクトのリジッドボディの設定を、他の選択オブジェクトにコピーします。<br>
     　<br>
 
 
@@ -178,16 +178,16 @@
 
 </details>
 
-* **剛体コンストレイント設定をコピー**<br>
-    アクティブなオブジェクトの剛体コンストレイント設定を、他の選択オブジェクトにコピーします。<br>
+* **リジッドボディコンストレイントの設定をコピー**<br>
+    アクティブなオブジェクトのリジッドボディコンストレイントの設定を、他の選択オブジェクトにコピーします。<br>
     　<br>
 
-* **剛体コンストレイントの制限を初期化**<br>
-    アクティブなオブジェクトの剛体コンストレイントの制限設定群を初期化します。<br>
+* **リジッドボディコンストレイントのリミット設定を初期化**<br>
+    アクティブなオブジェクトのリジッドボディコンストレイントの、リミットの設定を初期化します。<br>
     　<br>
 
-* **剛体コンストレイントの制限を反転**<br>
-    アクティブなオブジェクトの剛体コンストレイントの制限設定の最小と最大を反転させます。<br>
+* **リジッドボディコンストレイントのリミット設定を反転**<br>
+    アクティブなオブジェクトのリジッドボディコンストレイントの、リミットの設定における最小と最大の値を反転させます。<br>
     　<br>
 
 
