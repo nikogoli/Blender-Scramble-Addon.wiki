@@ -39,6 +39,7 @@
 
 * **Copy Dynamic Paint Setting**<br>
     Copy active object's Dynamic paint settings to other selected objects.<br>
+    (You need to execute 'Add Canvas' at active object's Dynamic paint settings)<br>
     　<br>
 
 
@@ -162,6 +163,7 @@
 
 * **ダイナミックペイント設定をコピー**<br>
     アクティブなオブジェクトのダイナミックペイント設定を、他の選択オブジェクトにコピーします。<br>
+    ※アクティブなオブジェクトのダイナミックペイント設定において、「Add Canvas」を実行することが必要です。<br>
     　<br>
 
 
