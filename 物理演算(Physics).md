@@ -69,6 +69,14 @@
     Copy active object's Rigid Body settings to other selected objects.<br>
     　<br>
 
+* **Set Rigid Body World's Start/End**<br>
+    Set rigid body world's start / end frames.<br>
+    　<br>
+
+* **Match Rigid Body World's Start/End to Rendering's ones**<br>
+    Change rigid body world's start / end frames to the rendering's start / end frames.<br>
+    　<br>
+
 
 ### ◆ "Properties" Area > "Physics" Tab > "Rigid Body Constraint" Panel
 ---------------------------------------
@@ -78,6 +86,14 @@
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/physics_rigidconst_EG.png)
 
 </details>
+
+* **Change to "Generic"**<br>
+    Change active object's Rigid-Body-Constraint type to "Generic" with initialized 'Limits' settings.<br>
+    　<br>
+
+* **Change to "Generic Spring"**<br>
+    Change active object's Rigid-Body-Constraint type to "Generic Spring" with initialized 'Limits' settings.<br>
+    　<br>
 
 * **Copy Rigid Body Constraint Setting**<br>
     Copy active object's Rigid Body Constraint settings to other selected objects.<br>
@@ -89,6 +105,14 @@
 
 * **Reverse Rigid Body Constraint's Limit Setting**<br>
     Reverse Minimum abd Maximum values in the 'Limits' settings of the active object's rigid body constraint.<br>
+    　<br>
+
+* **Set Rigid Body World's Start/End**<br>
+    Set rigid body world's start / end frames.<br>
+    　<br>
+
+* **Match Rigid Body World's Start/End to Rendering's ones**<br>
+    Change rigid body world's start / end frames to the rendering's start / end frames.<br>
     　<br>
 
 
@@ -168,6 +192,14 @@
     アクティブなオブジェクトのリジッドボディの設定を、他の選択オブジェクトにコピーします。<br>
     　<br>
 
+* **リジッドボディワールドのシミュレーションの開始 / 終了を設定**<br>
+    リジッドボディワールドのシミュレーションの開始 / 終了フレームを設定します。<br>
+    　<br>
+
+* **リジッドボディワールドの開始/終了フレームをレンダリングに揃える**<br>
+    リジッドボディワールドの開始/終了フレームを、レンダリングの開始/終了フレームに一致させます。<br>
+    　<br>
+
 
 ### ◆ 「プロパティ」エリア > 「物理演算」タブ > 「リジッドボディコンストレイント」パネル
 ---------------------------------------
@@ -178,8 +210,24 @@
 
 </details>
 
+* **「汎用」タイプに変更**<br>
+    リジッドボディコンストレイントのタイプを、リミットの設定を初期化した「汎用」に変更します。<br>
+    　<br>
+
+* **「汎用ばね」タイプに変更**<br>
+    リジッドボディコンストレイントのタイプを、リミットの設定を初期化した「汎用ばね」に変更します。<br>
+    　<br>
+
 * **リジッドボディコンストレイントの設定をコピー**<br>
     アクティブなオブジェクトのリジッドボディコンストレイントの設定を、他の選択オブジェクトにコピーします。<br>
+    　<br>
+
+* **リジッドボディのシミュレーションの開始 / 終了を設定**<br>
+    リジッドボディのシミュレーションの開始 / 終了フレームを設定します。<br>
+    　<br>
+
+* **リジッドボディワールドの開始/終了フレームをレンダリングに揃える**<br>
+    リジッドボディワールドの開始/終了フレームを、レンダリングの開始/終了フレームに一致させます。<br>
     　<br>
 
 * **リジッドボディコンストレイントのリミット設定を初期化**<br>
