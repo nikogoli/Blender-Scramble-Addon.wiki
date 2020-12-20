@@ -5,7 +5,9 @@
 * **[トップバー(Topbar)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%88%E3%83%83%E3%83%97%E3%83%90%E3%83%BC(Topbar))**　ファイル(File)とレンダー(Render)はトップバー(Topbar)に統合
 * **[シェイプキー(Shape Keys)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%97%E3%82%AD%E3%83%BC(Shape-Keys))**
 * **[ノード(Node)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%8E%E3%83%BC%E3%83%89(Node))**
+* **[レンダー(Render)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC(Render))** 新規追加
 * **[頂点グループ(Vertex Group)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E9%A0%82%E7%82%B9%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97(Vertex-Group))**
+* **[物理演算(Physics)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E7%89%A9%E7%90%86%E6%BC%94%E7%AE%97(Physics))**
 
 </details>
 
