@@ -120,7 +120,7 @@
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
 
-### ◆ 「プロパティ」エリア > 「シーン」タブ > 「剛体ワールド」パネル
+### ◆ 「プロパティ」エリア > 「シーン」タブ > 「リジッドボディワールド」パネル
 ---------------------------------------
 
 <details><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -140,6 +140,9 @@
 </div></details>
 
 
+
+<h2 id="property">テキストエディターの「テキスト」メニュー /<br> "Text" Menu at Text Editor</h2>
+
 <details><summary><strong>English</strong></summary><div>
 
 
@@ -152,9 +155,35 @@
 
 </details>
 
-* **Edit with external editor**<br>
-    Open text in an external editor you set on files page of custom.<br>
+* **Edit with External Editors**<br>
+    Open current text in text editors referenced at User Preference.<br>
     　<br>
+
+
+</div></details>
+
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「テキストエディター」エリア > 「テキスト」メニュー
+---------------------------------------
+
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **外部エディターで編集**<br>
+    ユーザー設定で設定されたテキストエディターで現在のテキストを開きます。<br>
+    　<br>
+
+
+</div></details>
+
+
+<details><summary><strong>English</strong></summary><div>
 
 
 ### ◆ Undisplay Commands
@@ -293,20 +322,6 @@
 
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
-
-
-### ◆ 「テキストエディター」エリア > 「テキスト」メニュー
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **外部エディターで編集**<br>
-    ユーザー設定のファイルタブで設定した外部エディターでテキストを開きます。<br>
-    　<br>
 
 
 ### ◆ メニューに表示されないコマンド
