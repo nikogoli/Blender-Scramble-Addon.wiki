@@ -92,6 +92,8 @@
 
 
 
+<h2 id="property">シーンタブの「リジッドボディワールド」パネル /<br> "Rigid Body World" Panel at Scene Tab</h2>
+
 <details><summary><strong>English</strong></summary><div>
 
 
@@ -104,13 +106,41 @@
 
 </details>
 
-* **Recreate RigidBody World**<br>
-    Keep setting, recreate rigid world.<br>
+* **Re-create Rigid Body World"**<br>
+    Re-create rigid body world with same settings.<br>
     　<br>
 
-* **Set start/end frames rigid body world**<br>
-    Start / end frame rigid world of sets to start / end frame rendering.<br>
+* **Match Rigid Body World's Start/End to Rendering's ones**<br>
+    Change rigid body world's start / end frames to the rendering's start / end frames.<br>
     　<br>
+
+
+</div></details>
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「プロパティ」エリア > 「シーン」タブ > 「剛体ワールド」パネル
+---------------------------------------
+
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **リジッドボディワールドを作り直す**<br>
+    同じ設定を使い、リジッドボディワールドを作り直します。<br>
+    　<br>
+
+* **リジッドボディワールドの開始/終了フレームをレンダリングに揃える**<br>
+    リジッドボディワールドの開始/終了フレームを、レンダリングの開始/終了フレームに一致させます。<br>
+    　<br>
+
+</div></details>
+
+
+<details><summary><strong>English</strong></summary><div>
 
 
 ### ◆ "Text Editor" Area > "Text" Menu
@@ -263,24 +293,6 @@
 
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
-
-
-### ◆ 「プロパティ」エリア > 「シーン」タブ > 「剛体ワールド」パネル
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **剛体ワールドを作り直す**<br>
-    設定は維持して剛体ワールドを作り直します。<br>
-    　<br>
-
-* **剛体ワールドの開始/終了フレームをセット**<br>
-    剛体ワールドの開始/終了フレームをレンダリングの開始/終了フレームへと設定します。<br>
-    　<br>
 
 
 ### ◆ 「テキストエディター」エリア > 「テキスト」メニュー
