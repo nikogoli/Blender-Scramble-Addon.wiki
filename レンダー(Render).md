@@ -26,7 +26,7 @@
 ### ◆ "Properties" Area > "Render" Tab > "Bake" Panel
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render_bake_EG.png)
 
@@ -69,7 +69,7 @@
 ### ◆ 「プロパティ」エリア > 「レンダー」タブ > 「ベイク」パネル
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render_bake.png)
 
