@@ -10,6 +10,14 @@
 
 </details>
 
+* **Render as "Image"**<br>
+    Render active scene as image.<br>
+    　<br>
+
+* **Render as "Animation"**<br>
+    Render active scene as animation.<br>
+    　<br>
+
 * **Render from Command Line**<br>
     Render the current blend file from command line.<br>
     　<br>
@@ -26,6 +34,7 @@
 
 * **Crate New Image for Bake**<br>
     Create a new image to use for bake.<br>
+    (Only when render engine is 'Cycles')<br>
     　<br>
 
 
@@ -44,6 +53,14 @@
 
 </details>
 
+* **「静止画」としてレンダリング**<br>
+    アクティブなシーンを静止画としてレンダリングします。<br>
+    　<br>
+
+* **「アニメーション」としてレンダリング**<br>
+    アクティブなシーンをアニメーションとしてレンダリングします。<br>
+    　<br>
+
 * **バックグラウンドでレンダリング**<br>
     コマンドラインから現在のblendファイルのレンダリングを行います。<br>
     　<br>
@@ -60,6 +77,7 @@
 
 * **ベイク用の画像を新規に作成**<br>
     ベイクに使うための新規画像を作成します。<br>
+    ※レンダリングエンジンが「Cycles」である場合のみ<br>
     　<br>
 
 
