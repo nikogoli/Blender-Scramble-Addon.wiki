@@ -4,6 +4,8 @@
 ### ◆ "Properties" Area > "Active Tool & Workspace" Tab > "Texture Slots" Panel
 ---------------------------------------
 
+(These functions are available at "Tool" Tab in "Side Bar")
+
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
@@ -70,6 +72,8 @@
 
 ### ◆ 「プロパティ」エリア > 「アクティブツールとワークスペース」タブ > 「テクスチャスロット」パネル
 ---------------------------------------
+
+※これらの機能は、「サイドバー」の「ツール」タブからも利用可能
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
