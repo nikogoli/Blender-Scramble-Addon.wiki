@@ -1,7 +1,7 @@
 <details><summary><strong>English</strong></summary><div>
 
 
-### ◆ "User Prefences" Area > Header
+### ◆ "User Prefences" Area > "Keymap" Tab (Side Area)
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
@@ -10,56 +10,48 @@
 
 </details>
 
-* **Switch user prefences tab**<br>
-    Cycles user settings tab.<br>
+* **Switch User Preference Tab**<br>
+    Switch user settings tab in turn.<br>
     　<br>
 
-* **Search Key Bind**<br>
-    Find matching key bindings you set assignment.<br>
+* **Search by Key-Binding**<br>
+    Show keymaps which key bindings contain the designated key.<br>
     　<br>
 
-* **Clear Search Shortcuts**<br>
-    Remove string used to search for shortcuts.<br>
+* **Clear Target Key-Binding**<br>
+    Set empty value as target key-binding for filtering.<br>
     　<br>
 
-* **Close all key configs**<br>
-    Collapses all game menu.<br>
+* **Close All Children**<br>
+    Close all keymap Children.<br>
     　<br>
 
-* **Show shortcut list by browser**<br>
-    Can confirm Blender all shortcuts in browser.<br>
+* **Show Shortcut List in Browser**<br>
+    Show the page to check assigned shortcuts in browser.<br>
     　<br>
 
-* **Create Shortcut by Last Command**<br>
-    Last command create shortcut.<br>
+* **Assign Key-Binding to Last Command**<br>
+    Assign a designated key binding to the lastly executed command.<br>
     　<br>
 
-* **Non-Assigning Shortcuts List**<br>
-    Information area shows key assignments in current editing mode without.<br>
+* **Assign Key-Binding to Command in Clipboard**<br>
+    Assign a designated key binding to the command in clipboard.<br>
     　<br>
 
-* **Import Key Config XML**<br>
-    game reads in XML format.<br>
+* **Import Keymap from XML File**<br>
+    Import key bindings from XML file.<br>
     　<br>
 
-* **Export Key Config XML**<br>
-    Game save in XML format.<br>
+* **Export Keymap as XML File**<br>
+    Export kye bindings as XML file.<br>
     　<br>
 
-* **Move shortcut expanded to other categories**<br>
-    Move key assignments that expand into other categories.<br>
-    　<br>
-
-* **Update Blender-Scramble-Addon**<br>
-    Downloads, updates and check out Blender-Scramble-Addon.<br>
-    　<br>
-
-* **Toggle "On/Off Additional Items"**<br>
-    Show or hide turn on/off additional items button at end of menu by ScrambleAddon.<br>
+* **Move Expanded Key Binding to Other Categories**<br>
+    Move the expanded key binding to other categories.<br>
     　<br>
 
 
-### ◆ "User Prefences" Area > "File" Tab
+### ◆ "User Prefences" Area > "Add-ons" Tab (Side Area)
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
@@ -68,12 +60,30 @@
 
 </details>
 
-* **.blend file associated with this version**<br>
-    (WindowsOS only associated with Blender running file.blend file.<br>
+* **Update Scramble Addon**<br>
+    Download 'Scramble Addon' and update to it.<br>
     　<br>
 
-* **Backup Files with This Blender Version**<br>
-    associates with Blender running file backup file, such as.blend1.blend2 (WindowsOS only.<br>
+* **Toggle Display of 'On/Off Additional Items'**<br>
+    Show or hide 'turn on/off additional items' buttons displayed at end of menus added by the add-on.<br>
+    　<br>
+
+
+### ◆ "User Prefences" Area > "File Paths" Tab (Side Area)
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Associate Blend File to Current Version**<br>
+    Associate blend files to the current version of Blender.<br>
+    　<br>
+
+* **Associate Backup File to Current Version**<br>
+    Associate backup files such as blend1 to the current version of Blender.<br>
     　<br>
 
 </div></details>
@@ -82,7 +92,7 @@
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
 
-### ◆ 「ユーザー設定」エリア > ヘッダー
+### ◆ 「ユーザー設定」エリア > 「キーマップ」タブ (サイドエリア)
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -91,56 +101,52 @@
 
 </details>
 
-* **ユーザー設定タブを切り替え**<br>
+* **ユーザー設定のタブを切り替え**<br>
     ユーザー設定のタブを順番に切り替えます。<br>
     　<br>
 
-* **キーバインド検索**<br>
-    設定したキーバインドに一致する割り当てを検索します。<br>
+* **キーバインドで検索**<br>
+    指定したキーをキーバインドに含むキーマップを表示します。<br>
     　<br>
 
-* **ショートカット検索をクリア**<br>
-    ショートカット検索に使用した文字列を削除します。<br>
+* **検索対象のキーをクリア**<br>
+    キーマップ検索の対象を未指定に戻します。<br>
     　<br>
 
-* **キーコンフィグを全て閉じる**<br>
-    キーコンフィグのメニューを全て折りたたみます。<br>
+* **項目を全て閉じる**<br>
+    キーマップの項目を全て閉じます。<br>
     　<br>
 
-* **ショートカット一覧をブラウザで閲覧**<br>
-    Blenderの全てのショートカットをブラウザで確認出来ます。<br>
+* **ショートカット一覧をブラウザに表示**<br>
+    ショートカット確認用のページをブラウザに表示します。<br>
     　<br>
 
-* **最後のコマンドをショートカットに登録**<br>
-    最後に実行したコマンドをショートカットに登録します。<br>
+* **直前のコマンドにキーバインドを設定**<br>
+    最後に実行したコマンドに指定したキーバインドを設定します。<br>
     　<br>
 
-* **割り当ての無いショートカット一覧**<br>
-    現在の編集モードでの割り当ての無いキーを「情報」エリアに表示します。<br>
+* **クリップボードのコマンドにキーバインドを設定**<br>
+    クリップボードのコマンドに指定したキーバインドを設定します。<br>
     　<br>
 
-* **キーコンフィグをXMLでインポート**<br>
-    キーコンフィグをXML形式で読み込みます。<br>
+* **キーバインドのないキーの一覧を表示**<br>
+    指定したコマンドのグループにおいてキーバインドが設定されていないキーの一覧を表示します。<br>
     　<br>
 
-* **キーコンフィグをXMLでエクスポート**<br>
-    キーコンフィグをXML形式で保存します。<br>
+* **キーマップをXMLファイルからインポート**<br>
+    キーバインドをXMLファイルから読み込みます。<br>
     　<br>
 
-* **展開しているキー割り当てのカテゴリを移動**<br>
-    展開しているキー割り当てを、他のカテゴリに移動します。<br>
+* **キーマップをXMLファイルとしてエクスポート**<br>
+    キーバインドをXMLファイルとして保存します。<br>
     　<br>
 
-* **Blender-Scramble-Addonを更新**<br>
-    Blender-Scramble-Addonをダウンロード・更新を済ませます。<br>
-    　<br>
-
-* **「追加項目のオン/オフ」の表示切り替え**<br>
-    ScrambleAddonによるメニューの末尾の「追加項目のオン/オフ」ボタンの表示/非表示を切り替えます。<br>
+* **展開しているキーバインドを別のカテゴリへ移動**<br>
+    展開しているキーバインドを、他のカテゴリに移動します。<br>
     　<br>
 
 
-### ◆ 「ユーザー設定」エリア > 「ファイル」タブ
+### ◆ 「ユーザー設定」エリア > 「アドオン」タブ (サイドエリア)
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -149,12 +155,30 @@
 
 </details>
 
-* **.blendファイルをこのバージョンに関連付け**<br>
-    .blendファイルをこのBlender実行ファイルに関連付けます (WindowsOSのみ)。<br>
+* **Scramble Addonを更新**<br>
+    Scramble Addonをダウンロードし、更新します。<br>
     　<br>
 
-* **バックアップをこのバージョンに関連付け**<br>
-    .blend1 .blend2 などのバックアップファイルをこのBlender実行ファイルに関連付けます (WindowsOSのみ)。<br>
+* **「追加項目のオン/オフ」の表示を切り替え**<br>
+    アドオンで追加されたメニューの末尾にある、「追加項目のオン/オフ」ボタンの表示/非表示を切り替えます。<br>
+    　<br>
+
+
+### ◆ 「ユーザー設定」エリア > 「ファイルパス」タブ (サイドエリア)
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **blendファイルを現在のバージョンに関連付ける**<br>
+    blendファイルを現在のバージョンのBlenderで開くように設定します。<br>
+    　<br>
+
+* **バックアップを現在のバージョンに関連付ける**<br>
+    blend1などのバックアップファイルを現在のバージョンのBlenderで開くように設定します。<br>
     　<br>
 
 
