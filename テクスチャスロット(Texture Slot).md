@@ -1,7 +1,7 @@
 <details><summary><strong>English</strong></summary><div>
 
 
-### ◆ "Properties" Area > "Texture" Tab > List Right ▼
+### ◆ "Properties" Area > "Active Tool & Workspace" Tab > "Texture Slots" Panel
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
@@ -10,64 +10,56 @@
 
 </details>
 
-* **Image File name to Texture Name**<br>
-    file name of external images using name of active texture.<br>
+* **Move Texture Slot Up / Down**<br>
+    Move up or down active texture slot.<br>
     　<br>
 
-* **Clear all texture slots**<br>
-    Empties all active material texture slots.<br>
+* **Move Texture to Top / Bottom**<br>
+    Move active texture slot to top or bottom.<br>
     　<br>
 
-* **To Top**<br>
-    Move active texture slot at top.<br>
+* **Remove Active Texture Slot**<br>
+    Remove active texture slot.<br>
     　<br>
 
-* **To Bottom**<br>
-    Move active texture slot to bottom.<br>
+* **Add Image as Base Color**<br>
+    Add an image as base color in texture paint slots.<br>
     　<br>
 
-* **Remove Invalid Texture**<br>
-    Removes all textures have turned off.<br>
+* **Use External Image File**<br>
+    Add an external image file as base color in texture paint slots.<br>
     　<br>
 
-* **Cut empty texture slots**<br>
-    No texture is assigned an empty texture slots will be filled, truncated.<br>
+* **Show Texture in Image Editor**<br>
+    Show the active slot's image in image editor.<br>
     　<br>
 
-* **Delete Below Here**<br>
-    Remove all active texture slot below.<br>
+* **Change Active UV**<br>
+    Select active UV in the active object's UVs.<br>
     　<br>
 
-
-### ◆ "Properties" Area > "Texture" Tab > "Image" Panel
----------------------------------------
-
-<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Texture images show in UV / image editor**<br>
-    Image is used in active texture shows UV / image editor.<br>
+* **Copy Active Slot to Other Material**<br>
+    Copy active slot's image to active object's other material.<br>
     　<br>
 
-* **Texture paint by this texture**<br>
-    Active texture provides texture paint.<br>
+* **Remove Slots Below Active**<br>
+    Remove all texture slots below active one.<br>
     　<br>
 
+* **Remove All Texture Slots**<br>
+    Remove all texture slots.<br>
+    　<br>
 
-### ◆ "Properties" Area > "Texture" Tab > "Mapping" Panel
----------------------------------------
+* **Remove Unused Texture Slots**<br>
+    Removes slots which  images have no links with other shader.<br>
+    　<br>
 
-<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+* **Match Texture Name to Image File Name**<br>
+    Change the name of active slot's texture to its linked image file's name.<br>
+    　<br>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Use Active UV**<br>
-    Active UV mesh used in this slot.<br>
+* **Match All Texture Names to Image File Names**<br>
+    Change all textures' names to their linked image files' names.<br>
     　<br>
 
 </div></details>
@@ -76,7 +68,7 @@
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
 
-### ◆ 「プロパティ」エリア > 「テクスチャ」タブ > リスト右の▼
+### ◆ 「プロパティ」エリア > 「アクティブツールとワークスペース」タブ > 「テクスチャスロット」パネル
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -85,64 +77,56 @@
 
 </details>
 
-* **テクスチャ名を使用する画像ファイル名に**<br>
-    アクティブなテクスチャの名前を使用している外部画像のファイル名にします。<br>
+* **テクスチャスロットを上下に移動**<br>
+    アクティブなテクスチャスロットを上下に移動します。<br>
     　<br>
 
-* **テクスチャスロットを全て空に**<br>
-    アクティブなマテリアルの全てのテクスチャスロットを空にします。<br>
+* **テクスチャスロットを最上部 / 最下部へ**<br>
+    アクティブなテクスチャスロットを一番上、もしくは一番下へ移動させます。<br>
     　<br>
 
-* **最上段へ**<br>
-    アクティブなテクスチャスロットを一番上に移動させます。<br>
+* **テクスチャスロットを削除**<br>
+    アクティブなテクスチャスロットを削除します。<br>
     　<br>
 
-* **最下段へ**<br>
-    アクティブなテクスチャスロットを一番下に移動させます。<br>
+* **ベースカラーとして画像を追加**<br>
+    ベースカラーとして画像をテクスチャスロットに追加します。<br>
     　<br>
 
-* **無効なテクスチャを削除**<br>
-    無効にしているテクスチャを全て削除します。<br>
+* **外部の画像ファイルを使用**<br>
+    外部の画像ファイルをベースカラーとしてテクスチャスロットに追加します。<br>
     　<br>
 
-* **空のテクスチャスロットを切り詰める**<br>
-    テクスチャが割り当てられていない空のテクスチャスロットを埋め、切り詰めます。<br>
+* **テクスチャを画像エディターに表示**<br>
+    アクティブなスロットの画像を、画像エディターに表示します。<br>
     　<br>
 
-* **ここより下を削除**<br>
-    アクティブなテクスチャスロットより下を、全て削除します。<br>
+* **アクティブなUVを変更**<br>
+    アクティブオブジェクトのUVの中から、アクティブなUVを選択します。<br>
     　<br>
 
-
-### ◆ 「プロパティ」エリア > 「テクスチャ」タブ > 「画像」パネル
----------------------------------------
-
-<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **テクスチャ画像をUV/画像エディターに表示**<br>
-    アクティブなテクスチャに使われている画像を「UV/画像エディター」に表示します。<br>
+* **アクティブなスロットを他のマテリアルにコピー**<br>
+    アクティブなスロットの画像を、アクティブなオブジェクトの他のマテリアルにコピーします。<br>
     　<br>
 
-* **このテクスチャでテクスチャペイント**<br>
-    アクティブなテクスチャでテクスチャペイントを行います。<br>
+* **アクティブより下のスロットを削除**<br>
+    アクティブなテクスチャスロットより下のスロットを全て削除します。<br>
     　<br>
 
+* **テクスチャスロットを全て削除**<br>
+    全てのテクスチャスロットを削除します。<br>
+    　<br>
 
-### ◆ 「プロパティ」エリア > 「テクスチャ」タブ > 「マッピング」パネル
----------------------------------------
+* **使用されていないテクスチャスロットを削除**<br>
+    他のシェーダーとのリンクを持たない画像のスロットを削除します。<br>
+    　<br>
 
-<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+* **テクスチャ名を画像ファイル名に揃える**<br>
+    アクティブなスロットのテクスチャの名前を、リンク先の画像ファイルの名前に変更します。<br>
+    　<br>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **アクティブなUVを使う**<br>
-    メッシュのアクティブなUVを、このスロットで使います。<br>
+* **全てのテクスチャ名を画像ファイル名に揃える**<br>
+    全てのテクスチャの名前を、リンク先の画像ファイルの名前に変更します。<br>
     　<br>
 
 
