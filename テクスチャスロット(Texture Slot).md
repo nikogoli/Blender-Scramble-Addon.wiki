@@ -34,6 +34,7 @@
 
 * **Show Texture in Image Editor**<br>
     Show the active slot's image in image editor.<br>
+    If there is no image editor, create it as a new window and show the image.<br>
     　<br>
 
 * **Change Active UV**<br>
@@ -103,6 +104,7 @@
 
 * **テクスチャを画像エディターに表示**<br>
     アクティブなスロットの画像を、画像エディターに表示します。<br>
+    画像エディターがない場合、画像エディターを新しいウインドウで開き、画像を表示します。<br>
     　<br>
 
 * **アクティブなUVを変更**<br>
