@@ -1,83 +1,263 @@
+<details><summary><strong>English</strong></summary><div>
 
-* **「3Dビュー」エリア > 「メッシュ編集」モード > 「メッシュ」メニュー**
-* **―("3D View" Area > "Mesh Editor" Mode > "Mesh" Menu)**
-    * **メッシュ選択モードの切り替え**
-    * **―(Switch mesh select mode)**
-        * メッシュ選択モードを頂点→辺→面…と切り替えます
-        * ―(Mesh selection mode => top => side surface. Switch and)
-    * **メッシュ選択モード**
-    * **―(Mesh Selection Mode)**
-        * メッシュの選択のパイメニューです
-        * ―(Mesh select pie menu)
-    * **プロポーショナル編集**
-    * **―(Proportional Edit)**
-        * プロポーショナル編集のパイメニューです
-        * ―(Is pie menu proportional edit)
 
-* **「3Dビュー」エリア > 「メッシュ編集」モード > 「X」キー**
-* **―("3D View" Area > "Mesh Editor" Mode > "X" Key)**
-    * **選択モードと同じ要素を削除**
-    * **―(Remove same element to selection mode)**
-        * 現在のメッシュ選択モードと同じ要素(頂点・辺・面)を削除します
-        * ―(Same mesh selection mode of current element (vertex and side and side) remove)
-    * **隠している部分を削除**
-    * **―(Remove Hidden Meshes)**
-        * 隠している状態のメッシュを全て削除します
-        * ―(Delete all are mesh)
+### ◆ "3D View" Area > "Edit" Mode with Mesh > "Mesh" Menu
+---------------------------------------
 
-* **「3Dビュー」エリア > 「メッシュ編集」モード > 「メッシュ」メニュー > 「表示/隠す」メニュー**
-* **―("3D View" Area > "Mesh Editor" Mode > "Mesh" Menu > "Show/Hide" Menu)**
-    * **表示/隠すを反転**
-    * **―(Invert Show/Hide)**
-        * 表示状態と非表示状態を反転させます
-        * ―(Invert show or non-show state)
-    * **頂点のみを隠す**
-    * **―(Hide Only Vertex)**
-        * 選択状態の頂点のみを隠して固定します
-        * ―(Hide and Fix Selected vertices)
-    * **選択しているパーツを隠す**
-    * **―(Hide Selected Parts)**
-        * 1頂点以上を選択しているメッシュパーツを隠します
-        * ―(Hides mesh part has selected more than one top)
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-* **「3Dビュー」エリア > 「メッシュ編集」モード > 「W」キー**
-* **―("3D View" Area > "Mesh Editor" Mode > "W" Key)**
-    * **選択頂点の頂点カラーを塗り潰す**
-    * **―(Paint out selected vertex color)**
-        * 選択中の頂点のアクティブ頂点カラーを指定色で塗り潰します
-        * ―(Active vertex colors for selected vertices with specified color fills)
-    * **一番上のシェイプを選択**
-    * **―(Select shape at top)**
-        * リストの一番上にあるシェイプキーを選択します
-        * ―(Schipke is at top of list, select)
-    * **編集ケージへのモディファイア適用を切り替え**
-    * **―(Transition modifiers apply to editing cage)**
-        * 編集中のメッシュケージにモディファイアを適用するかを切り替えます
-        * ―(Toggles whether to apply modifiers to total en bloc spondylectomy in editing)
-    * **ミラーモディファイアを切り替え**
-    * **―(Toggle Mirror Modifiers)**
-        * ミラーモディファイアが無ければ追加、有れば削除します
-        * ―(Delete if not Miller modifier added, Yes)
-    * **選択頂点を平均ウェイトで塗り潰す**
-    * **―(Fill selected vertices average weight)**
-        * 選択頂点のウェイトの平均で、選択頂点を塗り潰します
-        * ―(Fills selected vertex, vertices weighted average)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
 
-* **「3Dビュー」エリア > 「メッシュ編集」モード > 「Ctrl + V」キー**
-* **―("3D View" Area > "Mesh Editor" Mode > "Ctrl + V" Key)**
-    * **別オブジェクトに分離 (拡張)**
-    * **―(Separate (Advance))**
-        * 「別オブジェクトに分離」の拡張メニューを呼び出します
-        * ―(Isolate to another object of call extended menu)
-    * **選択物 (分離側をアクティブ)**
-    * **―(Selected (Activate Isolated-side))**
-        * 「選択物で分離」した後に分離した側のエディトモードに入ります
-        * ―(After "in choice of separation" enters edit mode for separation side)
-    * **選択部を複製/新オブジェクトに**
-    * **―(Duplicate Selected parts and to new object)**
-        * 選択部分を複製・分離し新オブジェクトにしてからエディトモードに入ります
-        * ―(Enters edit mode, replication and selection to new object from)
-    * **クイック・シュリンクラップ**
-    * **―(Quick Shrinkwrap)**
-        * もう1つの選択メッシュに、選択頂点をぺったりとくっつけます
-        * ―(Another one you mesh selected vertices pettanko!, glue)
+</details>
+
+* **Switch Mesh Select Mode**<br>
+    Switch "Vertex Select" to "Edge Select" to "Face Select".<br>
+    　<br>
+
+* **Pie menu : Mesh Select Mode**<br>
+    Switch mesh select mode.<br>
+    　<br>
+
+* **Pie menu : Proportional Edit**<br>
+    Switch proportional editing mode.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "Edit" Mode with Mesh > "Delete" Menu (X Key)
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Delete Based on Select Mode**<br>
+    Delete selected vertices / edges / faces in the specific way based on current mesh select mode.<br>
+    The settings are saved on each scene, and thus, you can use same functions after re-open the blend file.<br>
+    　<br>
+
+* **Delete Hidden Vertices**<br>
+    Delete all hidden vertices of active object.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "Edit" Mode with Mesh > "Show/Hide" Menu
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Hide Partly-Selected Parts**<br>
+    Hide all of isolated meshes at least one of which vertices is selected.<br>
+    　<br>
+
+* **Hide Not-Selected Parts**<br>
+    Hide all of isolated meshes which vertices are not selected.<br>
+    　<br>
+
+* **Invert Show / Hide**<br>
+    Invert display states of each vertices / edges / faces.<br>
+    　<br>
+
+* **Hide Only Vertex**<br>
+    Hide selected vertices to prevent them from changing.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "Edit" Mode with Mesh > "Context" Menu (W Key)
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Show Base Shape**<br>
+    Show base shape of active object's shape keys in viewport.<br>
+    　<br>
+
+* **Switch Display of Mirror Modifiers**<br>
+    Switch display state of mirror modifiers (and add it if not exist).<br>
+    　<br>
+
+* **Switch Display Method of Modifiers' Results**<br>
+    Switch display method of meshes or their vertices which are created by modifiers.<br>
+    　<br>
+
+* **Average Selected Vertices' Weight**<br>
+    Change selected vertives' weight to their average value.<br>
+    　<br>
+
+* **Fill Selected Vertices' Vertex Color**<br>
+    Fill selected vertices with designated color at active vertex color.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "Edit" Mode with Mesh > "Vertex" Menu
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Separate Selection => Edit Separated**<br>
+    Separate selected part to another object, and switch to its Edit mode.<br>
+    　<br>
+
+* **Apply Shrinkwrap to Selection**<br>
+    Apply to selected vertices Shrinkwrap modifier for the other selected object.<br>
+    　<br>
+
+* **Separate Selection => Edit Separated**<br>
+    Separate selected part to another object, and switch to its Edit mode.<br>
+    　<br>
+
+* **Separate by One Material**<br>
+    Separate specific-material-assigned part to another object, and switch to the object's Edit mode.<br>
+    　<br>
+
+* **Separate by Loose Parts (Non-Selected / Selected)**<br>
+    Separate each not-selected / selected isolated part to another object.<br>
+    　<br>
+
+
+</div></details>
+
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > 「メッシュ」メニュー
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **メッシュ選択モードの切り替え**<br>
+    メッシュ選択モードを「頂点選択 → 辺選択 → 面選択」の順に切り替えます。<br>
+    　<br>
+
+* **パイメニュー：メッシュ選択モード**<br>
+    メッシュ選択モードを切り替えます。<br>
+    　<br>
+
+* **パイメニュー：プロポーショナル編集**<br>
+    プロポーショナル編集モードを切り替えます。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > 「削除」メニュー (Xキー)
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **選択モードに応じて削除**<br>
+    メッシュ選択モードに応じて、特定の方法で選択した頂点/辺/面を削除します。<br>
+    設定はシーンごとに保存されるため、blendファイルを開き直した場合も同じ機能が使用できます。<br>
+    　<br>
+
+* **隠されている頂点を削除**<br>
+    アクティブなオブジェクトの隠されている頂点を全て削除します。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > 「表示/隠す」メニュー
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **一部が選択されているパーツを隠す**<br>
+    分離されたメッシュのうち、頂点が1つ以上選択されているものを全て隠します。<br>
+    　<br>
+
+* **頂点が選択されていないパーツを隠す**<br>
+    分離されたメッシュのうち、頂点が全く選択されていないものを全て隠します。<br>
+    　<br>
+
+* **表示 / 隠すを反転**<br>
+    頂点/辺/面の表示状態を反転させます。<br>
+    　<br>
+
+* **頂点のみを隠す**<br>
+    選択された頂点を隠し、変更されない状態にします。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > 「コンテキスト」メニュー (Wキー)
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **ベースのシェイプを表示**<br>
+    アクティブなオブジェクトのシェイプのうち、ベースとして設定されたシェイプをビューポートで表示します。<br>
+    　<br>
+
+* **ミラーモディファイアの表示を切り替え**<br>
+    ミミラーモディファイアのビューポートでの表示状態を切り替え、無い場合は追加します。<br>
+    　<br>
+
+* **モディファイアの結果の表示方法を切り替え**<br>
+    モディファイアによって作成されるメッシュや頂点の表示方法を切り替えます。<br>
+    　<br>
+
+* **選択された頂点のウェイトを平均化**<br>
+    選択された頂点のウェイトを、それらの平均値に変更します。<br>
+    　<br>
+
+* **選択された頂点の頂点カラーを塗り潰す**<br>
+    アクティブな頂点カラーにおいて、選択された頂点を指定した色で塗り潰します。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > 「頂点」メニュー
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **選択を複製 → 複製したものを編集**<br>
+    選択部分を複製して新規オブジェクトを作成し、そのオブジェクトの編集モードに切り替えます。<br>
+    　<br>
+
+* **選択部分にシュリンクラップを適用**<br>
+    選択された頂点に、もう1つの選択オブジェクトを対称にしたシュリンクラップを適用します。<br>
+    　<br>
+
+* **選択を分離 → 分離したものを編集**<br>
+    選択部分を別オブジェクトに分離し、そのオブジェクトの編集モードに切り替えます。<br>
+
+* **マテリアルで分離(1つのみ)**<br>
+    特定のマテリアルが割り当てられた部分を別オブジェクトに分離し、そのオブジェクトの編集モードに切り替えます。<br>
+    　<br>
+
+* **構造的に分離したパーツで分離(非選択 / 選択のみ)**<br>
+    分離したパーツのうち、選択されていない / 選択されているものをそれぞれ別オブジェクトに分離します。<br>
+    　<br>
+
+
+</div></details>
