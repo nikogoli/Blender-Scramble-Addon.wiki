@@ -23,25 +23,6 @@
     　<br>
 
 
-### ◆ "3D View" Area > "Edit" Mode with Mesh > "Delete" Menu (X Key)
----------------------------------------
-
-<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Delete Based on Select Mode**<br>
-    Delete selected vertices / edges / faces in the specific way based on current mesh select mode.<br>
-    The settings are saved on each scene, and thus, you can use same functions after re-open the blend file.<br>
-    　<br>
-
-* **Delete Hidden Vertices**<br>
-    Delete all hidden vertices of active object.<br>
-    　<br>
-
-
 ### ◆ "3D View" Area > "Edit" Mode with Mesh > "Show/Hide" Menu
 ---------------------------------------
 
@@ -65,36 +46,6 @@
 
 * **Hide Only Vertex**<br>
     Hide selected vertices to prevent them from changing.<br>
-    　<br>
-
-
-### ◆ "3D View" Area > "Edit" Mode with Mesh > "Context" Menu (W Key)
----------------------------------------
-
-<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Show Base Shape**<br>
-    Show base shape of active object's shape keys in viewport.<br>
-    　<br>
-
-* **Switch Display of Mirror Modifiers**<br>
-    Switch display state of mirror modifiers (and add it if not exist).<br>
-    　<br>
-
-* **Switch Display Method of Modifiers' Results**<br>
-    Switch display method of meshes or their vertices which are created by modifiers.<br>
-    　<br>
-
-* **Average Selected Vertices' Weight**<br>
-    Change selected vertives' weight to their average value.<br>
-    　<br>
-
-* **Fill Selected Vertices' Vertex Color**<br>
-    Fill selected vertices with designated color at active vertex color.<br>
     　<br>
 
 
@@ -128,6 +79,55 @@
     　<br>
 
 
+### ◆ "3D View" Area > "Edit" Mode with Mesh > "Context" Menu (W Key)
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Show Base Shape**<br>
+    Show base shape of active object's shape keys in viewport.<br>
+    　<br>
+
+* **Switch Display of Mirror Modifiers**<br>
+    Switch display state of mirror modifiers (and add it if not exist).<br>
+    　<br>
+
+* **Switch Display Method of Modifiers' Results**<br>
+    Switch display method of meshes or their vertices which are created by modifiers.<br>
+    　<br>
+
+* **Average Selected Vertices' Weight**<br>
+    Change selected vertives' weight to their average value.<br>
+    　<br>
+
+* **Fill Selected Vertices' Vertex Color**<br>
+    Fill selected vertices with designated color at active vertex color.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "Edit" Mode with Mesh > "Delete" Menu (X Key)
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Delete Based on Select Mode**<br>
+    Delete selected vertices / edges / faces in the specific way based on current mesh select mode.<br>
+    The settings are saved on each scene, and thus, you can use same functions after re-open the blend file.<br>
+    　<br>
+
+* **Delete Hidden Vertices**<br>
+    Delete all hidden vertices of active object.<br>
+    　<br>
+
+
 </div></details>
 
 
@@ -156,25 +156,6 @@
     　<br>
 
 
-### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > 「削除」メニュー (Xキー)
----------------------------------------
-
-<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **選択モードに応じて削除**<br>
-    メッシュ選択モードに応じて、特定の方法で選択した頂点/辺/面を削除します。<br>
-    設定はシーンごとに保存されるため、blendファイルを開き直した場合も同じ機能が使用できます。<br>
-    　<br>
-
-* **隠されている頂点を削除**<br>
-    アクティブなオブジェクトの隠されている頂点を全て削除します。<br>
-    　<br>
-
-
 ### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > 「表示/隠す」メニュー
 ---------------------------------------
 
@@ -198,6 +179,35 @@
 
 * **頂点のみを隠す**<br>
     選択された頂点を隠し、変更されない状態にします。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > 「頂点」メニュー
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **選択を複製 → 複製したものを編集**<br>
+    選択部分を複製して新規オブジェクトを作成し、そのオブジェクトの編集モードに切り替えます。<br>
+    　<br>
+
+* **選択部分にシュリンクラップを適用**<br>
+    選択された頂点に、もう1つの選択オブジェクトを対称にしたシュリンクラップを適用します。<br>
+    　<br>
+
+* **選択を分離 → 分離したものを編集**<br>
+    選択部分を別オブジェクトに分離し、そのオブジェクトの編集モードに切り替えます。<br>
+
+* **マテリアルで分離(1つのみ)**<br>
+    特定のマテリアルが割り当てられた部分を別オブジェクトに分離し、そのオブジェクトの編集モードに切り替えます。<br>
+    　<br>
+
+* **構造的に分離したパーツで分離(非選択 / 選択のみ)**<br>
+    分離したパーツのうち、選択されていない / 選択されているものをそれぞれ別オブジェクトに分離します。<br>
     　<br>
 
 
@@ -231,7 +241,7 @@
     　<br>
 
 
-### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > 「頂点」メニュー
+### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > 「削除」メニュー (Xキー)
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -240,23 +250,13 @@
 
 </details>
 
-* **選択を複製 → 複製したものを編集**<br>
-    選択部分を複製して新規オブジェクトを作成し、そのオブジェクトの編集モードに切り替えます。<br>
+* **選択モードに応じて削除**<br>
+    メッシュ選択モードに応じて、特定の方法で選択した頂点/辺/面を削除します。<br>
+    設定はシーンごとに保存されるため、blendファイルを開き直した場合も同じ機能が使用できます。<br>
     　<br>
 
-* **選択部分にシュリンクラップを適用**<br>
-    選択された頂点に、もう1つの選択オブジェクトを対称にしたシュリンクラップを適用します。<br>
-    　<br>
-
-* **選択を分離 → 分離したものを編集**<br>
-    選択部分を別オブジェクトに分離し、そのオブジェクトの編集モードに切り替えます。<br>
-
-* **マテリアルで分離(1つのみ)**<br>
-    特定のマテリアルが割り当てられた部分を別オブジェクトに分離し、そのオブジェクトの編集モードに切り替えます。<br>
-    　<br>
-
-* **構造的に分離したパーツで分離(非選択 / 選択のみ)**<br>
-    分離したパーツのうち、選択されていない / 選択されているものをそれぞれ別オブジェクトに分離します。<br>
+* **隠されている頂点を削除**<br>
+    アクティブなオブジェクトの隠されている頂点を全て削除します。<br>
     　<br>
 
 
