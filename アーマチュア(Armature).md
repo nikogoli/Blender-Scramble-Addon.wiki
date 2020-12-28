@@ -1,139 +1,6 @@
-> ページ内リンク　(Internal Links)
-> * [「プロパティ」エリアの機能　/　Functions in "Property" Area](#property)
-> * [「3Dビュー」エリアの機能　/　Functions in "3D View" Area](#3dview)
-> 　　　
-
-<h2 id="property">「プロパティ」エリア　　"Property" Area</h2>
-
 <details><summary><strong>English</strong></summary><div>
 
-
-### ◆ "Armature" Tab > "Pose Library" Panel
----------------------------------------
-
-<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_library_EG.png)
-
-</details>
-
-* **Move Pose**<br>
-    Move the pose up or down in the active Pose Library.<br>
-    　<br>
-
-* **Move Pose to Top / Bottom**<br>
-    Move the pose to top or bottom of the active Pose Library.<br>
-    　<br>
-
-
-### ◆ "Armature" Tab > "Skeleton" Panel
----------------------------------------
-
-<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_layers_EG.png)
-
-</details>
-
-* **Show for Bone Group**<br>
-    Show layers containing the selected pose group.<br>
-    By Shift + clicking, the number of selected bone groups can be changed.<br>
-    　<br>
-
-* **Show All Layers**<br>
-    Show all bone layers.<br>
-    　<br>
-
-
-### ◆ "Armature" Tab > "Bone Groups" Panel
-
----------------------------------------
-
-<details open="True"><summary>Buttons' positions (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/arma_group_EG.png)
-
-</details>
-
-* **Show bone in the bone group**<br>
-    Show or hide the bones in the active Bone Group.<br>
-    　<br>
-
-* **Show only bone in the bones group**<br>
-    Show or hide ONLY the bones in the active Bone Group.<br>
-    　<br>
-
-</div></details>
-
-<details open="True"><summary><strong>日本語</strong></summary><div>
-
-
-### ◆ 「アーマチュアデータ」タブ > 「ポーズライブラリ」パネル
----------------------------------------
-
-<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_library.png)
-
-</details>
-
-* **ポーズライブラリのポーズを移動**<br>
-    アクティブなポーズライブラリのポーズを上下に移動します。<br>
-    　<br>
-
-* **ポーズライブラリのポーズを最上部 / 最下部へ**<br>
-    アクティブなポーズライブラリのポーズを一番上、もしくは一番下へ移動させます。<br>
-    　<br>
-
-
-### ◆ 「アーマチュアデータ」タブ > 「スケルトン」パネル
----------------------------------------
-
-<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_layers.png)
-
-</details>
-
-* **ボーングループごとに表示**<br>
-    選択されたボーングループを含むレイヤーを表示します。<br>
-    shift + クリックによって、表示するボーングループの数を変更できます。<br>
-    　<br>
-
-* **全ボーンレイヤーを表示**<br>
-    全てのボーンレイヤーを表示します。<br>
-    　<br>
-
-
-### ◆ 「アーマチュアデータ」タブ > 「ボーングループ」パネル
-
----------------------------------------
-
-<details open="True"><summary>ボタンの位置(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/arma_group.png)
-
-</details>
-
-* **このボーングループのボーンを表示**<br>
-    アクティブなボーングループのボーンを表示、もしくは隠します。<br>
-    　<br>
-
-* **このボーングループのボーンのみ表示**<br>
-    アクティブなボーングループのボーンのみを表示、もしくはそれらのボーンのみを隠します。<br>
-    　<br>
-
-</div></details>
-
----------------------------------------
-
----------------------------------------
-
-<h2 id="3dview">「3Dビュー」エリア　　"3D View" Area</h2>
-
-<details><summary><strong>English</strong></summary><div>
-
-### ◆ "3D View" Area > "Armature Editor" Mode > "W" Key
+### ◆ "3D View" Area > "Edit" Mode with Armature > "Context" Menu (W key)
 ---------------------------------------
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
@@ -141,29 +8,31 @@
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
 
 </details>
-
-* **Select Bones Mirroring**<br>
-    Mirrored at any axes selected bone.<br>
-    　<br>
-
-* **Bone name to Clipboard**<br>
-    Copies Clipboard name of active bone.<br>
-    　<br>
-
-* **Replace bone names by regular expression**<br>
-    In bone name (of choice to match regular expression replace.<br>
-    　<br>
-
-* **Rename bone symmetry position**<br>
-    Bone is located opposite X axis selection in bone "1.R longs 1.L ' of so versus the.<br>
-    　<br>
 
 * **Extend Bone**<br>
-    Stretch new bone in direction of selected bone.<br>
+    Stretch new bone in the direction of selected bone.<br>
+    　<br>
+
+* **Add Suffix + Symmetrize**<br>
+    Add left-right suffix to selected bones' names, and make their copies at the symmetric positions.<br>
+    If you partly symmetrize directly connected bones, "Copy 'Connected'" option will cause undesired result.<br>
+    When "Rename" option is enabled, **selected bones' names are changed**, and thus, copied bones' names are determined based on the new names.<br>
+    　<br>
+
+* **Manipulate Symmetric Bones' Names**<br>
+    Change names of selected bones and its oppositeーside ones in a specific way.<br>
+    　<br>
+
+* **Copy Bone Name to Clipboard**<br>
+    Copy the active bone's name to Clipboard.<br>
+    　<br>
+
+* **Rename Bones by Regular Expression**<br>
+    Replace selected bones' names by using regular expression.<br>
     　<br>
 
 
-### ◆ "3D View" Area > "Armature Editor" Mode > "Shift + W" Key
+### ◆ "3D View" Area > "Edit" Mode with Armature  > "Bone Options" Menu (Shift + W key)
 ---------------------------------------
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
@@ -172,20 +41,21 @@
 
 </details>
 
-* **Set Bone Names**<br>
-    name of selected bone sets together.<br>
+* **Rename Selected Bones**<br>
+    Change selected bones' names together.<br>
     　<br>
 
-* **Set Curve Bones**<br>
-    Bones of selected curve born sets.<br>
+* **Set Selected Bones' Roll**<br>
+    Change selected bones' roll together.<br>
     　<br>
 
-* **Set Rolls**<br>
-    Set selected bone rolls.<br>
+* **Set 'Bendy Bones' of selected Bones**<br>
+    Change selected bones' Bendy Bones together.<br>
+    This function can execute in both Edit and Pose Mode, but different properties of same bone are changed (Edit-bone's bendy / Pose-bone's bendy).<br>
     　<br>
 
 
-### ◆ "3D View" Area > "Armature Editor" Mode > "Armature" Menu
+### ◆ "3D View" Area > "Edit" Mode with Armature  > "Armature" Menu
 ---------------------------------------
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
@@ -194,8 +64,8 @@
 
 </details>
 
-* **Delete bone without confirm**<br>
-    Remove bones without confirm.<br>
+* **Delete Bone (without confirming)**<br>
+    Remove all selected bones without displaying the confirmation message.<br>
     　<br>
 
 </div></details>
@@ -203,7 +73,7 @@
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
 
-### ◆ 「3Dビュー」エリア > 「アーマチュア編集」モード > 「W」キー
+### ◆ 「3Dビュー」エリア > アーマチュアの「編集」モード > 「コンテキスト」メニュー　(Wキー)
 ---------------------------------------
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -211,29 +81,33 @@
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
 
 </details>
-
-* **選択ボーンをミラーリング**<br>
-    選択中のボーンを任意の軸でミラーリングします。<br>
-    　<br>
-
-* **ボーン名をクリップボードにコピー**<br>
-    アクティブボーンの名前をクリップボードにコピーします。<br>
-    　<br>
-
-* **ボーン名を正規表現で置換**<br>
-    (選択中の)ボーン名を正規表現に一致する部分で置換します。<br>
-    　<br>
-
-* **反対位置にあるボーンをリネーム**<br>
-    選択中ボーンのX軸反対側の位置にあるボーンを「○.R ○.L」のように対にします。<br>
-    　<br>
 
 * **ボーンを延長**<br>
     選択ボーンの方向に新規ボーンを伸ばします。<br>
     　<br>
 
+* **接尾辞付与 + 対称化**<br>
+    選択したボーンの名前に左右を示す接尾辞を追加し、対称の位置に反転したコピーを作成します。<br>
+    直接に接続された複数のボーンの一部を対象化する場合、「接続の設定をコピー」オプションは望まない結果をもたらすことがあります。<br>
+    「名前変更」オプションが有効な場合、**選択されたボーンの名前が変更され**、その名前に基づいてコピーされたボーンの名前が決定されます。<br>
+    　<br>
 
-### ◆ 「3Dビュー」エリア > 「アーマチュア編集」モード > 「Shift + W」キー
+* **左右のボーンの名前をまとめて操作**<br>
+    選択されたボーンとその対称な位置のボーンの名前を、一定の法則に従って変更します。<br>
+    　<br>
+
+* **ボーン名をクリップボードにコピー**<br>
+    ボーン名をクリップボードにコピーします。<br>
+    　<br>
+
+* **ボーン名を正規表現で置換**<br>
+    選択されたボーンの名前を、正規表現を使って置換します。<br>
+    　<br>
+
+
+
+
+### ◆ 「3Dビュー」エリア > アーマチュアの「編集」モード > 「ボーンオプションを切り替え」メニュー　(shift + Wキー)
 ---------------------------------------
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -242,20 +116,20 @@
 
 </details>
 
-* **ボーン名をまとめて設定**<br>
-    選択中のボーンの名前をまとめて設定します。<br>
+* **選択したボーンをリネーム**<br>
+    選択されたボーンの名前をまとめて設定します。<br>
     　<br>
 
-* **カーブボーンをまとめて設定**<br>
-    選択中のボーンのカーブボーン設定をします。<br>
+* **選択したボーンのロールを設定**<br>
+    選択されたボーンのロールをまとめて設定します。<br>
     　<br>
 
-* **ロールをまとめて設定**<br>
-    選択中のボーンのロールを設定します。<br>
+* **選択したボーンのベンディボーンを設定**<br>
+    選択されたボーンのベンディボーンをまとめて設定します。<br>
     　<br>
 
 
-### ◆ 「3Dビュー」エリア > 「アーマチュア編集」モード > 「アーマチュア」メニュー
+### ◆ 「3Dビュー」エリア > アーマチュアの「編集」モード > 「アーマチュア」メニュー
 ---------------------------------------
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -264,9 +138,8 @@
 
 </details>
 
-* **確認無しでボーンを削除**<br>
-    ボーンを確認無しで削除します。<br>
+* **ボーンを削除 (確認しない)**<br>
+    確認用のメーセージを表示せずに、選択した全てのボーンを削除します。<br>
     　<br>
 
-</div></details>
 </div></details>
