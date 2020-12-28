@@ -3,7 +3,7 @@
 * **[アーマチュア(Armature)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%A2%E3%83%BC%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2(Armature))**
 * **[アーマチュア：タブ(Armature Tab)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%A2%E3%83%BC%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2%EF%BC%9A%E3%82%BF%E3%83%96(Armature-Tab))**　アーマチュア(Armature)から分離
 * **[オブジェクトタブ(Object Tab)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%82%BF%E3%83%96(Object-Tab))**　オブジェクト(Object)から分離
-* **[トップバー(Topbar)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%88%E3%83%83%E3%83%97%E3%83%90%E3%83%BC(Topbar))**　ファイル(File)とレンダー(Render)はトップバー(Topbar)に統合
+* **[トップバー(Topbar)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%88%E3%83%83%E3%83%97%E3%83%90%E3%83%BC(Topbar))**　ファイル(File)とレンダー(Render)を統合したもの
 * **[シェイプキー(Shape Keys)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88(Texture-Slot))**　テクスチャ(Texture)の名前を変更
 * **[テクスチャースロット(Texture Slots)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%97%E3%82%AD%E3%83%BC(Shape-Keys))**
 * **[メッシュ(Mesh)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5(Mesh))**
