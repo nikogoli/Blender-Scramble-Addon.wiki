@@ -5,7 +5,7 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/armature_special_EG.png)
 
 </details>
 
@@ -15,7 +15,7 @@
 
 * **Add Suffix + Symmetrize**<br>
     Add left-right suffix to selected bones' names, and make their copies at the symmetric positions.<br>
-    If you partly symmetrize directly connected bones, "Copy 'Connected'" option will cause undesired result.<br>
+    When "Copy 'Connected'" option is enabled, partly symmetrizing directly connected bones will cause copied root bone's undesired positioning.<br>
     When "Rename" option is enabled, **selected bones' names are changed**, and thus, copied bones' names are determined based on the new names.<br>
     　<br>
 
@@ -37,7 +37,7 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/armature_bone_option_EG.png)
 
 </details>
 
@@ -60,7 +60,7 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/armature_armature_menu_EG.png)
 
 </details>
 
@@ -70,6 +70,8 @@
 
 </div></details>
 
+
+
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
 
@@ -78,7 +80,7 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/armature_special.png)
 
 </details>
 
@@ -88,7 +90,7 @@
 
 * **接尾辞付与 + 対称化**<br>
     選択したボーンの名前に左右を示す接尾辞を追加し、対称の位置に反転したコピーを作成します。<br>
-    直接に接続された複数のボーンの一部を対象化する場合、「接続の設定をコピー」オプションは望まない結果をもたらすことがあります。<br>
+    「接続の設定をコピー」オプションが有効な場合、直接接続された複数のボーンの一部を対称化すると、根本のボーンが望まない位置になることがあります。<br>
     「名前変更」オプションが有効な場合、**選択されたボーンの名前が変更され**、その名前に基づいてコピーされたボーンの名前が決定されます。<br>
     　<br>
 
@@ -105,14 +107,12 @@
     　<br>
 
 
-
-
 ### ◆ 「3Dビュー」エリア > アーマチュアの「編集」モード > 「ボーンオプションを切り替え」メニュー　(shift + Wキー)
 ---------------------------------------
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/armature_bone_option.png)
 
 </details>
 
@@ -134,7 +134,7 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/armature_armature_menu.png)
 
 </details>
 
