@@ -1,0 +1,44 @@
+<details><summary><strong>English</strong></summary><div>
+
+
+### ◆ "Properties" Area > "Scene" Tab > "Rigid Body World" Panel
+---------------------------------------
+
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/world_rigid_EG.png)
+
+</details>
+
+* **Re-create Rigid Body World"**<br>
+    Re-create rigid body world with same settings.<br>
+    　<br>
+
+* **Match Rigid Body World's Start/End to Rendering's ones**<br>
+    Change rigid body world's start / end frames to the rendering's start / end frames.<br>
+    　<br>
+
+
+</div></details>
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「プロパティ」エリア > 「シーン」タブ > 「リジッドボディワールド」パネル
+---------------------------------------
+
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/world_rigid.png)
+
+</details>
+
+* **リジッドボディワールドを作り直す**<br>
+    同じ設定を使い、リジッドボディワールドを作り直します。<br>
+    　<br>
+
+* **リジッドボディワールドの開始/終了フレームをレンダリングに揃える**<br>
+    リジッドボディワールドの開始/終了フレームを、レンダリングの開始/終了フレームに一致させます。<br>
+    　<br>
+
+</div></details>
