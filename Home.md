@@ -6,7 +6,7 @@
 * **[メッシュ(Mesh)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5(Mesh))**
 
 === 12/22 ===
-* **[テクスチャースロット(Texture Slots)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%97%E3%82%AD%E3%83%BC(Shape-Keys))**
+* **[シェイプキー(Shape Keys)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%97%E3%82%AD%E3%83%BC(Shape-Keys))**
 * **[ユーザー設定(User Prefences)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E8%A8%AD%E5%AE%9A(User-Prefences))**
 
 === 12/20 ===
@@ -15,7 +15,7 @@
 
 === 12/14 ===
 * **[オブジェクトタブ(Object Tab)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%82%BF%E3%83%96(Object-Tab))**　オブジェクト(Object)から分離
-* **[シェイプキー(Shape Keys)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88(Texture-Slot))**　テクスチャ(Texture)の名前を変更
+* **[テクスチャースロット(Texture Slots)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88(Texture-Slot))**　テクスチャ(Texture)の名前を変更
 * **[ノード(Node)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%8E%E3%83%BC%E3%83%89(Node))**
 * **[頂点グループ(Vertex Group)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E9%A0%82%E7%82%B9%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97(Vertex-Group))**
 
