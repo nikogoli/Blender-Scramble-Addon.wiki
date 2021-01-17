@@ -10,8 +10,12 @@
 
 </details>
 
-* **IK Rotation Limit to Constraints**&emsp;&emsp;<u>(when )</u><br>
-    Copy rotation constraint restrictions IK rotation restriction settings.<br>
+* **Convert IK Rotation Limit to Constraint**<br>
+    Add to selected bones limit rotation constraints which limits are same as their IK settings.<br>
+    　<br>
+
+* **Convert Limit Rotation Constraint to IK Limit**<br>
+    Set selected bones' IK limit rotation settings based on their limit rotation constraints.<br>
     　<br>
 
 
@@ -24,12 +28,16 @@
 
 </details>
 
-* **Selected to Unselectible**&emsp;&emsp;<u>(when )</u><br>
-    Choose bone has selected impossible.<br>
+* **Restrict Selecting (Selected)**<br>
+    Make selected bones unselectable.<br>
     　<br>
 
-* **Unlock All Unselect**&emsp;&emsp;<u>(when )</u><br>
-    non-selection of all bone.<br>
+* **Restrict Selecting (Non-Selected)**<br>
+    Make unselected bones unselectable.<br>
+    　<br>
+
+* **Allow Selecting (All)**<br>
+    Make all bones selectable.<br>
     　<br>
 
 
@@ -42,61 +50,53 @@
 
 </details>
 
-* **Create CustomShape**&emsp;&emsp;<u>(when )</u><br>
-    Creates choice bone shape.<br>
+* **Create Custom Shape**<br>
+    Creates custom shapes of selected bones.<br>
     　<br>
 
-* **Create mesh for weight copy**&emsp;&emsp;<u>(when )</u><br>
+* **Create Mesh for Weight Copy**<br>
     Creates mesh to use with copy of selected bone weight.<br>
     　<br>
 
-* **Bone name to Clipboard**&emsp;&emsp;<u>(when )</u><br>
-    Copies Clipboard name of active bone.<br>
+* **Copy Bone name to Clipboard**<br>
+    Copy the active bone's name to Clipboard.<br>
     　<br>
 
-* **Fit chain of bones to grease pencil**&emsp;&emsp;<u>(when )</u><br>
-    Select bones linked like chain of threading to grease pencil, pose.<br>
+* **Place Bones along Grease Pencil**<br>
+    Place selected bones along designated grease pencil or annotation.<br>
     　<br>
 
-* **Replace bone names by regular expression**&emsp;&emsp;<u>(when )</u><br>
-    In bone name (of choice to match regular expression replace.<br>
+* **Rename Bones by Regular Expression**<br>
+    Replace selected bones' names by using regular expression".<br>
     　<br>
 
-* **Set SlowParent**&emsp;&emsp;<u>(when )</u><br>
-    Sets selected bone slow parent.<br>
+* **Set Slow Parent**<br>
+    Set slow parent to selected bone.<br>
     　<br>
 
-* **Bone name XXX. R => XXX_R juggling**&emsp;&emsp;<u>(when )</u><br>
-    Bone name XXX. R => conversion XXX_R.<br>
+* **Change Suffix**<br>
+    Change selected bones suffixes to designated ones.<br>
     　<br>
 
-* **Bone names XXX.R => 右XXX**&emsp;&emsp;<u>(when )</u><br>
-    Bone names XXX.R => 右XXX.<br>
+* **Switch Position**<br>
+    Switch pose / rest position of armature.<br>
     　<br>
 
-* **Enable/Disable Pose**&emsp;&emsp;<u>(when )</u><br>
-    Toggles pose/rest position of armature.<br>
+* **Copy Constraints to Flipped-Name Bones**<br>
+    Copy selected bones' constraints to bones which have left-right-flipped name.<br>
     　<br>
 
-* **Copy constraints to mirror bone**&emsp;&emsp;<u>(when )</u><br>
-    "X.L" If "X.R", "X.R" bone "X.L" name copy constraints.<br>
+* **Remove Dot-Number from Names**<br>
+    Try to remove right-most dot-number from select bones' names.<br>
     　<br>
 
-* **Remove bone name serial number**&emsp;&emsp;<u>(when )</u><br>
-    Attempts to get rid of numbers from bone with sequential number, such as "X.001.<br>
+* **Create Chain-like Rigid Body Objects**<br>
+    Create chain-like rigid body objects from selected bones, and make these bones follow the objects.<br>
     　<br>
 
-* **Set Rigid Body**&emsp;&emsp;<u>(when )</u><br>
-    Sets by RigidBody physics led of selected bone set,.<br>
+* **Convert Current Rotation to Limit**<br>
+    Create limit rotation constraint or set IK's rotation limit based on selected bones' current rotation.<br>
     　<br>
-
-* **Now pose to rotation limit**&emsp;&emsp;<u>(when )</u><br>
-    Current bone rotation sets to rotation limit constraints and IK.<br>
-    　<br>
-
-
-
-
 
 
 ### ◆ "3D View" Area > "Pose" Mode > "Select" Menu
@@ -108,44 +108,44 @@
 
 </details>
 
-* **Select Numbered Bone**&emsp;&emsp;<u>(when )</u><br>
-    Select bones with number names (example x.001.<br>
+* **Select Bone (Dot-Number)**<br>
+    Select bones which names end with dot-number.<br>
     　<br>
 
-* **Symmetrical bones move select**&emsp;&emsp;<u>(when )</u><br>
-    If you select X.R change selection to X.L, X.L if to X.R.<br>
+* **Select Bones (Flipped-Name)**<br>
+    Select bones which have left-right-flipped name of currently selected.<br>
     　<br>
 
-* **Select bone same constraints**&emsp;&emsp;<u>(when )</u><br>
-    Select additional bone with active bone and same kind of constraint.<br>
+* **Select Bones (Constraint)**<br>
+    Select bones which have same constraints as active bone.<br>
     　<br>
 
-* **Select bone of same name**&emsp;&emsp;<u>(when )</u><br>
-    Select bones same names (example X X.001 X.002.<br>
+* **Select Bones (Sharing Name)**<br>
+    Select bones which names are same as active bone except dot-number and left-right suffix.<br>
     　<br>
 
-* **Select add name symmetrical bone**&emsp;&emsp;<u>(when )</u><br>
-    If you select X.R X.L also selected X.R X.L you select additional.<br>
+* **Select Bones (All Children)**<br>
+    Select all children of selected bones.<br>
     　<br>
 
-* **Select end of bone**&emsp;&emsp;<u>(when )</u><br>
-    Select bones child-child child's bones. And we will select to end.<br>
+* **Select Bones (All Parent)**<br>
+    Select all parents of selected bones.<br>
     　<br>
 
-* **Select root of bone**&emsp;&emsp;<u>(when )</u><br>
-    Choice bones parent => parent of parent bone. And we will select to end.<br>
+* **Select Bones (All Parent & Children)**<br>
+    Select all parents and children of selected bones.<br>
     　<br>
 
-* **Select path of bones**&emsp;&emsp;<u>(when )</u><br>
-    Select bones path.<br>
+* **Select Bones (Between Two)**<br>
+    Select bones which exist between two selected bones.<br>
     　<br>
 
-* **Select Right Half**&emsp;&emsp;<u>(when )</u><br>
-    Select right half of bone (other settings are also available.<br>
+* **Select Bones (One Side)**<br>
+    Select bones on one side.<br>
     　<br>
 
-* **Select bone and path**&emsp;&emsp;<u>(when )</u><br>
-    Select path to it, select cursor part bone and.<br>
+* **"Select Bones to Mouse**<br>
+    Select bones which exist between selected bones and mouse position.<br>
     　<br>
 
 </div></details>
@@ -163,8 +163,13 @@
 
 </details>
 
-* **IK回転制限をコンストレイント化**　　<u>( のみ )</u><br>
-    IKの回転制限設定をコンストレイントの回転制限設定にコピー。<br>
+* **IKの回転制限をコンストレイントに変換**<br>
+    選択されたボーンのIKの回転制限設定を、回転制限コンストレイントとして設定します。<br>
+    　<br>
+
+
+* **回転制限コンストレイントをIKの回転制限に変換**<br>
+    選択されたボーンの回転制限コンストレイントを、IKの回転制限設定として設定します。<br>
     　<br>
 
 
@@ -177,12 +182,16 @@
 
 </details>
 
-* **選択しているものを選択不可に**　　<u>( のみ )</u><br>
-    選択しているボーンを選択不可能にします。<br>
+* **選択を制限 (選択)**<br>
+    選択されたボーンを選択不可能に変更します。<br>
     　<br>
 
-* **全ての選択不可を解除**　　<u>( のみ )</u><br>
-    全ての選択不可設定のボーンを選択可能にします。<br>
+* **選択を制限 (非選択)**<br>
+    選択されていないボーンを選択不可能に変更します。<br>
+    　<br>
+
+* **選択を許可 (全て)**<br>
+    全てのボーンを選択可能に変更します。<br>
     　<br>
 
 
@@ -195,61 +204,57 @@
 
 </details>
 
-* **カスタムシェイプを作成**　　<u>( のみ )</u><br>
+* **カスタムシェイプを作成**<br>
     選択ボーンのカスタムシェイプを作成します。<br>
     　<br>
 
-* **ウェイトコピー用メッシュを作成**　　<u>( のみ )</u><br>
+* **ウェイトコピー用メッシュを作成**<br>
     選択中のボーンのウェイトコピーで使用するメッシュを作成します。<br>
     　<br>
 
-* **ボーン名をクリップボードにコピー**　　<u>( のみ )</u><br>
-    アクティブボーンの名前をクリップボードにコピーします。<br>
+* **ボーン名をクリップボードにコピー**<br>
+   アクティブなボーン名をクリップボードにコピーします。<br>
     　<br>
 
-* **チェーン状ボーンをグリースペンシルに沿わせる**　　<u>( のみ )</u><br>
-    チェーンの様に繋がった選択ボーンをグリースペンシルに沿わせてポーズを付けます。<br>
+* **グリースペンシルに沿ってボーンを配置**<br>
+    選択されたボーンを指定したグリースペンシルやアノテーションに沿って配置します。<br>
     　<br>
 
-* **ボーン名を正規表現で置換**　　<u>( のみ )</u><br>
-    (選択中の)ボーン名を正規表現に一致する部分で置換します。<br>
+* **ボーン名を正規表現で置換**<br>
+    選択されたボーンの名前を、正規表現を使って置換します。<br>
     　<br>
 
-* **スローペアレントを設定**　　<u>( のみ )</u><br>
-    選択中のボーンにスローペアレントを設定します。<br>
+* **スローペアレントを設定**<br>
+    選択されたボーンにスローペアレントを設定します。<br>
     　<br>
 
-* **ボーン名の XXX.R => XXX_R を相互変換**　　<u>( のみ )</u><br>
-    ボーン名の XXX.R => XXX_R を相互変換します。<br>
+* **接尾辞を変更**<br>
+    選択されたボーン名の接尾辞を指定した形式に変換します。<br>
     　<br>
 
-* **ボーン名の XXX.R => 右XXX を相互変換**　　<u>( のみ )</u><br>
-    ボーン名の XXX.R => 右XXX を相互変換します。<br>
+* **日本語の接尾辞に変更**<br>
+    「.R/L」と「\_R/L」を「左/右」に変換します。<br>
     　<br>
 
-* **ポーズの有効/無効を切り替え**　　<u>( のみ )</u><br>
+* **位置切り替え**<br>
     アーマチュアのポーズ位置/レスト位置を切り替えます。<br>
     　<br>
 
-* **対のボーンにコンストレイントをコピー**　　<u>( のみ )</u><br>
-    「X.L」なら「X.R」、「X.R」なら「X.L」の名前のボーンへとコンストレイントをコピーします。<br>
+* **対称なボーンにコンストレイントをコピー**<br>
+    選択されたボーンのコンストレイントを、左右が反転した名前のボーンにコピーします。<br>
     　<br>
 
-* **ボーン名の連番を削除**　　<u>( のみ )</u><br>
-    「X.001」など、連番の付いたボーン名から数字を取り除くのを試みます。<br>
+* **名前からドット付き数字を削除**<br>
+    選択されたボーンの名前に対し、末尾のドット付き数字の除去を試みます。<br>
     　<br>
 
-* **物理演算を設定**　　<u>( のみ )</u><br>
-    選択中の繋がったボーン群に、RigidBodyによる物理演算を設定します。<br>
+* **鎖状のリジッドボディオブジェクトを作成**<br>
+    選択されたボーンから鎖状のリジッドボディオブジェクトを作成し、ボーンをそれらに追随させます。<br>
     　<br>
 
-* **現ポーズを回転制限に**　　<u>( のみ )</u><br>
-    現在のボーンの回転状態を、IKやコンストレイントの回転制限へと設定します。<br>
+* **現在の回転を制限に変換**<br>
+    現在のボーンの回転に基づいて、回転制限コンストレイントやIKの回転制限を設定します。<br>
     　<br>
-
-
-
-
 
 
 ### ◆ 「3Dビュー」エリア > 「ポーズ」モード > 「選択」メニュー
@@ -261,44 +266,44 @@
 
 </details>
 
-* **連番の付いたボーンを選択**　　<u>( のみ )</u><br>
-    X.001 のように番号の付いた名前のボーンを選択します。<br>
+* **ボーンを選択 (ドット付き番号)**<br>
+    名前の末尾がドット付き番号のボーンを選択します。<br>
     　<br>
 
-* **対称のボーンへ選択を移動**　　<u>( のみ )</u><br>
-    X.Rを選択中ならX.Lへ選択を変更、X.LならX.Rへ。<br>
+* **ボーンを選択 (対称な名前)**<br>
+    選択されたボーンに対し、その左右が反転した名前のボーンを選択します。<br>
     　<br>
 
-* **同じコンストレイントのボーンを選択**　　<u>( のみ )</u><br>
-    アクティブボーンと同じ種類のコンストレイントを持ったボーンを追加選択します。<br>
+* **ボーンを選択 (コンストレイント)**<br>
+    アクティブなボーンと同じコンストレイントを持つボーンを選択します。<br>
     　<br>
 
-* **同じ名前のボーンを選択**　　<u>( のみ )</u><br>
-    X X.001 X.002 などのボーン名を同じ名前とみなして選択します。<br>
+* **ボーンを選択 (名前が共通)**<br>
+    アクティブなボーンに対し、名前のドット付き番号や左右の接尾辞以外の部分が同じボーンを選択します。<br>
     　<br>
 
-* **名前が対称のボーンを追加選択**　　<u>( のみ )</u><br>
-    X.Rを選択中ならX.Lも追加選択、X.LならX.Rも選択。<br>
+* **ボーンを選択 (全ての子)**<br>
+    選択されたボーンの全ての子ボーンを選択します。<br>
     　<br>
 
-* **ボーンの末端まで選択**　　<u>( のみ )</u><br>
-    選択ボーンの子 → 子ボーンの子...と最後まで選択していきます。<br>
+* **ボーンを選択 (全ての親)**<br>
+    選択されたボーンの全ての親ボーンを選択します。<br>
     　<br>
 
-* **ボーンの根本まで選択**　　<u>( のみ )</u><br>
-    選択ボーンの親 → 親ボーンの親...と最後まで選択していきます。<br>
+* **ボーンを選択 (全ての親 & 子)**<br>
+    選択されたボーンの全ての親と子ボーンを選択します。<br>
     　<br>
 
-* **ボーンの経路を選択**　　<u>( のみ )</u><br>
-    2つの選択ボーンの経路を選択します。<br>
+* **ボーンを選択 (片側)**<br>
+    片側のボーンを選択します"。<br>
     　<br>
 
-* **右半分を選択**　　<u>( のみ )</u><br>
-    ボーン群の右半分を選択します(その他設定も有り)。<br>
+* **ボーンを選択 (2つの間)**<br>
+    選択されたボーンからもう1つの選択ボーンまでの間にあるボーンを選択します。<br>
     　<br>
 
-* **ボーンとその経路を選択**　　<u>( のみ )</u><br>
-    カーソル部分のボーンを選択し、そこまでの経路も選択します。<br>
+* **マウス位置までのボーンを選択**<br>
+    選択されたボーンからマウス位置までのボーンを選択します。<br>
     　<br>
 
 
