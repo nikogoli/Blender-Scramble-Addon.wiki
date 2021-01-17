@@ -1,8 +1,8 @@
-<details><summary>nikogoliが変更した暫定版のページ　　12/28 update</summary>
+<details><summary>nikogoliが変更した暫定版のページ　　1/17 update</summary>
 
 === 1/17 ===
 * **[テキスト(Text)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88(Text))**
-* **[シーン：タブ(Scene Tab)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%B7%E3%83%BC%E3%83%B3%EF%BC%9A%E3%82%BF%E3%83%96(Scene-Tab))**
+* **[シーン：タブ(Scene Tab)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%B7%E3%83%BC%E3%83%B3%EF%BC%9A%E3%82%BF%E3%83%96(Scene-Tab))**　リジットボディ(Rigid Body World)の名前を変更
 
 === 12/28 ===
 * **[アーマチュア(Armature)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%A2%E3%83%BC%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2(Armature))**
