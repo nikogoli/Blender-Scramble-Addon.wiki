@@ -1,10 +1,10 @@
-<details><summary><strong>English</strong></summary><div>
+<details open='True'><summary><strong>English</strong></summary><div>
 
 
 ### ◆ "3D View" Area > "Pose" Mode > "Pose" Menu > "Constraints" Menu
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_pose_const_EG.png)
 
@@ -22,7 +22,7 @@
 ### ◆ "3D View" Area > "Pose" Mode > "Pose" Menu > "Show/Hide" Menu
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_pose_hide_EG.png)
 
@@ -44,7 +44,7 @@
 ### ◆ "3D View" Area > "Pose" Mode > "Select" Menu
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_select_EG.png)
 
@@ -94,7 +94,7 @@
 ### ◆ "3D View" Area > "Pose" Mode > "Context" Menu (W Key)
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_special_adv_EG.png)
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_special_name_EG.png)
@@ -159,7 +159,7 @@
 ### ◆ 「3Dビュー」エリア > 「ポーズ」モード > 「ポーズ」メニュー > 「コンストレイント」メニュー
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_pose_const.png)
 
@@ -178,7 +178,7 @@
 ### ◆ 「3Dビュー」エリア > 「ポーズ」モード > 「ポーズ」メニュー > 「表示/隠す」メニュー
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_pose_hide.png)
 
@@ -200,7 +200,7 @@
 ### ◆ 「3Dビュー」エリア > 「ポーズ」モード > 「選択」メニュー
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_select.png)
 
@@ -250,7 +250,7 @@
 ### ◆ 「3Dビュー」エリア > 「ポーズ」モード > 「コンテキスト」メニュー (Wキー)
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_special_adv.png)
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_special_name.png)
