@@ -1,4 +1,4 @@
-<details open='True'><summary><strong>English</strong></summary><div>
+<details><summary><strong>English</strong></summary><div>
 
 
 ### ◆ "3D View" Area > "Pose" Mode > "Pose" Menu > "Constraints" Menu
