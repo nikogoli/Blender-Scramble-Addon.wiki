@@ -50,20 +50,24 @@
 
 </details>
 
-* **Select Bone (Dot-Number)**<br>
-    Select bones which names end with dot-number.<br>
-    　<br>
-
-* **Select Bones (Flipped-Name)**<br>
-    Select bones which have left-right-flipped name of currently selected.<br>
+* **Select Bones (Sharing Name)**<br>
+    Select bones which names are same as active bone except dot-number and left-right suffix.<br>
     　<br>
 
 * **Select Bones (Constraint)**<br>
     Select bones which have same constraints as active bone.<br>
     　<br>
 
-* **Select Bones (Sharing Name)**<br>
-    Select bones which names are same as active bone except dot-number and left-right suffix.<br>
+* **Select Bones (Flipped-Name)**<br>
+    Select bones which have left-right-flipped name of currently selected.<br>
+    　<br>
+
+* **Select Bone (Dot-Number)**<br>
+    Select bones which names end with dot-number.<br>
+    　<br>
+
+* **Select Bones (One Side)**<br>
+    Select bones on one side.<br>
     　<br>
 
 * **Select Bones (All Children)**<br>
@@ -82,11 +86,7 @@
     Select bones which exist between two selected bones.<br>
     　<br>
 
-* **Select Bones (One Side)**<br>
-    Select bones on one side.<br>
-    　<br>
-
-* **"Select Bones to Mouse**<br>
+* **Select Bones to Mouse**<br>
     Select bones which exist between selected bones and mouse position.<br>
     　<br>
 
@@ -97,6 +97,7 @@
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_special_adv_EG.png)
+
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_special_name_EG.png)
 
 </details>
@@ -206,20 +207,24 @@
 
 </details>
 
-* **ボーンを選択 (ドット付き番号)**<br>
-    名前の末尾がドット付き番号のボーンを選択します。<br>
-    　<br>
-
-* **ボーンを選択 (対称な名前)**<br>
-    選択されたボーンに対し、その左右が反転した名前のボーンを選択します。<br>
+* **ボーンを選択 (名前が共通)**<br>
+    アクティブなボーンに対し、名前のドット付き番号や左右の接尾辞以外の部分が同じボーンを選択します。<br>
     　<br>
 
 * **ボーンを選択 (コンストレイント)**<br>
     アクティブなボーンと同じコンストレイントを持つボーンを選択します。<br>
     　<br>
 
-* **ボーンを選択 (名前が共通)**<br>
-    アクティブなボーンに対し、名前のドット付き番号や左右の接尾辞以外の部分が同じボーンを選択します。<br>
+* **ボーンを選択 (対称な名前)**<br>
+    選択されたボーンに対し、その左右が反転した名前のボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (ドット付き番号)**<br>
+    名前の末尾がドット付き番号のボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (片側)**<br>
+    片側のボーンを選択します"。<br>
     　<br>
 
 * **ボーンを選択 (全ての子)**<br>
@@ -232,10 +237,6 @@
 
 * **ボーンを選択 (全ての親 & 子)**<br>
     選択されたボーンの全ての親と子ボーンを選択します。<br>
-    　<br>
-
-* **ボーンを選択 (片側)**<br>
-    片側のボーンを選択します"。<br>
     　<br>
 
 * **ボーンを選択 (2つの間)**<br>
@@ -253,6 +254,7 @@
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_special_adv.png)
+
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_special_name.png)
 
 </details>
