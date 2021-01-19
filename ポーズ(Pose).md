@@ -41,7 +41,57 @@
     　<br>
 
 
-### ◆ "3D View" Area > "Pose" Mode > "W" Key
+### ◆ "3D View" Area > "Pose" Mode > "Select" Menu
+---------------------------------------
+
+<details><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Select Bone (Dot-Number)**<br>
+    Select bones which names end with dot-number.<br>
+    　<br>
+
+* **Select Bones (Flipped-Name)**<br>
+    Select bones which have left-right-flipped name of currently selected.<br>
+    　<br>
+
+* **Select Bones (Constraint)**<br>
+    Select bones which have same constraints as active bone.<br>
+    　<br>
+
+* **Select Bones (Sharing Name)**<br>
+    Select bones which names are same as active bone except dot-number and left-right suffix.<br>
+    　<br>
+
+* **Select Bones (All Children)**<br>
+    Select all children of selected bones.<br>
+    　<br>
+
+* **Select Bones (All Parent)**<br>
+    Select all parents of selected bones.<br>
+    　<br>
+
+* **Select Bones (All Parent & Children)**<br>
+    Select all parents and children of selected bones.<br>
+    　<br>
+
+* **Select Bones (Between Two)**<br>
+    Select bones which exist between two selected bones.<br>
+    　<br>
+
+* **Select Bones (One Side)**<br>
+    Select bones on one side.<br>
+    　<br>
+
+* **"Select Bones to Mouse**<br>
+    Select bones which exist between selected bones and mouse position.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "Pose" Mode > "Context" Menu (W Key)
 ---------------------------------------
 
 <details><summary>Buttons' positions and sub menus (image)</summary>
@@ -99,55 +149,6 @@
     　<br>
 
 
-### ◆ "3D View" Area > "Pose" Mode > "Select" Menu
----------------------------------------
-
-<details><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Select Bone (Dot-Number)**<br>
-    Select bones which names end with dot-number.<br>
-    　<br>
-
-* **Select Bones (Flipped-Name)**<br>
-    Select bones which have left-right-flipped name of currently selected.<br>
-    　<br>
-
-* **Select Bones (Constraint)**<br>
-    Select bones which have same constraints as active bone.<br>
-    　<br>
-
-* **Select Bones (Sharing Name)**<br>
-    Select bones which names are same as active bone except dot-number and left-right suffix.<br>
-    　<br>
-
-* **Select Bones (All Children)**<br>
-    Select all children of selected bones.<br>
-    　<br>
-
-* **Select Bones (All Parent)**<br>
-    Select all parents of selected bones.<br>
-    　<br>
-
-* **Select Bones (All Parent & Children)**<br>
-    Select all parents and children of selected bones.<br>
-    　<br>
-
-* **Select Bones (Between Two)**<br>
-    Select bones which exist between two selected bones.<br>
-    　<br>
-
-* **Select Bones (One Side)**<br>
-    Select bones on one side.<br>
-    　<br>
-
-* **"Select Bones to Mouse**<br>
-    Select bones which exist between selected bones and mouse position.<br>
-    　<br>
-
 </div></details>
 
 
@@ -195,7 +196,57 @@
     　<br>
 
 
-### ◆ 「3Dビュー」エリア > 「ポーズ」モード > 「W」キー
+### ◆ 「3Dビュー」エリア > 「ポーズ」モード > 「選択」メニュー
+---------------------------------------
+
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **ボーンを選択 (ドット付き番号)**<br>
+    名前の末尾がドット付き番号のボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (対称な名前)**<br>
+    選択されたボーンに対し、その左右が反転した名前のボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (コンストレイント)**<br>
+    アクティブなボーンと同じコンストレイントを持つボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (名前が共通)**<br>
+    アクティブなボーンに対し、名前のドット付き番号や左右の接尾辞以外の部分が同じボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (全ての子)**<br>
+    選択されたボーンの全ての子ボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (全ての親)**<br>
+    選択されたボーンの全ての親ボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (全ての親 & 子)**<br>
+    選択されたボーンの全ての親と子ボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (片側)**<br>
+    片側のボーンを選択します"。<br>
+    　<br>
+
+* **ボーンを選択 (2つの間)**<br>
+    選択されたボーンからもう1つの選択ボーンまでの間にあるボーンを選択します。<br>
+    　<br>
+
+* **マウス位置までのボーンを選択**<br>
+    選択されたボーンからマウス位置までのボーンを選択します。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > 「ポーズ」モード > 「コンテキスト」メニュー (Wキー)
 ---------------------------------------
 
 <details><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -254,56 +305,6 @@
 
 * **現在の回転を制限に変換**<br>
     現在のボーンの回転に基づいて、回転制限コンストレイントやIKの回転制限を設定します。<br>
-    　<br>
-
-
-### ◆ 「3Dビュー」エリア > 「ポーズ」モード > 「選択」メニュー
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **ボーンを選択 (ドット付き番号)**<br>
-    名前の末尾がドット付き番号のボーンを選択します。<br>
-    　<br>
-
-* **ボーンを選択 (対称な名前)**<br>
-    選択されたボーンに対し、その左右が反転した名前のボーンを選択します。<br>
-    　<br>
-
-* **ボーンを選択 (コンストレイント)**<br>
-    アクティブなボーンと同じコンストレイントを持つボーンを選択します。<br>
-    　<br>
-
-* **ボーンを選択 (名前が共通)**<br>
-    アクティブなボーンに対し、名前のドット付き番号や左右の接尾辞以外の部分が同じボーンを選択します。<br>
-    　<br>
-
-* **ボーンを選択 (全ての子)**<br>
-    選択されたボーンの全ての子ボーンを選択します。<br>
-    　<br>
-
-* **ボーンを選択 (全ての親)**<br>
-    選択されたボーンの全ての親ボーンを選択します。<br>
-    　<br>
-
-* **ボーンを選択 (全ての親 & 子)**<br>
-    選択されたボーンの全ての親と子ボーンを選択します。<br>
-    　<br>
-
-* **ボーンを選択 (片側)**<br>
-    片側のボーンを選択します"。<br>
-    　<br>
-
-* **ボーンを選択 (2つの間)**<br>
-    選択されたボーンからもう1つの選択ボーンまでの間にあるボーンを選択します。<br>
-    　<br>
-
-* **マウス位置までのボーンを選択**<br>
-    選択されたボーンからマウス位置までのボーンを選択します。<br>
     　<br>
 
 
