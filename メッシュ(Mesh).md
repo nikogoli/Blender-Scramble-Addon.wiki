@@ -82,9 +82,9 @@
 ### ◆ "3D View" Area > "Mesh Edit" Mode > "Select" Menu
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_select_EG.png)
 
 </details>
 
@@ -100,9 +100,9 @@
 ### ◆ "3D View" Area > "Mesh Edit" Mode > "UV" Menu (U Key)
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_uv_EG.png)
 
 </details>
 
@@ -251,9 +251,9 @@
 ### ◆ 「3Dビュー」エリア > 「メッシュ編集」モード > 「選択」メニュー
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_select.png)
 
 </details>
 
@@ -266,12 +266,12 @@
     　<br>
 
 
-### ◆ 「3Dビュー」エリア > 「メッシュ編集」モード > 「U」キー
+### ◆ 「3Dビュー」エリア > 「メッシュ編集」モード > 「UV」メニュー (Uキー)
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_uv.png)
 
 </details>
 
