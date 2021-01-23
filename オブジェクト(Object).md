@@ -1,7 +1,7 @@
 <details><summary><strong>English</strong></summary><div>
 
 
-### ◆ "3D View" Area > "Object" Mode > "Ctrl + L" Key
+### ◆ "3D View" Area > "Object" Mode > "Make Links" Menu (Ctrl + L Key)
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
@@ -10,28 +10,24 @@
 
 </details>
 
-* **Sync Object Name**<br>
-    Link name of active object to other selected objects.<br>
+* **Change to Same Transform**<br>
+    Change selected objects' locations / rotations / scales to same as active object's.<br>
     　<br>
 
-* **Set Same Layer**<br>
-    link active object layers to other selected objects.<br>
+* **Change to Same Object Name**<br>
+    Rename selected objects based on active object's name.<br>
     　<br>
 
-* **Make same objects display setting**<br>
-    Copy settings panel of active object to other selected objects.<br>
+* **Change to Same Display Setting**<br>
+    Copy active object's display settings to other selected objects.<br>
     　<br>
 
-* **Link empty UV map**<br>
-    Empty, add UV active objects to other selected objects.<br>
+* **Change to Same-name UV Map**<br>
+    Add to selected objects empty UV maps which names are same as active object's maps.<br>
     　<br>
 
-* **Link motion of armature**<br>
-    By constraints on other selected armature mimic active armature movement.<br>
-    　<br>
-
-* **Link Transform**<br>
-    Information of active object copies to other selected objects.<br>
+* **Follow to Active Armature**<br>
+    Add constraint to selected armatures so that they follow to active armature.<br>
     　<br>
 
 
@@ -44,38 +40,28 @@
 
 </details>
 
-* **Copy**<br>
-    Pie object copy is.<br>
+* **Delete Objects (without confirming)**<br>
+    Deletes all selected objects without displaying the confirmation message.<br>
     　<br>
 
-* **Object Modes**<br>
-    Is pie menu objects in interactive mode.<br>
+* **Apply Modifiers and Join Objects**<br>
+    Apply all the selected objects' modifiers, and join them into the active object.<br>
     　<br>
 
-* **Subsurf Setting**<br>
-    Is pie menu to set Subsurf levels.<br>
+* **Pie menu : Copy to Other Objects**<br>
+    Copy active object's specific property to selected objects.<br>
     　<br>
 
-* **Maximum Draw Type**<br>
-    Is pie menu to set up drawing type.<br>
+* **Pie menu : Object's Mode**<br>
+    Switch object interaction mode.<br>
     　<br>
 
-* **Delete Without Confirmation**<br>
-    Deletes object without displaying confirmation message when deleting.<br>
+* **Pie menu : Subsurf**<br>
+    Change properties of selected objects' subdivision surface modifiers.<br>
     　<br>
 
-
-### ◆ "3D View" Area > "Object" Mode > "Ctrl + A" Key
----------------------------------------
-
-<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Apply Location/Rotation/Scale**<br>
-    Applies to object position / rotation / Pan.<br>
+* **Pie menu : Display in Viewport**<br>
+    Change display method of selected objects.<br>
     　<br>
 
 
@@ -88,24 +74,21 @@
 
 </details>
 
-* **Show Hidden (non-select**<br>
-    Does not display objects were hidden again, select.<br>
+* **Show Hidden Objects (without selecting)**<br>
+    Show hidden objects without selecting.<br>
     　<br>
 
-* **Invert Show/Hide**<br>
-    Flips object's view state and non-State.<br>
+* **Invert Show / Hide**<br>
+    Invert display states of objects and/or collections.<br>
     　<br>
 
-* **Hide only type of objects**<br>
-    Hides object of specific type are displayed.<br>
-    　<br>
-
-* **Hide except type of objects**<br>
-    Hides object non-specific type that is displayed.<br>
+* **Hide Objects (Specific Type)**<br>
+    **Hide Objects (Except Specific Type)**<br>
+    Hide specific type or the other types' objects.<br>
     　<br>
 
 
-### ◆ "3D View" Area > "Object" Mode > "W" Key
+### ◆ "3D View" Area > "Object" Mode > "Context" Menu (W Key)
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
@@ -114,91 +97,87 @@
 
 </details>
 
-* **Weight Transfer**<br>
-    From mesh during selection of other active forwarding weight paint.<br>
+* **Transfer Vertex Weight**<br>
+    Transfer vertex weights from selected meshes to active one.<br>
     　<br>
 
-* **Toggle Smooth/Flat**<br>
-    Toggles selected mesh object smooth / flat state.<br>
+* **Average All Vertices' Weight**<br>
+    Change all vertices' weight to their average value.<br>
     　<br>
 
-* **Transfer Vertex Group**<br>
-    Transfers to other selected mesh vertex group active mesh.<br>
+* **Place Metaballs on Each Vertex**<br>
+    Create metaballs and place them on selected objects' each vertex.<br>
     　<br>
 
-* **Fill average weight of all vertices**<br>
-    In average weight of all, fills all vertices.<br>
+* **Place Metaballs on Grease Pencil**<br>
+    Create metaballs and place them on active grease pencil or selected annotation.<br>
     　<br>
 
-* **Hook Metaballs**<br>
-    Have made new metaballs to vertices of selected mesh object.<br>
+* **Add Armature Following to Each Vertex**<br>
+    Create armature which bones follow to active object's each vertex.<br>
     　<br>
 
-* **Metaballs to GreasePencil**<br>
-    metaballs align with active grease pencil.<br>
+* **Add Armature Placing Bones on Weighted Vertex**<br>
+    Create armature which bones are placed on active object's each vertex that has weight.<br>
     　<br>
 
-* **Creating an armature to mimic mesh deformation**<br>
-    Creates new armature to follow active mesh objects.<br>
+* **Extract Contours by Solidify**<br>
+    Extract selected objects' contours by using solidify modifier.<br>
     　<br>
 
-* **Create bone to vertices of vertex groups**<br>
-    Create vertex group names bone vertices where vertex group of selected objects that are assigned.<br>
+* **Create Tube along Curve**<br>
+    Creates tube-like mesh along selected curves.<br>
     　<br>
 
-* **Create line drawing by solidify modifier**<br>
-    Add to thicken modi contour drawing selection.<br>
+* **Move Bevel-Curve to Start / End Point**<br>
+    Move curve objects used as bevel to start or end points of selected objects.<br>
     　<br>
 
-* **Limit Rendering Selected**<br>
-    setting does not render selected object.<br>
+* **Set Parent to Modifier-Applied**<br>
+    Set selected objects' parenting to active object based on modifiers-applied state.<br>
     　<br>
 
-* **Or to render "show / hide" to sync**<br>
-    Synchronize display / hide status and whether or not to render objects in current layer.<br>
+* **Restrict Rendering (Selected)**<br>
+    **Allow Rendering (Selected)**<br>
+    Restrict / Allow rendering selected objects.<br>
     　<br>
 
-* **Clear all selected limits**<br>
-    Removes all non-select settings (vice versa.<br>
+* **Allow Rendering (Only Displayed)**<br>
+    Allow to render displayed objects, and restrict rendering hidden objects.<br>
     　<br>
 
-* **Limit select to non-selected**<br>
-    Cannot select object other than selection of.<br>
+* **Restrict Selecting (Selected)**<br>
+    Make selected objects unselectable.<br>
     　<br>
 
-* **Limit Select**<br>
-    Can't select selected object.<br>
+* **Restrict Selecting (Non-Selected)**<br>
+    Make unselected objects unselectable.<br>
     　<br>
 
-* **Replace object names by regular expression**<br>
-    Name of currently selected object replace with regular expressions.<br>
+* **Allow Selecting (All)**<br>
+    Make all objects selectable.<br>
     　<br>
 
-* **Sync object name and data name**<br>
-    same object and data names for selected objects.<br>
+* **Rename Objects by Regular Expression**<br>
+    Replace selected objects' names by using regular expression.<br>
     　<br>
 
-* **Enable object color + set color**<br>
-    Object color of selected object and sets color,.<br>
+* **Add Prefix / Suffix to Objects Names**<br>
+    Add designated text as prefix / suffix to selected_objects' names.<br>
     　<br>
 
-* **Disable object color + set color**<br>
-    To disable object color of selected object, sets color.<br>
+* **Change Object's Name to Data's Name**<br>
+    Change the object's name to the same as its data's name.<br>
+    　<br>
     　<br>
 
-* **Applied Modifiers and Create Parent**<br>
-    Create parent/child relationship after applying modifiers of parent object.<br>
+* **Change Data's Name to Object's Name**<br>
+    Change the data's name to the same as its object's name.<br>
     　<br>
 
-* **Create rope-shaped mesh from curves**<br>
-    Creates mesh like rope along curve object is active or snake new.<br>
+* **Enable / Disable Object Color**<br>
+    Switch display state of object color, and set colors of selected objects.<br>
     　<br>
-
-* **Bevel object move section**<br>
-    Curve beveled objects that move and selection curve section.<br>
-    　<br>
-
-
 
 
 ### ◆ "3D View" Area > "Object" Mode > "Select" Menu
@@ -210,52 +189,44 @@
 
 </details>
 
-* **Compare size and select objects**<br>
-    Select maximum objects larger or smaller objects.<br>
+* **Select Mesh with Face**<br>
+    Select objects which meshes have more than one face.<br>
     　<br>
 
-* **Non-active to Non-select**<br>
-    Uncheck everything except for active object.<br>
+* **Select Mesh with Only Edges**<br>
+    Select objects which meshes have only edges.<br>
     　<br>
 
-* **Select object same name**<br>
-    Select visible object of active object with same name, such as (X.001 X X.002.<br>
+* **Select Mesh with Only Vertices**<br>
+    Select objects which meshes have only vertices<br>
     　<br>
 
-* **Select objects of same material structure**<br>
-    Select active object material structure and same visible objects.<br>
+* **Select Mesh with No Vertex**<br>
+    Select objects which meshes have no vertex.<br>
     　<br>
 
-* **Select same modifier structure object**<br>
-    Select same modifier of active objects visible objects.<br>
+* **Select (Object Size)**<br>
+    Select objects based on their size.<br>
     　<br>
 
-* **Select same subsurf level object**<br>
-    Select Subsurf levels of active objects have same visible objects.<br>
+* **Select Objects Sharing Same Name**<br>
+    Select objects which names are same as active object except dot-number.<br>
     　<br>
 
-* **Select objects that transform in same armature**<br>
-    Select visible objects are transformed in an active object with same armature.<br>
+* **Select Objects All Materials are Same**<br>
+    Select objects which have exactly the same materials as active object.<br>
     　<br>
 
-* **Compare size and select objects**<br>
-    Greater than active object, or select additional small objects.<br>
+* **Select Objects All Modifiers are Same**<br>
+    Select objects which have exactly the same modifiers as active object.<br>
     　<br>
 
-* **Select face exist mesh**<br>
-    Select mesh more than one face.<br>
+* **Select Objects with Same Number of Subdivisions**<br>
+    Select objects which use same number of subdivisions in viewport of subdivision surface modifier as active object.<br>
     　<br>
 
-* **Select edge only mesh**<br>
-    Terms, select only side mesh.<br>
-    　<br>
-
-* **Select only vertices of mesh**<br>
-    Surfaces and edges, select mesh vertices only.<br>
-    　<br>
-
-* **Select mesh even non vertex**<br>
-    Surface and edge and select mesh object vertex is not empty.<br>
+* **Select Objects Referring Same Armature**<br>
+    Select objects which refer the same armature object as active object.<br>
     　<br>
 
 </div></details>
@@ -264,7 +235,7 @@
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
 
-### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > 「Ctrl + L」キー
+### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > 「リンク作成」メニュー (Ctrl + Lキー)
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -273,28 +244,24 @@
 
 </details>
 
-* **オブジェクト名を同じに**<br>
-    他の選択オブジェクトにアクティブオブジェクトの名前をリンクします。<br>
+* **トランスフォームを同一に**<br>
+    他の選択オブジェクトの位置/回転/スケールを、アクティブなオブジェクトのものと同一にします。<br>
     　<br>
 
-* **レイヤーを同じに**<br>
-    他の選択オブジェクトにアクティブオブジェクトのレイヤーをリンクします。<br>
+* **オブジェクト名を同一に**<br>
+    他の選択オブジェクトの名前を、アクティブなオブジェクトの名前に基づいて変更します。<br>
     　<br>
 
-* **オブジェクトの表示設定を同じに**<br>
-    他の選択オブジェクトにアクティブオブジェクトの表示パネルの設定をコピーします。<br>
+* **表示設定を同一に**<br>
+    アクティブなオブジェクトの表示設定を他の選択オブジェクトにコピーします。<br>
     　<br>
 
-* **空のUVマップをリンク**<br>
-    他の選択オブジェクトにアクティブオブジェクトのUVを空にして追加します。<br>
+* **UVマップの名前を同一に**<br>
+    他の選択オブジェクトに、アクティブなオブジェクトと同じ名前で空のUVマップを追加します。<br>
     　<br>
 
-* **アーマチュアの動きをリンク**<br>
-    コンストレイントによって、他の選択アーマチュアにアクティブアーマチュアの動きを真似させます。<br>
-    　<br>
-
-* **変形をリンク**<br>
-    アクティブオブジェクトの変形情報を、他の選択オブジェクトにコピーします。<br>
+* **アクティブなアーマチュアに追随**<br>
+    他の選択アーマチュアにコンストレイントを追加し、アクティブなアーマチュアに追随させます。<br>
     　<br>
 
 
@@ -307,38 +274,24 @@
 
 </details>
 
-* **コピー**<br>
-    オブジェクトに関するコピーのパイメニューです。<br>
+* **オブジェクトを削除 (確認しない)**<br>
+    確認用のメーセージを表示せずに、選択した全てのオブジェクトを削除します。<br>
     　<br>
 
-* **オブジェクト対話モード**<br>
-    オブジェクト対話モードのパイメニューです。<br>
+* **パイメニュー：他のオブジェクトにコピー**<br>
+    他の選択オブジェクトに、アクティブなオブジェクトの特定のプロパティをコピーします。<br>
     　<br>
 
-* **サブサーフ設定**<br>
-    サブサーフのレベルを設定するパイメニューです。<br>
+* **パイメニュー：オブジェクトのモード**<br>
+    オブジェクトの対話モードを切り替えます。<br>
     　<br>
 
-* **最高描画タイプ**<br>
-    最高描画タイプを設定するパイメニューです。<br>
+* **パイメニュー：サブサーフ**<br>
+    選択されたオブジェクトのサブディビジョンサーフェスの設定を変更します。<br>
     　<br>
 
-* **確認せずに削除**<br>
-    削除する時の確認メッセージを表示せずにオブジェクトを削除します。<br>
-    　<br>
-
-
-### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > 「Ctrl + A」キー
----------------------------------------
-
-<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **位置/回転/拡縮を適用**<br>
-    オブジェクトの位置/回転/拡縮を適用します。<br>
+* **パイメニュー：ビューポート表示**<br>
+    選択されたオブジェクトのビューポートでの表示方法を変更します。<br>
     　<br>
 
 
@@ -351,20 +304,17 @@
 
 </details>
 
-* **隠したものを表示 (非選択)**<br>
-    隠していたオブジェクトを再び表示します、選択はしません。<br>
+* **隠したオブジェクトを表示 (非選択)**<br>
+    隠していたオブジェクトを非選択状態で表示します。<br>
     　<br>
 
-* **表示/隠すを反転**<br>
-    オブジェクトの表示状態と非表示状態を反転させます。<br>
+* **表示 / 隠すを反転**<br>
+    オブジェクトやコレクションの表示状態を反転させます。<br>
     　<br>
 
-* **特定の種類のオブジェクトのみを隠す**<br>
-    表示されている特定タイプのオブジェクトを隠します。<br>
-    　<br>
-
-* **特定の種類のオブジェクト以外を隠す**<br>
-    表示されている特定タイプのオブジェクト以外を隠します。<br>
+* **オブジェクトを隠す (特定のタイプ)**<br>
+    **オブジェクトを隠す (特定のタイプ以外)**<br>
+    指定したタイプやそれ以外のタイプのオブジェクトを隠します。<br>
     　<br>
 
 
@@ -377,91 +327,86 @@
 
 </details>
 
-* **ウェイト転送**<br>
-    他の選択中のメッシュからアクティブにウェイトペイントを転送します。<br>
+* **頂点ウェイトを転送**<br>
+    選択されたメッシュからアクティブなメッシュに、頂点ウェイトを転送します。<br>
     　<br>
 
-* **スムーズ/フラットを切り替え**<br>
-    選択中のメッシュオブジェクトのスムーズ/フラット状態を切り替えます。<br>
+* **全ての頂点のウェイトを平均化**<br>
+    全ての頂点のウェイトを、それらの平均値に変更します。<br>
     　<br>
 
-* **頂点グループの転送**<br>
-    アクティブなメッシュに他の選択メッシュの頂点グループを転送します。<br>
+* **各頂点にメタボールを配置**<br>
+    選択されたオブジェクトの頂点に沿ってメタボールを配置します。<br>
     　<br>
 
-* **全頂点の平均ウェイトで塗り潰す**<br>
-    全てのウェイトの平均で、全ての頂点を塗り潰します。<br>
+* **グリースペンシルにメタボールを配置**<br>
+    アクティブなグリースペンシルや選択されたアノテーションに沿って、メタボールを配置します。<br>
     　<br>
 
-* **頂点にメタボールをフック**<br>
-    選択中のメッシュオブジェクトの頂点部分に新規メタボールを張り付かせます。<br>
+* **各頂点に追随するアーマチュアを追加**<br>
+    アクティブなオブジェクトに対し、その各頂点に追随するボーンで構成されたアーマチュアを作成します。<br>
     　<br>
 
-* **グリースペンシルにメタボール配置**<br>
-    アクティブなグリースペンシルに沿ってメタボールを配置します。<br>
+* **ウェイトを持つ頂点にボーンを設置したアーマチュアを追加**<br>
+    選択されたオブジェクトに対し、ウェイトを持つ頂点ごとにボーンが設置されたアーマチュアを作成します。<br>
     　<br>
 
-* **メッシュの変形を真似するアーマチュアを作成**<br>
-    アクティブメッシュオブジェクトの変形に追従するアーマチュアを新規作成します。<br>
+* **ソリッド化による輪郭抽出**<br>
+    選択されたオブジェクトにおいて、ソリッド化モディファイアを利用して輪郭を抽出します。<br>
     　<br>
 
-* **頂点グループがある頂点位置にボーン作成**<br>
-    選択オブジェクトの頂点グループが割り当てられている頂点位置に、その頂点グループ名のボーンを作成します。<br>
+* **カーブに沿ったチューブを作成**<br>
+    選択されたカーブオブジェクトに沿って、チューブ状のメッシュを作成します。<br>
     　<br>
 
-* **厚み付けモディファイアで輪郭線生成**<br>
-    選択オブジェクトに「厚み付けモディファイア」による輪郭描画を追加します。<br>
+* **ベベルのカーブを先端/末端へ移動**<br>
+    ベベルに設定されているカーブオブジェクトを、選択されたカーブの先端や末端に移動させます。<br>
     　<br>
 
-* **選択物のレンダリングを制限**<br>
-    選択中のオブジェクトをレンダリングしない設定にします。<br>
+* **モディファイア適用状態でペアレント作成**<br>
+    親オブジェクトのモディファイア適用後の状態を基準にして、親子関係を作成します。<br>
     　<br>
 
-* **レンダリングするかを「表示/非表示」に同期**<br>
-    現在のレイヤー内のオブジェクトをレンダリングするかどうかを表示/非表示の状態と同期します。<br>
+* **レンダリングを制限 (選択)**<br>
+    **レンダリングを許可 (選択)**<br>
+    選択されたオブジェクトのレンダリングを制限、あるいは許可します。<br>
     　<br>
 
-* **すべての選択制限をクリア**<br>
-    全てのオブジェクトの選択不可設定を解除します(逆も可)。<br>
+* **レンダリングを許可 (表示オブジェクトのみ)**<br>
+    表示されているオブジェクトのレンダリングを許可し、非表示のオブジェクトのレンダリングを制限します。<br>
     　<br>
 
-* **非選択物の選択を制限**<br>
-    選択物以外のオブジェクトを選択出来なくします。<br>
+* **選択を制限 (選択)**<br>
+    選択されたオブジェクトを選択不可能に変更します。<br>
     　<br>
 
-* **選択物の選択を制限**<br>
-    選択中のオブジェクトを選択出来なくします。<br>
+* **選択を制限 (非選択)**<br>
+    選択されていないオブジェクトを選択不可能に変更します。<br>
+    　<br>
+
+* **選択を許可 (全て)**<br>
+    全てのオブジェクトを選択可能に変更します。<br>
     　<br>
 
 * **オブジェクト名を正規表現で置換**<br>
-    選択中のオブジェクトの名前を正規表現で置換します。<br>
+    選択されたオブジェクトの名前を、正規表現を使って置換します。<br>
     　<br>
 
-* **オブジェクト名とデータ名を同じにする**<br>
-    選択中のオブジェクトのオブジェクト名とデータ名を同じにします。<br>
+* **オブジェクト名に接頭辞/接尾辞を追加**<br>
+    選択されたオブジェクトの名前に、指定した文字を接頭辞・接尾辞として追加します。<br>
     　<br>
 
-* **オブジェクトカラー有効 + 色設定**<br>
-    選択オブジェクトのオブジェクトカラーを有効にし、色を設定します。<br>
+* **オブジェクト名をデータ名に揃える**<br>
+    オブジェクト名をデータ名と同じ名前に変更します。<br>
     　<br>
 
-* **オブジェクトカラー無効 + 色設定**<br>
-    選択オブジェクトのオブジェクトカラーを無効にし、色を設定します。<br>
+* **データ名をオブジェクト名に揃える**<br>
+    データ名をオブジェクト名と同じ名前に変更します。<br>
     　<br>
 
-* **モディファイア適用してペアレント作成**<br>
-    親オブジェクトのモディファイアを適用してから、親子関係を作成します。<br>
+* **オブジェクトカラーの有効化 / 無効化**<br>
+    オブジェクトカラーの表示状態を切り替え、選択オブジェクトのカラーを設定します。<br>
     　<br>
-
-* **カーブからロープ状のメッシュを作成**<br>
-    アクティブなカーブオブジェクトに沿ったロープや蛇のようなメッシュを新規作成します。<br>
-    　<br>
-
-* **ベベルオブジェクトを断面に移動**<br>
-    カーブに設定されているベベルオブジェクトを選択カーブの断面へと移動させます。<br>
-    　<br>
-
-
 
 
 ### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > 「選択」メニュー
@@ -473,52 +418,44 @@
 
 </details>
 
-* **サイズで比較してオブジェクトを選択**<br>
-    最大オブジェクトに対して大きい、もしくは小さいオブジェクトを選択します。<br>
-    　<br>
-
-* **アクティブ以外を非選択に**<br>
-    アクティブオブジェクト以外の全てを非選択にします。<br>
-    　<br>
-
-* **同じ名前のオブジェクトを選択**<br>
-    アクティブなオブジェクトと同じ名前 (X X.001 X.002など) の可視オブジェクトを選択します。<br>
-    　<br>
-
-* **同じマテリアル構造のオブジェクトを選択**<br>
-    アクティブなオブジェクトのマテリアル構造と同じ可視オブジェクトを選択します。<br>
-    　<br>
-
-* **同じモディファイア構造のオブジェクトを選択**<br>
-    アクティブなオブジェクトのモディファイア構造が同じ可視オブジェクトを選択します。<br>
-    　<br>
-
-* **同じサブサーフレベルのオブジェクトを選択**<br>
-    アクティブなオブジェクトのサブサーフレベルが同じ可視オブジェクトを選択します。<br>
-    　<br>
-
-* **同じアーマチュアで変形しているオブジェクトを選択**<br>
-    アクティブなオブジェクトと同じアーマチュアで変形している可視オブジェクトを選択します。<br>
-    　<br>
-
-* **サイズで比較してオブジェクトを選択**<br>
-    アクティブオブジェクトより大きい、もしくは小さいオブジェクトを追加選択します。<br>
-    　<br>
-
 * **面のあるメッシュを選択**<br>
-    面が1つ以上あるメッシュを選択します。<br>
+    1つ以上の面があるメッシュオブジェクトを選択します。<br>
     　<br>
 
 * **辺のみのメッシュを選択**<br>
-    面が無く、辺のみのメッシュを選択します。<br>
+    辺のみのメッシュオブジェクトを選択します。<br>
     　<br>
 
 * **頂点のみのメッシュを選択**<br>
-    面と辺が無く、頂点のみのメッシュを選択します。<br>
+    頂点のみのメッシュオブジェクトを選択します。<br>
     　<br>
 
-* **頂点すら無いメッシュを選択**<br>
-    面と辺と頂点が無い空のメッシュオブジェクトを選択します。<br>
+* **頂点が無いメッシュ**<br>
+    頂点が無く空のメッシュオブジェクトを選択します。<br>
+    　<br>
+
+* **選択 (オブジェクトの大きさ)**<br>
+    大きさに基づいてオブジェクトを選択します。<br>
+    　<br>
+
+* **同じ名前を共有するオブジェクトを選択**<br>
+    アクティブなオブジェクトと名前のドット付き番号以外の部分が同じオブジェクトを選択します。<br>
+    　<br>
+
+* **保有するマテリアルが全て同じオブジェクトを選択**<br>
+    アクティブなオブジェクトと保有するマテリアルが全て同じオブジェクトを選択します。<br>
+    　<br>
+
+* **保有するモディファイアが全て同じオブジェクト**<br>
+    アクティブなオブジェクトと保有するモディファイアが全て同じオブジェクトを選択します。<br>
+    　<br>
+
+* **サブサーフの細分化数が同じオブジェクト**<br>
+    アクティブなオブジェクトとサブディビジョンサーフェスのビューポートでの細分化数が同じオブジェクトを選択します。<br>
+    　<br>
+
+* **参照するアーマチュアが同じオブジェクト**<br>
+    アクティブなオブジェクトと同じアーマチュアオブジェクトを参照しているオブジェクトを選択します。<br>
     　<br>
 
 
