@@ -57,25 +57,6 @@
     　<br>
 
 
-
-### ◆ "3D View" Area > "Mesh Edit" Mode > "Select" Menu
----------------------------------------
-
-<details><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Select Vertex X=0**<br>
-    Select vertex of X=0.<br>
-    　<br>
-
-* **Select Right Half**<br>
-    Select right half of mesh (other settings too.<br>
-    　<br>
-
-
 ### ◆ "3D View" Area > "Shift + S" Key
 ---------------------------------------
 
@@ -95,20 +76,6 @@
 
 * **Hide 3D Cursor (move far**<br>
     Pretend to hide 3D cursor to move far far away.<br>
-    　<br>
-
-
-### ◆ "3D View" Area > "Mesh Edit" Mode > "U" Key
----------------------------------------
-
-<details><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Copy from other UV**<br>
-    Active UV unwrapping of selection can be copied from other UV.<br>
     　<br>
 
 
@@ -195,25 +162,6 @@
     　<br>
 
 
-
-### ◆ 「3Dビュー」エリア > 「メッシュ編集」モード > 「選択」メニュー
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **X=0の頂点を選択**<br>
-    X=0の頂点を選択する。<br>
-    　<br>
-
-* **右半分を選択**<br>
-    メッシュの右半分を選択します(その他設定も有)。<br>
-    　<br>
-
-
 ### ◆ 「3Dビュー」エリア > 「Shift + S」キー
 ---------------------------------------
 
@@ -233,20 +181,6 @@
 
 * **3Dカーソルを非表示に(遥か遠くに)**<br>
     3Dカーソルを遥か遠くに移動させて非表示のように見せかけます。<br>
-    　<br>
-
-
-### ◆ 「3Dビュー」エリア > 「メッシュ編集」モード > 「U」キー
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **他のUVからコピー**<br>
-    選択部分のアクティブなUV展開を、他のUVからコピーしてきます。<br>
     　<br>
 
 

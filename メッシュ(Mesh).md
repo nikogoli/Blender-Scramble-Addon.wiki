@@ -79,6 +79,38 @@
     　<br>
 
 
+### ◆ "3D View" Area > "Mesh Edit" Mode > "Select" Menu
+---------------------------------------
+
+<details><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Select Vertex (X=0)**<br>
+    Select vertices which X-axis location is zero.<br>
+    　<br>
+
+* **Select Vertex (One Side)**<br>
+    Select vertices on one side.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "Mesh Edit" Mode > "UV" Menu (U Key)
+---------------------------------------
+
+<details><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **Copy Selected Part's UV Data from Other**<br>
+    Copy UV data for mesh's selected part from another UV Map of active object.<br>
+    　<br>
+
+
 ### ◆ "3D View" Area > "Edit" Mode with Mesh > "Context" Menu (W Key)
 ---------------------------------------
 
@@ -213,6 +245,38 @@
 
 * **構造的に分離したパーツで分離(非選択 / 選択のみ)**<br>
     分離したパーツのうち、選択されていない / 選択されているものをそれぞれ別オブジェクトに分離します。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > 「メッシュ編集」モード > 「選択」メニュー
+---------------------------------------
+
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **頂点を選択 (X=0)**<br>
+    X座標がゼロである頂点を選択します。<br>
+    　<br>
+
+* **頂点を選択 (片側)**<br>
+    片側の頂点を選択します。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > 「メッシュ編集」モード > 「U」キー
+---------------------------------------
+
+<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
+
+</details>
+
+* **選択部分のUV展開を他からコピー**<br>
+    メッシュの選択部分におけるUV展開を、アクティブなオブジェクトの他のUVからコピーします。<br>
     　<br>
 
 
