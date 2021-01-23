@@ -1,6 +1,28 @@
 <details><summary><strong>English</strong></summary><div>
 
 
+### ◆ "3D Viewport" Area > "Object" Mode > "Add" Menu > "Mesh" Menu
+---------------------------------------
+
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_add_EG.png)
+
+</details>
+
+* **Squared-Polygon Sphere**<br>
+    Add a sphere mesh composed of only quadrilateral polygons.<br>
+    　<br>
+
+* **Only One Vertex**<br>
+    Add a mesh composed of only one vertex at the 3D cursor's location.<br>
+    　<br>
+
+* **Separated Copy**<br>
+    Add the active mesh's copy separated into parts based on its vertex groups.<br>
+    　<br>
+
+
 ### ◆ "3D View" Area > "Object" Mode > "Make Links" Menu (Ctrl + L Key)
 ---------------------------------------
 
@@ -237,6 +259,27 @@
 
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
+
+### ◆ 「3Dビュー」エリア > 「追加」メニュー > 「メッシュ」メニュー
+---------------------------------------
+
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_add.png)
+
+</details>
+
+* **四角ポリゴン球**<br>
+    四角ポリゴンのみで構成された球体メッシュを追加します。<br>
+    　<br>
+
+* **1つの頂点のみ**<br>
+    1頂点のみで構成されたメッシュを3Dカーソルの位置に作成します。<br>
+    　<br>
+
+* **分割されたコピー**<br>
+    アクティブなメッシュの、頂点グループごとに分割されたコピーを作成します。<br>
+    　<br>
 
 
 ### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > 「リンク作成」メニュー (Ctrl + Lキー)
