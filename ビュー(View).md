@@ -1,77 +1,207 @@
+<details><summary><strong>English</strong></summary><div>
 
-* **「3Dビュー」エリア > 「ビュー」メニュー**
-* **―("3D View" Area > "View" Menu)**
-    * **グローバルビュー/ローカルビュー(非ズーム)**
-    * **―(Global / local view (non-zoom))**
-        * 選択したオブジェクトのみを表示し、視点の中央に配置します(ズームはしません)
-        * ―(Displays only selected objects and centered point of view doesn't (zoom))
-    * **パネル表示切り替え(モードA)**
-    * **―(Toggle Panel (mode A))**
-        * プロパティ/ツールシェルフの「両方表示」/「両方非表示」をトグルします
-        * ―(properties/tool shelf "both display" / "both hide" toggle)
-    * **パネル表示切り替え(モードB)**
-    * **―(Toggle Panel (mode B))**
-        * 「パネル両方非表示」→「ツールシェルフのみ表示」→「プロパティのみ表示」→「パネル両方表示」のトグル
-        * ―("Panel both hide" => show only tool shelf => show only properties => "Panel both display" for toggle)
-    * **パネル表示切り替え(モードC)**
-    * **―(Toggle Panel (mode C))**
-        * 「パネル両方非表示」→「ツールシェルフのみ表示」→「プロパティのみ表示」... のトグル
-        * ―("Panel both hide" => "show only tool shelf => show only properties. toggle)
-    * **シェーディング切り替え(モードA)**
-    * **―(Shading Switch (Mode A))**
-        * シェーディングを 「ワイヤーフレーム」→「ソリッド」→「テクスチャ」... と切り替えていきます
-        * ―("Wireframe", "solid" => "texture" shading... We will switch)
-    * **プリセットビュー**
-    * **―(Preset View)**
-        * プリセットビュー(テンキー1,3,7とか)のパイメニューです
-        * ―(Is pie menu of preset views or (NUMPAD 1, 3, 7))
-    * **シェーディング切り替え**
-    * **―(Shading Switch)**
-        * シェーディング切り替えパイメニューです
-        * ―(Is shading switch pie)
-    * **レイヤーのパイメニュー**
-    * **―(Layer Pie Menu)**
-        * レイヤー表示切り替えのパイメニューです
-        * ―(Is pie menu toggle layer visibility)
-    * **パネル切り替えのパイメニュー**
-    * **―(Switch panel pie menu)**
-        * パネル表示切り替えのパイメニューです
-        * ―(Toggle panel pie menu)
+### ◆ "3D View" Area > "View" Menu > "Toggle Display" Menu
+---------------------------------------
 
-* **「3Dビュー」エリア > 「視点を揃える」メニュー**
-* **―("3D View" Area > "View" Menu > "Align View" Menu)**
-    * **選択部分を表示 (非ズーム)**
-    * **―(Show Selected (non-zoom))**
-        * 選択中の物に3D視点の中心を合わせます(ズームはしません)
-        * ―(Selected ones over center of 3D perspective not (zoom))
-    * **視点を原点に**
-    * **―(Viewpoint at Origin)**
-        * 3Dビューの視点を座標の中心に移動します
-        * ―(3D view perspective moves in center of coordinates)
-    * **選択+視点の中心に**
-    * **―(Select and Set view center)**
-        * マウス下の物を選択し視点の中心にします (Shiftを押しながらで追加選択)
-        * ―(Select object under mouse, in heart of point of view (SHIFT while additional choices))
-    * **メッシュに視点をスナップ**
-    * **―(Snap view to mesh)**
-        * マウス下のメッシュ面上に視点の中心を移動させます(ショートカットに登録してお使い下さい)
-        * ―((Please use shortcuts) move center point of view mesh surface under mouse)
-    * **ビューの反対側に**
-    * **―(Invert View)**
-        * 現在のビューの逆側へ回りこみます
-        * ―(This reverses present view)
-    * **視点と3Dカーソルを原点に**
-    * **―(3D cursor with viewpoint at origin)**
-        * 視点と3Dカーソルの位置を原点(XYZ=0.0)に移動させます
-        * ―(Perspective and 3D cursor position move to starting point (XYZ=0.0))
-    * **メッシュに視点と3Dカーソルをスナップ**
-    * **―(Snap mesh view and 3D cursor)**
-        * マウス下のメッシュ面上に視点と3Dカーソルを移動させます (ショートカットに登録してお使い下さい)
-        * ―((Please use shortcuts) move viewpoint and 3D cursor mesh surface under mouse)
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-* **「3Dビュー」エリア > 「視点を揃える」メニュー > 「アクティブに視点を揃える」メニュー**
-* **―("3D View" Area > "View" Menu > "Align View" Menu > "Align View to Active" Menu)**
-    * **面を正面から見る**
-    * **―(View Front)**
-        * 選択中の面の法線方向から面を注視します
-        * ―(watch face from selected surface normal direction)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_view_shortcut_EG.png)
+
+</details>
+
+* **Pie Menu: Viewport**<br>
+    Switch a preset viewport.<br>
+    　<br>
+
+* **Pie Menu: Viewport Shading**<br>
+    Switch viewport shading.<br>
+    　<br>
+
+* **Pie Menu : Sidebar/Toolbar**<br>
+    Toggle sidebar and toolbar's display states.<br>
+    　<br>
+
+* **Toggle Panel : 'BOTH'**<br>
+    Toggele "Show BOTH of Sidebar and Toolbar" and "Hide BOTH of them".<br>
+    　<br>
+
+* **Toggle Panel : 'IN-TURN'**<br>
+    Switch "Hide BOTH of sidebar and toolbar" to "Show ONLY toolbar" to "Show ONLY sidebar" to "Show BOTH".<br>
+    　<br>
+
+* **Toggle Panel : 'ONE-SIDE'**<br>
+    Switch "Hide BOTH of sidebar and toolbar" to "Show ONLY toolbar" to "Show ONLY sidebar".<br>
+    　<br>
+
+* **Toggle Local View (Keep Current)**<br>
+    Switch to display of selected objects separately keeping current location and distance.<br>
+    　<br>
+
+* **Switch Viewport Shading**<br>
+    Switch viewport shading in designated order.<br>
+    　<br>
+
+* **Switch Collections Display**<br>
+    Switch display state of each collection.<br>
+    　<br>
+
+* **Snap Menu (Blender 2.7)**<br>
+    Display snap menu panel used in Blender 2.7.<br>
+    　<br>
+
+* **Cursor to Mouse**<br>
+    Move 3D cursor to the mouse cursor.<br>
+    　<br>
+
+* **Cursor to Center of View**<br>
+    Move 3D cursor to the center of viewport.<br>
+    　<br>
+
+* **Cursor to Out of View**<br>
+    Move 3D cursor far away not to appear in viewport.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "View" Menu > "Align View" Menu
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_view_align_EG.png)
+
+</details>
+
+* **Center View to Selected (Non-Zoom)**<br>
+    Center the view keeping current distance so that selected in the middle of the view.<br>
+    　<br>
+
+* **View from Opposite Side**<br>
+    Orbit the view around 180 degree and move to opposite side of current view.<br>
+    　<br>
+
+* **Center View to Origin**<br>
+    Center the view so that origin in the middle of the view.<br>
+    　<br>
+
+* **Center View to Origin & Move 3D Cursor**<br>
+    Center the view so that origin in the middle of the view, and move 3D cursor to origin.<br>
+    　<br>
+
+* **Center View to Mouse**<br>
+    Center the view to the Z-depth position under the mouse cursor.<br>
+    　<br>
+
+* **Center View to Mouse & Move 3D Cursor**<br>
+    Center the view to the mouse cursor and move 3D cursor there.<br>
+    　<br>
+
+* **Center View to Mouse & Select Object**<br>
+    Select object under the mouse cursor, and center the view so that it in the middle of the view.<br>
+    　<br>
+
+* **Align View to Active Face**<br>
+    Rotate view based on active face's normal direction.<br>
+    　<br>
+
+</div></details>
+
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+### ◆ 「3Dビュー」エリア > 「ビュー」メニュー > 「表示切り替え」メニュー
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_view_shortcut.png)
+
+</details>
+
+* **パイメニュー：視点**<br>
+    プリセットの視点に切り替えます。<br>
+    　<br>
+
+* **パイメニュー：3Dビューのシェーディング**<br>
+    3Dビューのシェーディングを切り替えます。<br>
+    　<br>
+
+* **パイメニュー：サイドバー/ツールバー**<br>
+    サイドバーやツールバーの表示を切り替えます。<br>
+    　<br>
+
+* **パネル表示切り替え：「両方」**<br>
+    『サイドバー/ツールバーの両方を表示』と『両方を隠す』を切り替えます。<br>
+    　<br>
+
+* **パネル表示切り替え：「順番」**<br>
+    「両方を隠す → ツールバーのみ表示 → サイドバーのみ表示 → 両方を表示」の順で切り替えます。<br>
+    　<br>
+
+* **パネル表示切り替え：「片方」**<br>
+    「両方を隠す → ツールバーのみ表示 → サイドバーのみ表示」の順で切り替えます。<br>
+    　<br>
+
+* **ローカルビュー切り替え (現状を維持)**<br>
+    現在の位置と距離を維持したまま、選択されたオブジェクトのみの表示に切り替えます。<br>
+    　<br>
+
+* **3Dビューのシェーディング切り替え**<br>
+    指定した順序で3Dビューのシェーディングを切り替えます。<br>
+    　<br>
+
+* **コレクションの表示を切り替え**<br>
+    それぞれのコレクションの表示状態を切り替えます。<br>
+    　<br>
+
+* **3Dカーソルをマウス位置に**<br>
+    3Dカーソルをマウス位置へ移動します。<br>
+    　<br>
+
+* **3Dカーソルをビューの中心に**<br>
+    3Dカーソルをビューの中心に移動させます。<br>
+    　<br>
+
+* **3Dカーソルを視界外に**<br>
+    3Dカーソルを遠くに移動させ、ビューに表示されないようにします。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > 「視点を揃える」メニュー
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_view_align.png)
+
+</details>
+
+* **選択されたものを視点の中心に (ズームなし)**<br>
+    選択されたものがビューの中心になるように、現在の距離を維持しつつ視点を移動します。<br>
+    　<br>
+
+* **反対側からの視点**<br>
+    ビューを180度周回し、現在の視点の逆側に移動します。<br>
+    　<br>
+
+* **原点を視点の中心に**<br>
+    原点がビューの中心になるように、視点を移動します。<br>
+    　<br>
+
+* **原点を視点の中心に & 3Dカーソルを原点に**<br>
+    原点がビューの中心になるように、視点を移動し、3Dカーソルを原点に移動します。<br>
+    　<br>
+
+* **マウス位置を視点の中心に**<br>
+    マウスカーソルの下のZ深度の位置をビューの中心にします。<br>
+    　<br>
+
+* **マウス位置を視点の中心に& 3Dカーソルを移動**<br>
+    マウス位置がビューの中心になるように視点を移動し、3Dカーソルをマウス位置へ移動します。<br>
+    　<br>
+
+* **マウス位置を視点の中心に & オブジェクトを選択**<br>
+    マウス位置のオブジェクトを選択し、ビューの中心になるように視点を移動します。<br>
+    　<br>
+
+
+</div></details>
