@@ -103,6 +103,8 @@
     Rotate view based on active face's normal direction.<br>
     　<br>
 
+</div></details>
+
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
