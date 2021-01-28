@@ -30,8 +30,6 @@
     Change the data's name to the same as its object's name.<br>
     　<br>
 
-</div></details>
-
 
 ### ◆ "3D View" Area > Sidebar > "View" Panel > "View" Sub Panel
 ---------------------------------------
@@ -66,9 +64,6 @@
     Remove saved view's information.<br>
     　<br>
 
-</div></details>
-
-
 
 ### ◆ "3D View" Area > Sidebar > "View" Panel > "3D Cursor" Sub Panel
 ---------------------------------------
@@ -87,8 +82,6 @@
     Snap 3D cursor to the world origin.<br>
     　<br>
 
-</div></details>
-
 
 ### ◆ "3D View" Area > Sidebar > "View" Panel > "Collection" Sub Panel
 ---------------------------------------
@@ -102,8 +95,6 @@
 * **Layers of Armature**<br>
     Change visibilities of armature layers.<br>
     　<br>
-
-</div></details>
 
 
 ### ◆ "3D View" Area > Sidebar > "View" Panel > "Transform Orientation" Sub Panel
