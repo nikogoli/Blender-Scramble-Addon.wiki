@@ -1,4 +1,7 @@
-<details><summary>nikogoliが変更した暫定版のページ　　1/24 update</summary>
+<details><summary>nikogoliが変更した暫定版のページ　　1/28 update</summary>
+
+=== 1/28 ===
+* **[サイドバー(Sidebar)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%B5%E3%82%A4%E3%83%89%E3%83%90%E3%83%BC(Sidebar))**
 
 === 1/24 ===
 * **[ウェイトペイント(Paint Weight)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88%E3%83%9A%E3%82%A4%E3%83%B3%E3%83%88(Paint-Weight))**
