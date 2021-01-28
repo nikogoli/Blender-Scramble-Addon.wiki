@@ -121,27 +121,6 @@
     　<br>
 
 
-### ◆ "3D View" Area > Properties > "View" Panel
----------------------------------------
-
-<details><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Save View**<br>
-    Save current 3D view perspective.<br>
-    　<br>
-
-* **Load View**<br>
-    Load to current 3D view perspective.<br>
-    　<br>
-
-* **Delete View Save**<br>
-    Removes all view save data.<br>
-    　<br>
-
 </div></details>
 
 
@@ -223,28 +202,6 @@
 
 * **クイック編集 (拡張)**<br>
     ユーザー設定のファイルタブで設定した追加の外部エディターでクイック編集を行います。<br>
-    　<br>
-
-
-### ◆ 「3Dビュー」エリア > プロパティ > 「ビュー」パネル
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **視点のセーブ**<br>
-    現在の3Dビューの視点をセーブします。<br>
-    　<br>
-
-* **視点のロード**<br>
-    現在の3Dビューに視点をロードします。<br>
-    　<br>
-
-* **視点セーブを破棄**<br>
-    全ての視点セーブデータを削除します。<br>
     　<br>
 
 
