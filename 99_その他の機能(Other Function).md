@@ -107,20 +107,6 @@
     　<br>
 
 
-### ◆ "UV/Image Editor" Area > "Image" Menu
----------------------------------------
-
-<details><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **Quick Edit (Advance**<br>
-    Do quick editing in an external editor of additional files page of custom.<br>
-    　<br>
-
-
 </div></details>
 
 
@@ -188,20 +174,6 @@
 
 * **アクティブなテクスチャスロットを塗る**<br>
     アクティブなペイントスロットをアクティブなテクスチャスロットにします。<br>
-    　<br>
-
-
-### ◆ 「UV/画像エディター」エリア > 「画像」メニュー
----------------------------------------
-
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/TEMP.png)
-
-</details>
-
-* **クイック編集 (拡張)**<br>
-    ユーザー設定のファイルタブで設定した追加の外部エディターでクイック編集を行います。<br>
     　<br>
 
 

@@ -9,6 +9,10 @@
 
 </details>
 
+* **Edit Screenshot with Editors**<br>
+    Take a screenshot of the view-port and edit it in the external image editor referenced at User Preference.<br>
+    　<br>
+
 * **Pie Menu: Viewport**<br>
     Switch a preset viewport.<br>
     　<br>
@@ -116,6 +120,10 @@
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_view_shortcut.png)
 
 </details>
+
+* **スクリーンショットをエディターで編集**<br>
+    ビューポートのスクリーンショットを作成し、ユーザー設定で設定された画像エディターを使って編集します。<br>
+    　<br>
 
 * **パイメニュー：視点**<br>
     プリセットの視点に切り替えます。<br>
