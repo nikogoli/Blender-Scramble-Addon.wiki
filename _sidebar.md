@@ -13,10 +13,10 @@
 　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bone_const.png" width="12%"> ボーンコンストレイント<br>
 　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Curve.png" width="12%"> カーブ<br>
 </details>
-　
 
 
-<details open="True"><summary>
+
+<details ><summary>
 	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><strong> 3Dビューポート：汎用</strong>
 </summary>
 
@@ -25,7 +25,7 @@
 
 
 
-<details open="True"><summary>
+<details ><summary>
 	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Object.png" width="12%"><strong> オブジェクトモード</strong>
 </summary>
 
@@ -37,8 +37,8 @@
 
 
 
-<details open="True"><summary>
-	<<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Edit.png" width="12%"><strong> 3Dビューポート：編集モード(メッシュ)</strong>
+<details ><summary>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Edit.png" width="12%"><strong> 編集モード(メッシュ)</strong>
 </summary>
 
 * ヘッダー：選択
@@ -50,8 +50,8 @@
 
 
 
-<details open="True"><summary>
 	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Edit.png" width="12%"><strong> 編集モード(アーマチュア)</strong>
+<details ><summary>
 </summary>
 
 * ヘッダー：選択
@@ -62,7 +62,7 @@
 
 
 
-<details open="True"><summary>
+<details ><summary>
 	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Pose.png" width="12%"><strong> ポーズモード</strong>
 </summary>
 
@@ -72,7 +72,7 @@
 
 
 
-<details open="True"><summary>
+<details ><summary>
 	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Weight.png" width="12%"><strong> ウェイトペイント</strong>
 </summary>
 
@@ -81,7 +81,7 @@
 
 
 
-<details open="True"><summary>
+<details ><summary>
 	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><strong> 3Dビューポート：サイドバー</strong>
 </summary>
 
@@ -91,7 +91,7 @@
 
 
 
-<details open="True"><summary>
+<details ><summary>
 	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="12%"><strong> トップバー</strong>
 </summary>
 
@@ -103,7 +103,7 @@
 
 
 
-<details open="True"><summary>
+<details ><summary>
 	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Dopesheet.png" width="12%"><strong> ドープシート</strong>
 </summary>
 
@@ -112,7 +112,7 @@
 
 
 
-<details open="True"><summary>
+<details ><summary>
 	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Text.png" width="12%"><strong> テキストエディター</strong>
 </summary>
  
@@ -121,7 +121,7 @@
 
 
 
-<details open="True"><summary>
+<details ><summary>
 	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Image.png" width="12%"><strong> 画像/UVエディター</strong>
 </summary>
 
@@ -133,7 +133,7 @@
 
 
 
-<details open="True"><summary>
+<details ><summary>
 	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Node.png" width="12%"><strong> シェーダーエディター</strong>
 </summary>
 
@@ -142,7 +142,7 @@
 
 
 
-<details open="True"><summary>
+<details ><summary>
 	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Preference.png" width="12%"><strong> ユーザー設定</strong>
 </summary>
 
