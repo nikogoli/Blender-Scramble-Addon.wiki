@@ -1,6 +1,6 @@
 <details open="True"><summary>プロパティエディター</summary>
 
-<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="12.5%"> アクティブツールとワークスペースの設定<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="12.5%" style="vertical-align: middle;"> アクティブツール<br>
 <img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="12.5%"> レンダー<br>
 <img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="12.5%"> シーン<br>
 <img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="12.5%"> オブジェクト<br>
