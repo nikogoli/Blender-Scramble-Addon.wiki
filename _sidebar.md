@@ -6,17 +6,20 @@
 <details open="True"><summary>
 	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Property.png" width="12%"><strong> プロパティエディター</strong>
 </summary>
-　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="12%"> アクティブツール<br>
-　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Render.png" width="12%"> レンダー<br>
-　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Scene.png" width="12%"> シーン<br>
-　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Object.png" width="12%"> オブジェクト<br>
-　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Modifier.png" width="12%"> モディファイア<br>
-　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Physics.png" width="12%"> 物理演算<br>
-　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Object_data.png" width="12%"> オブジェクトデータ<br>
-　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Armature.png" width="12%"> アーマチュア<br>
-　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bone.png" width="12%"> スケルトン<br>
-　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bone_const.png" width="12%"> ボーンコンストレイント<br>
-　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Curve.png" width="12%"> カーブ<br>
+　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="12%"><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/アクティブツールとワークスペース-(Active-Tool-&-Workspace)"> アクティブツール</a><br>
+　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Render.png" width="12%"><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/レンダー-プロパティ-(Render-Property)"> レンダー</a><br>
+　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Scene.png" width="12%"><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/シーン-プロパティ-(Scene-Property)"> シーン</a><br>
+　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Object.png" width="12%"><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/オブジェクト-プロパティ-(Object-Property)"> オブジェクト</a><br>
+　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Modifier.png" width="12%"><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/モディファイア-プロパティ-(Modifiers-Property)"> モディファイア</a><br>
+　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Physics.png" width="12%"><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/物理演算-プロパティ(Physics-Property)"> 物理演算</a><br>
+　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Object_data.png" width="12%"><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/頂点グループ-プロパティ(Vertex-Group-Property)"> オブジェクトデータ(頂点グループ)</a><br>
+　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Object_data.png" width="12%"><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/シェイプキー-プロパティ-(Shape-Keys-Property)"> オブジェクトデータ(シェイプキー)</a><br>
+　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Object_data.png" width="12%"><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/頂点カラー-プロパティ-(Vertex-Colors-Property)"> オブジェクトデータ(頂点カラー)</a><br>
+　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Object_data.png" width="12%"><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/UV-プロパティ-(UV-Property)"> オブジェクトデータ(UV)</a><br>
+　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Armature.png" width="12%"><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/アーマチュア-プロパティ-(Armature-Property)"> アーマチュア</a><br>
+　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bone.png" width="12%"><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ボーン-プロパティ-(Bone-Property)"> ボーン</a><br>
+　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bone_const.png" width="12%"><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ボーンコンストレイント-プロパティ-(Bone-Constraint-Property)"> ボーンコンストレイント</a><br>
+　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Curve.png" width="12%"><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/カーブ-プロパティ-(Curve-Property)"> カーブ</a><br>
 </details>
 
 
