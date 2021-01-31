@@ -1,6 +1,6 @@
-**[Home](https://github.com/nikogoli/Blender-Scramble-Addon/wiki)**
+[**Home**](https://github.com/nikogoli/Blender-Scramble-Addon/wiki)
 
-**[使い方 (How to use)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/02_使い方-(How-to-use))**
+[**使い方 (How to use)**](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/02_使い方-(How-to-use))
 
 
 <details open="True"><summary>
@@ -60,8 +60,8 @@
 </summary>
 
 * [ヘッダー：選択](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ポーズ(Pose)#-3dビューエリア--ポーズモード--選択メニュー)
-* [ヘッダー：アーマチュア](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/アーマチュア(Armature)#-3dビューエリア--アーマチュアの編集モード--アーマチュアメニュー
-* [コンテクストメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/アーマチュア(Armature)#-3dビューエリア--アーマチュアの編集モード--コンテキストメニューwキー)
+* [ヘッダー：アーマチュア](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/アーマチュア(Armature)#-3dビューエリア--アーマチュアの編集モード--アーマチュアメニュー)
+* [コンテクストメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/アーマチュア(Armature)#-3dビューエリア--アーマチュアの編集モード--コンテクストメニューwキー)
 * [ボーンオプションを切り替え](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/アーマチュア(Armature)#-3dビューエリア--アーマチュアの編集モード--ボーンオプションを切り替えメニューshift--wキー)
 </details>
 
