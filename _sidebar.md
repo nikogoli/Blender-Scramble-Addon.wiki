@@ -1,3 +1,8 @@
+**[Home](https://github.com/nikogoli/Blender-Scramble-Addon/wiki)**
+
+**[使い方 (How to use)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/02_使い方-(How-to-use))**
+
+
 <details open="True"><summary>
 	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Property.png" width="12%"><strong> プロパティエディター</strong>
 </summary>
