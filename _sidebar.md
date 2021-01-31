@@ -1,19 +1,19 @@
 
 *  プロパティエディター
-<details ><summary></summary>
+	<details ><summary></summary>
 
-	* タブ：アクティブツールとワークスペースの設定
-	* タブ：レンダー
-	* タブ：シーン
-	* タブ：オブジェクト
-	* タブ：モディファイア
-	* タブ：物理演算
-	* タブ：オブジェクトデータ
-	* タブ：アーマチュア
-	* タブ：スケルトン
-	* タブ：ボーンコンストレイント
-	* タブ：カーブ
-</details>
+	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) アクティブツールとワークスペースの設定
+	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) レンダー
+	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) シーン
+	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) オブジェクト
+	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) モディファイア
+	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) 物理演算
+	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) オブジェクトデータ
+	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) アーマチュア
+	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) スケルトン
+	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) ボーンコンストレイント
+	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) カーブ
+	</details>
 
 * 3Dビューポート：汎用
 	* ヘッダー：ビュー
@@ -106,7 +106,7 @@
 	<details ><summary></summary>
 
 	* ナビゲーションバー
-	* タブ：キーマップ
-	* タブ：ファイルパス
+	* キーマップ
+	* ファイルパス
 	</details>
 
