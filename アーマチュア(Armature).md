@@ -1,6 +1,21 @@
 <details><summary><strong>English</strong></summary><div>
 
-### ◆ "3D View" Area > "Edit" Mode with Armature > "Context" Menu (W key)
+
+### ◆ "3D View" Area > "Edit" Mode with Armature  > "Armature" Menu
+---------------------------------------
+
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/armature_armature_menu_EG.png)
+
+</details>
+
+* **Delete Bone (without confirming)**<br>
+    Remove all selected bones without displaying the confirmation message.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "Edit" Mode with Armature > Context Menu (W key)
 ---------------------------------------
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
@@ -20,7 +35,7 @@
     　<br>
 
 * **Manipulate Symmetric Bones' Names**<br>
-    Change names of selected bones and its oppositeーside ones in a specific way.<br>
+    Change names of selected bones and its opposite side ones in a specific way.<br>
     　<br>
 
 * **Copy Bone Name to Clipboard**<br>
@@ -32,7 +47,7 @@
     　<br>
 
 
-### ◆ "3D View" Area > "Edit" Mode with Armature  > "Bone Options" Menu (Shift + W key)
+### ◆ "3D View" Area > "Edit" Mode with Armature  > "Toggle Bone Options" Menu (Shift + W key)
 ---------------------------------------
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
@@ -54,28 +69,27 @@
     This function can execute in both Edit and Pose Mode, but different properties of same bone are changed (Edit-bone's bendy / Pose-bone's bendy).<br>
     　<br>
 
-
-### ◆ "3D View" Area > "Edit" Mode with Armature  > "Armature" Menu
----------------------------------------
-
-<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/armature_armature_menu_EG.png)
-
-</details>
-
-* **Delete Bone (without confirming)**<br>
-    Remove all selected bones without displaying the confirmation message.<br>
-    　<br>
-
 </div></details>
-
 
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
 
-### ◆ 「3Dビュー」エリア > アーマチュアの「編集」モード > 「コンテキスト」メニュー　(Wキー)
+### ◆ 「3Dビュー」エリア > アーマチュアの「編集」モード > 「アーマチュア」メニュー
+---------------------------------------
+
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/armature_armature_menu.png)
+
+</details>
+
+* **ボーンを削除 (確認しない)**<br>
+    確認用のメーセージを表示せずに、選択した全てのボーンを削除します。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > アーマチュアの「編集」モード > コンテクストメニュー　(Wキー)
 ---------------------------------------
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -126,20 +140,6 @@
 
 * **選択したボーンのベンディボーンを設定**<br>
     選択されたボーンのベンディボーンをまとめて設定します。<br>
-    　<br>
-
-
-### ◆ 「3Dビュー」エリア > アーマチュアの「編集」モード > 「アーマチュア」メニュー
----------------------------------------
-
-<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/armature_armature_menu.png)
-
-</details>
-
-* **ボーンを削除 (確認しない)**<br>
-    確認用のメーセージを表示せずに、選択した全てのボーンを削除します。<br>
     　<br>
 
 </div></details>
