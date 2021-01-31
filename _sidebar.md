@@ -1,19 +1,17 @@
+<details ><summary>プロパティエディター</summary>
 
-*  プロパティエディター
-	<details ><summary></summary>
-
-	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) アクティブツールとワークスペースの設定
-	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) レンダー
-	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) シーン
-	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) オブジェクト
-	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) モディファイア
-	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) 物理演算
-	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) オブジェクトデータ
-	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) アーマチュア
-	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) スケルトン
-	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) ボーンコンストレイント
-	* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) カーブ
-	</details>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="75%"> アクティブツールとワークスペースの設定<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="75%"> レンダー<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="75%"> シーン<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="75%"> オブジェクト<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="75%"> モディファイア<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="75%"> 物理演算<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="75%"> オブジェクトデータ<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="75%"> アーマチュア<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="75%"> スケルトン<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="75%"> ボーンコンストレイント<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="75%"> カーブ<br>
+</details>
 
 * 3Dビューポート：汎用
 	* ヘッダー：ビュー
