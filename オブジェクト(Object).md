@@ -317,7 +317,8 @@
 ### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > 「オブジェクト」メニュー
 ---------------------------------------
 
-<details open='True'><div id="object"><summary>ボタンの位置とサブメニュー(画像)</summary></div>
+<div id="object">link</div>
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_shortcut.png)
 
