@@ -56,13 +56,13 @@
 
 
 <details ><summary>
-	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Edit.png" width="12%"><strong><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%A2%E3%83%BC%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2(Armature)"> 編集モード(アーマチュア)</a></strong>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Edit.png" width="12%"><strong><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/アーマチュア(Armature)"> 編集モード(アーマチュア)</a></strong>
 </summary>
 
-* [ヘッダー：選択](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%83%9D%E3%83%BC%E3%82%BA(Pose)#-3dビューエリア--ポーズモード--選択メニュー)
-* [ヘッダー：アーマチュア](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%A2%E3%83%BC%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2(Armature)#-3dビューエリア--アーマチュアの編集モード--アーマチュアメニュー)
-* [コンテクストメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%A2%E3%83%BC%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2(Armature)#-3dビューエリア--アーマチュアの編集モード--コンテキストメニューwキー)
-* [ボーンオプションを切り替え](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/%E3%82%A2%E3%83%BC%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2(Armature)#-3dビューエリア--アーマチュアの編集モード--ボーンオプションを切り替えメニューshift--wキー)
+* [ヘッダー：選択](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ポーズ(Pose)#-3dビューエリア--ポーズモード--選択メニュー)
+* [ヘッダー：アーマチュア](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/アーマチュア(Armature)#-3dビューエリア--アーマチュアの編集モード--アーマチュアメニュー
+* [コンテクストメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/アーマチュア(Armature)#-3dビューエリア--アーマチュアの編集モード--コンテキストメニューwキー)
+* [ボーンオプションを切り替え](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/アーマチュア(Armature)#-3dビューエリア--アーマチュアの編集モード--ボーンオプションを切り替えメニューshift--wキー)
 </details>
 
 
