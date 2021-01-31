@@ -1,18 +1,16 @@
-<link href="markdown.css" rel="stylesheet"></link>
-
 <details open="True"><summary><strong>プロパティエディター</strong></summary>
 
-<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Workspace.png" width="12%"> アクティブツール<br>
-<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Render.png" width="12%"> レンダー<br>
-<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Scene.png" width="12%"> シーン<br>
-<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Object.png" width="12%"> オブジェクト<br>
-<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Modifier.png" width="12%"> モディファイア<br>
-<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Physics.png" width="12%"> 物理演算<br>
-<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Object_data.png" width="12%"> オブジェクトデータ<br>
-<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Armature.png" width="12%"> アーマチュア<br>
-<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bone.png" width="12%"> スケルトン<br>
-<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bone_const.png" width="12%"> ボーンコンストレイント<br>
-<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Curve.png" width="12%"> カーブ<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width=10%> アクティブツール<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Render.png" width=10%> レンダー<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Scene.png" width=10%> シーン<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Object.png" width=10%> オブジェクト<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Modifier.png" width=10%> モディファイア<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Physics.png" width=10%> 物理演算<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Object_data.png" width=10%> オブジェクトデータ<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Armature.png" width=10%> アーマチュア<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bone.png" width=10%> スケルトン<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bone_const.png" width=10%> ボーンコンストレイント<br>
+<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Curve.png" width=10%> カーブ<br>
 </details>
 
 * 3Dビューポート：汎用
