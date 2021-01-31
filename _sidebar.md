@@ -1,4 +1,6 @@
-<details open="True"><summary><strong>プロパティエディター</strong></summary>
+<details open="True"><summary>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Property.png" width="12%"><strong> プロパティエディター</strong>
+</summary>
 　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="12%"> アクティブツール<br>
 　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Render.png" width="12%"> レンダー<br>
 　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Scene.png" width="12%"> シーン<br>
@@ -13,13 +15,19 @@
 </details>
 　
 
-<details ><summary><strong>3Dビューポート：汎用</strong></summary>
+
+<details open="True"><summary>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><strong> 3Dビューポート：汎用</strong>
+</summary>
 
 * ヘッダー：ビュー
+</details>
 
 
 
-<details ><summary><strong>3Dビューポート：オブジェクトモード</strong></summary>
+<details open="True"><summary>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Object.png" width="12%"><strong> オブジェクトモード</strong>
+</summary>
 
 * ヘッダー：選択
 * ヘッダー：追加
@@ -29,7 +37,9 @@
 
 
 
-<details ><summary><strong>3Dビューポート：編集モード(メッシュ)</strong></summary>
+<details open="True"><summary>
+	<<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Edit.png" width="12%"><strong> 3Dビューポート：編集モード(メッシュ)</strong>
+</summary>
 
 * ヘッダー：選択
 * ヘッダー：メッシュ
@@ -40,7 +50,9 @@
 
 
 
-<details ><summary><strong>3Dビューポート：編集モード(アーマチュア)</strong></summary>
+<details open="True"><summary>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Edit.png" width="12%"><strong> 編集モード(アーマチュア)</strong>
+</summary>
 
 * ヘッダー：選択
 * ヘッダー：アーマチュア
@@ -50,7 +62,9 @@
 
 
 
-<details ><summary><strong>3Dビューポート：ポーズモード</strong></summary>
+<details open="True"><summary>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Pose.png" width="12%"><strong> ポーズモード</strong>
+</summary>
 
 * ヘッダー：選択
 * コンテクストメニュー
@@ -58,13 +72,18 @@
 
 
 
-<details ><summary><strong>3Dビューポート：ウェイトペイント</strong></summary>
+<details open="True"><summary>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Weight.png" width="12%"><strong> ウェイトペイント</strong>
+</summary>
 
 * ヘッダー：ウェイト
+</details>
 
 
 
-<details ><summary><strong>3Dビューポート：サイドバー</strong></summary>
+<details open="True"><summary>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><strong> 3Dビューポート：サイドバー</strong>
+</summary>
 
 * アイテム
 * ビュー
@@ -72,7 +91,9 @@
 
 
 
-<details ><summary><strong>トップバー</strong></summary>
+<details open="True"><summary>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="12%"><strong> トップバー</strong>
+</summary>
 
 * ファイル
 * レンダー
@@ -82,19 +103,27 @@
 
 
 
-<details ><summary><strong>ドープシート</strong></summary>
+<details open="True"><summary>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Dopesheet.png" width="12%"><strong> ドープシート</strong>
+</summary>
 
 * ヘッダー：キーフレーム
+</details>
 
 
 
-<details ><summary><strong>テキストエディター</strong></summary>
+<details open="True"><summary>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Text.png" width="12%"><strong> テキストエディター</strong>
+</summary>
  
 * ヘッダー：テキスト
+</details>
 
 
 
-<details ><summary><strong>画像/UVエディター</strong></summary>
+<details open="True"><summary>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Image.png" width="12%"><strong> 画像/UVエディター</strong>
+</summary>
 
 * ヘッダー(共通)：ビュー
 * ヘッダー(画像)：画像
@@ -103,13 +132,19 @@
 </details>
 
 
-<details ><summary><strong>シェーダーエディター</strong></summary>
+
+<details open="True"><summary>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Node.png" width="12%"><strong> シェーダーエディター</strong>
+</summary>
 
 * ヘッダー：ノード
+</details>
 
 
 
-<details ><summary><strong>ユーザー設定</strong></summary>
+<details open="True"><summary>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Preference.png" width="12%"><strong> ユーザー設定</strong>
+</summary>
 
 * ナビゲーションバー
 * キーマップ
