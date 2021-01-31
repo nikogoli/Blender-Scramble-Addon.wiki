@@ -1,4 +1,4 @@
-<link href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/markdown.css" rel="stylesheet"></link>
+<link href="markdown.css" rel="stylesheet"></link>
 
 <details open="True"><summary><strong>プロパティエディター</strong></summary>
 
