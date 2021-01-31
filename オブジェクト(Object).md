@@ -260,6 +260,8 @@
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
+[test](#object)
+
 ### ◆ 「3Dビュー」エリア > 「追加」メニュー > 「メッシュ」メニュー
 ---------------------------------------
 
@@ -315,6 +317,7 @@
 ### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > 「オブジェクト」メニュー
 ---------------------------------------
 
+<div id="object"></div>
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_shortcut.png)
