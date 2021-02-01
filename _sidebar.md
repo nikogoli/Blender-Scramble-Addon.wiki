@@ -97,11 +97,14 @@
 
 
 <details ><summary>
-	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><strong> 3Dビューポート：サイドバー</strong>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><strong><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/サイドバー(Sidebar)"> 3Dビューポート：サイドバー</a></strong>
 </summary>
 
-* アイテム
-* ビュー
+* [アイテム](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/サイドバー(Sidebar)#-3dビューエリア--サイドバー--アイテムパネル--アイテムサブパネル)
+* [ビュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/サイドバー(Sidebar)#-3dビューエリア--サイドバー--ビューパネル--ビューサブパネル)
+* [ビュー - 3Dカーソル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/サイドバー(Sidebar)#-3dビューエリア--プロパティ--ビューパネル--3dカーソルサブパネル)
+* [ビュー - コレクション](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/サイドバー(Sidebar)#-3dビューエリア--プロパティ--ビューパネル--コレクションサブパネル)
+* [ビュー - トランスフォーム座標系](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/サイドバー(Sidebar)#-3dビューエリア--プロパティ--ビューパネル--トランスフォーム座標系サブパネル)
 </details>
 
 
