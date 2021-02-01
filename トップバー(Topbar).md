@@ -1,13 +1,3 @@
-> ページ内リンク　(Internal Links)
-> * [「ファイル」メニューの機能　/　Functions in "File" Menu](#file)
-> * [「ファイル→外部ファイル」メニューの機能　/　Functions in "File => External File" Menu](#external)
-> * [「レンダー」メニューの機能　/　Functions in "Render" Menu](#render)
-> * [「ウィンドウ」メニューの機能　/　Functions in "Window" Menu](#window)
-> * [「ヘルプ」メニューの機能　/　Functions in "Help" Menu](#help)
-> 　
-
-<h2 id="file">トップバーの「ファイル」メニュー　　"File" Menu at Topbar</h2>
-
 <details><summary><strong>English</strong></summary><div>
 
 ### ◆ Topbar> "File" Menu
@@ -83,6 +73,108 @@
 
 * **Match All Physics' Start/End to Rendering's ones**<br>
     Change all physics' start / end frames to the rendering's start / end frames.<br>
+    　<br>
+
+
+
+### ◆ Topbar > "File" Menu > "External Data" Menu
+---------------------------------------
+
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/file_external_EG.png)
+
+</details>
+
+* **Save All Image Files in 'textures' Folder**<br>
+    Create 'textures' folder at the directory where the blend file exists, or Select the folder if it already exists, and then, copy all the image files used as images in it.<br>
+    　<br>
+
+* **Isolate Unused Image Files in 'textures' Folder**<br>
+    Crate 'backup' folder in the existed 'textures' folder, and move image files that exist in the 'textures' folder but are not used into the 'backup' folder.<br>
+    　<br>
+
+* **Display List of 'Open Recent' as Text**<br>
+    Display the list of recently-opened files in Blender's text editor.<br>
+    　<br>
+
+* **Display List of 'Bookmarks' as Text**<br>
+    Display the list of bookmarked files at file browser in Blender's text editor.<br>
+    　<br>
+
+
+
+### ◆ Topbar > "Render" Menu
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/file_render_EG.png)
+
+</details>
+
+* **Set Rendering Image's Size (%)**<br>
+    Set rendering's size as a percentage of the resolution settings.<br>
+    　<br>
+
+* **Set Render Slot**<br>
+    Change the render slot.<br>
+    　<br>
+
+* **Change Number of Threads**<br>
+    Toggles thread number of CPUS used to render.<br>
+    (Enabled only when render engine is 'Cycles')<br>
+    　<br>
+
+* **Set Subsurfs' Subdivisions when Rendering**<br>
+    Set "numbers of subdivisions when rendering" of all subdivision surface modifiers together.<br>
+    　<br>
+
+* **Set Subdivisions Based on Number in Viewport**<br>
+    Set "number of subdivisions when rendering" of all subdivision surface modifiers based on "number in viewport".<br>
+    　<br>
+
+* **Change 'Simplify' Settings**<br>
+    Change render's 'simplify' settings.<br>
+    　<br>
+
+
+
+### ◆ Topbar > "Window" Menu
+---------------------------------------
+
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/file_window_EG.png)
+
+</details>
+
+* **Switch UI Language (English/Japanese)**<br>
+    Switch interface language between English and Japanese.<br>
+    　<br>
+
+* **Pie menu : Editor Type**<br>
+    Switch editor types of the area.<br>
+    This function cannot use in Topbar, so please use this by assigning shortcut.<br>
+    　<br>
+
+
+
+### ◆ Topbar > "Help" Menu
+---------------------------------------
+
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/file_help_EG.png)
+
+</details>
+
+* **Toggle Display of 'On/Off Additional Items'**<br>
+    Show or hide 'turn on/off additional items' buttons displayed at end of menus added by the add-on.<br>
+    　<br>
+
+* **Update Blender-Scramble-Addon**<br>
+    Download 'Blender-Scramble-Addon' and update to it.<br>
     　<br>
 
 </div></details>
@@ -166,44 +258,7 @@
     全ての物理演算の開始/終了フレームを、レンダリングの開始/終了フレームに一致させます。<br>
     　<br>
 
-</div></details>
 
----------------------------------------
-
----------------------------------------
-
-<h2 id="external">トップバーの「ファイル→外部ファイル」メニュー　　"File => External File" Menu at Topbar</h2>
-
-<details><summary><strong>English</strong></summary><div>
-
-### ◆ Topbar > "File" Menu > "External Data" Menu
----------------------------------------
-
-<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/file_external_EG.png)
-
-</details>
-
-* **Save All Image Files in 'textures' Folder**<br>
-    Create 'textures' folder at the directory where the blend file exists, or Select the folder if it already exists, and then, copy all the image files used as images in it.<br>
-    　<br>
-
-* **Isolate Unused Image Files in 'textures' Folder**<br>
-    Crate 'backup' folder in the existed 'textures' folder, and move image files that exist in the 'textures' folder but are not used into the 'backup' folder.<br>
-    　<br>
-
-* **Display List of 'Open Recent' as Text**<br>
-    Display the list of recently-opened files in Blender's text editor.<br>
-    　<br>
-
-* **Display List of 'Bookmarks' as Text**<br>
-    Display the list of bookmarked files at file browser in Blender's text editor.<br>
-    　<br>
-
-</div></details>
-
-<details open="True"><summary><strong>日本語</strong></summary><div>
 
 ### ◆ トップバー > 「ファイル」メニュー > 「外部データ」メニュー
 ---------------------------------------
@@ -230,55 +285,6 @@
     ファイルブラウザのブックマークのリストをBlenderのテキストエディターに表示します。<br>
     　<br>
 
-</div></details>
-
----------------------------------------
-
----------------------------------------
-
-<h2 id="render">トップバーの「レンダー」メニュー　　"Render" Menu at Topbar</h2>
-
-<details><summary><strong>English</strong></summary><div>
-
-
-### ◆ Topbar > "Render" Menu
----------------------------------------
-
-<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/file_render_EG.png)
-
-</details>
-
-* **Set Rendering Image's Size (%)**<br>
-    Set rendering's size as a percentage of the resolution settings.<br>
-    　<br>
-
-* **Set Render Slot**<br>
-    Change the render slot.<br>
-    　<br>
-
-* **Change Number of Threads**<br>
-    Toggles thread number of CPUS used to render.<br>
-    (Enabled only when render engine is 'Cycles')<br>
-    　<br>
-
-* **Set Subsurfs' Subdivisions when Rendering**<br>
-    Set "numbers of subdivisions when rendering" of all subdivision surface modifiers together.<br>
-    　<br>
-
-* **Set Subdivisions Based on Number in Viewport**<br>
-    Set "number of subdivisions when rendering" of all subdivision surface modifiers based on "number in viewport".<br>
-    　<br>
-
-* **Change 'Simpify' Settings**<br>
-    Change render's 'simpify' settings.<br>
-    　<br>
-
-</div></details>
-
-
-<details open="True"><summary><strong>日本語</strong></summary><div>
 
 
 ### ◆ トップバー > 「レンダー」メニュー
@@ -315,39 +321,7 @@
     レンダリングの「簡略化」設定を変更します。<br>
     　<br>
 
-</div></details>
 
----------------------------------------
-
----------------------------------------
-
-<h2 id="window">トップバーの「ウィンドウ」メニュー　　"Window" Menu at Topbar</h2>
-
-<details ><summary><strong>English</strong></summary><div>
-
-### ◆ Topbar > "Window" Menu
----------------------------------------
-
-<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/file_window_EG.png)
-
-</details>
-
-* **Switch UI Language (English/Japanese)**<br>
-    Switch interface language between English and Japanese.<br>
-    　<br>
-
-* **Pie menu : Editor Type**<br>
-    Switch editor types of the area.<br>
-    This function cannot use in Topbar, so please use this by assigning shortcut.<br>
-    　<br>
-
-
-</div></details>
-
-
-<details open="True"><summary><strong>日本語</strong></summary><div>
 
 ### ◆ トップバー > 「ウィンドウ」メニュー
 ---------------------------------------
@@ -368,37 +342,6 @@
     　<br>
 
 
-</div></details>
-
----------------------------------------
-
----------------------------------------
-
-<h2 id="help">トップバーの「ヘルプ」メニュー　　"Helpw" Menu at Topbar</h2>
-
-<details ><summary><strong>English</strong></summary><div>
-
-### ◆ Topbar > "Help" Menu
----------------------------------------
-
-<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/file_help_EG.png)
-
-</details>
-
-* **Toggle Display of 'On/Off Additional Items'**<br>
-    Show or hide 'turn on/off additional items' buttons displayed at end of menus added by the add-on.<br>
-    　<br>
-
-* **Update Blender-Scramble-Addon**<br>
-    Download 'Blender-Scramble-Addon' and update to it.<br>
-    　<br>
-
-</div></details>
-
-
-<details open="True"><summary><strong>日本語</strong></summary><div>
 
 ### ◆ トップバー > 「ヘルプ」メニュー
 ---------------------------------------
