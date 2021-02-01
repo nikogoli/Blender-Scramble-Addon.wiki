@@ -1,12 +1,3 @@
-> ページ内リンク　(Internal Links)
-> * [画像エディターの「画像」メニューの機能　/　Functions in "Image" Menu at Image Editor](#image)
-> * [UVエディターの「選択」メニューの機能　/　Functions in "Select" Menu at UV Editor](#select)
-> * [UVエディターの「UV」メニューの機能　/　Functions in "UV" Menu at UV Editor](#UV)
-> * [UV/画像エディターの「ビュー」メニューの機能　/　Functions in "View" Menu at UV/Image Editor](#view)
-> 　　
-
-<h2 id="image">画像エディターの「画像」メニュー　　"Image" Menu at Image Editor</h2>
-
 <details><summary><strong>English</strong></summary><div>
 
 ### ◆ "Image Editor" Area > "Image" Menu
@@ -80,16 +71,8 @@
     Flip the active image horizontally.<br>
     　<br>
 
-* **Rotate by 90 Degrees**<br>
-    Rotate the active image by 90 degrees.<br>
-    　<br>
-
-* **Rotate by 180 Degrees**<br>
-    Rotate the active image by 180 degrees.<br>
-    　<br>
-
-* **Rotate by 270 Degrees**<br>
-    Rotate the active image by 270 degrees.<br>
+* **Rotate by 90 / 180 / 270 Degrees**<br>
+    Rotate the active image by specific degrees.<br>
     　<br>
 
 * **Blur Image (Fast)**<br>
@@ -116,6 +99,74 @@
 * **Reload All Images**<br>
     Reload all images from their linked files.<br>
     　<br>
+
+
+### ◆ "UV Editor" Area > "Select" Menu
+---------------------------------------
+
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_select_EG.png)
+
+</details>
+
+* **Select The OTHER Separated Vertices**<br>
+    Select other vertices referencing the same part of the mesh as the selected ones do.<br>
+    　<br>
+
+* **Select ALL Separated Vertices**<br>
+    Select all vertices linked to seam edges and separated when unwrapping.<br>
+    　<br>
+
+
+### ◆ "UV Editor" Area > "UV" Menu
+---------------------------------------
+
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_UV_EG.png)
+
+</details>
+
+* **Convert UV to Plane Mesh**<br>
+    Convert the active UV to a plane mesh object.<br>
+    　<br>
+
+* **Resize UV Islands**<br>
+    Resize UV island using their median points as scaling pivots.<br>
+    　<br>
+
+
+### ◆ "UV/Image Editor" Area > "View" Menu
+---------------------------------------
+
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_view_EG.png)
+
+</details>
+
+* **Set 2DCursor Position**<br>
+    Move 2D cursor to a designated position.<br>
+    (Enabled only at UV Editor)<br>
+    　<br>
+
+* **Toggle Panel : 'BOTH'**<br>
+    Toggele "Show BOTH of Sidebar and Toolbar" and "Hide BOTH of them".<br>
+    　<br>
+
+* **Toggle Panel : 'IN-TURN'**<br>
+    Switch "Hide BOTH of sidebar and toolbar" to "Show ONLY toolbar" to "Show ONLY sidebar" to "Show BOTH".<br>
+    　<br>
+
+* **Toggle Panel : 'ONE-SIDE'**<br>
+    Switch "Hide BOTH of sidebar and toolbar" to "Show ONLY toolbar" to "Show ONLY sidebar".<br>
+    　<br>
+
+* **Pie menu : Sidebar/Toolbar**<br>
+    Toggle sidebar and toolbar's display states.<br>
+    　<br>
+
 
 </div></details>
 
@@ -193,16 +244,8 @@
     アクティブな画像を水平方向に反転します。<br>
     　<br>
 
-* **90°回転**<br>
-    アクティブな画像を90°回転します。<br>
-    　<br>
-
-* **180°回転**<br>
-    アクティブな画像を180°回転します。<br>
-    　<br>
-
-* **270°回転**<br>
-    アクティブな画像を270°回転します。<br>
+* **90° / 180° / 270° 回転**<br>
+    アクティブな画像を一定の角度だけ回転します。<br>
     　<br>
 
 * **画像をぼかす (高速)**<br>
@@ -230,36 +273,6 @@
     全ての画像をリンク先のファイルから再度読み込みます。<br>
     　<br>
 
-</div></details>
-
----------------------------------------
-
----------------------------------------
-
-<h2 id="select">UVエディターの「選択」メニュー　　"Select" Menu at UV Editor</h2>
-
-<details><summary><strong>English</strong></summary><div>
-
-### ◆ "UV Editor" Area > "Select" Menu
----------------------------------------
-
-<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_select_EG.png)
-
-</details>
-
-* **Select The OTHER Separated Vertices**<br>
-    Select other vertices referencing the same part of the mesh as the selected ones do.<br>
-    　<br>
-
-* **Select ALL Separated Vertices**<br>
-    Select all vertices linked to seam edges and separated when unwrapping.<br>
-    　<br>
-
-</div></details>
-
-<details open="True"><summary><strong>日本語</strong></summary><div>
 
 ### ◆ 「UVエディター」エリア > 「選択」メニュー
 ---------------------------------------
@@ -278,36 +291,7 @@
     シームが設定された辺に含まれ、UV展開時に分離された頂点を全て選択します。<br>
     　<br>
 
-</div></details>
 
----------------------------------------
-
----------------------------------------
-
-<h2 id="UV">UVエディターの「UV」メニュー　　"UV" Menu at UV Editor</h2>
-
-<details><summary><strong>English</strong></summary><div>
-
-### ◆ "UV Editor" Area > "UV" Menu
----------------------------------------
-
-<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_UV_EG.png)
-
-</details>
-
-* **Convert UV to Plane Mesh**<br>
-    Convert the active UV to a plane mesh object.<br>
-    　<br>
-
-* **Resize UV Islands**<br>
-    Resize UV island using their median points as scaling pivots.<br>
-    　<br>
-
-</div></details>
-
-<details open="True"><summary><strong>日本語</strong></summary><div>
 
 ### ◆ 「UVエディター」エリア > 「UV」メニュー
 ---------------------------------------
@@ -326,49 +310,7 @@
     中点を中心にしてUVを島ごとにリサイズします。<br>
     　<br>
 
-</div></details>
 
----------------------------------------
-
----------------------------------------
-
-<h2 id="view">UV/画像エディターの「ビュー」メニュー　　"View" Menu at UV/Image Editor</h2>
-
-<details><summary><strong>English</strong></summary><div>
-
-### ◆ "UV/Image Editor" Area > "View" Menu
----------------------------------------
-
-<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_view_EG.png)
-
-</details>
-
-* **Set 2DCursor Position**<br>
-    Move 2D cursor to a designated position.<br>
-    (Enabled only at UV Editor)<br>
-    　<br>
-
-* **Toggle Panel : 'BOTH'**<br>
-    Toggele "Show BOTH of Sidebar and Toolbar" and "Hide BOTH of them".<br>
-    　<br>
-
-* **Toggle Panel : 'IN-TURN'**<br>
-    Switch "Hide BOTH of sidebar and toolbar" to "Show ONLY toolbar" to "Show ONLY sidebar" to "Show BOTH".<br>
-    　<br>
-
-* **Toggle Panel : 'ONE-SIDE'**<br>
-    Switch "Hide BOTH of sidebar and toolbar" to "Show ONLY toolbar" to "Show ONLY sidebar".<br>
-    　<br>
-
-* **Pie menu : Sidebar/Toolbar**<br>
-    Toggle sidebar and toolbar's display states.<br>
-    　<br>
-
-</div></details>
-
-<details open="True"><summary><strong>日本語</strong></summary><div>
 
 ### ◆ 「UV/画像エディター」エリア > 「ビュー」メニュー
 ---------------------------------------
@@ -400,5 +342,4 @@
     サイドバーやツールバーの表示を切り替えます。<br>
     　<br>
 
-</div></details>
 </div></details>
