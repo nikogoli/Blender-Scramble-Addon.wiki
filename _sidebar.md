@@ -76,11 +76,13 @@
 
 
 <details ><summary>
-	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Pose.png" width="12%"><strong> ポーズモード</strong>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Pose.png" width="12%"><strong><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ポーズ(Pose)"> ポーズモード</a></strong>
 </summary>
 
-* ヘッダー：選択
-* コンテクストメニュー
+* [ヘッダー：ポーズ - コンストレイント](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ポーズ(Pose)#-3dビューエリア--ポーズモード--ポーズメニュー--コンストレイントメニュー)
+* [ヘッダー：ポーズ - 表示/隠す](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ポーズ(Pose)#-3dビューエリア--ポーズモード--ポーズメニュー--表示隠すメニュー)
+* [ヘッダー：ポーズ - 選択](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ポーズ(Pose)#-3dビューエリア--ポーズモード--選択メニュー)
+* [コンテクストメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ポーズ(Pose)#-3dビューエリア--ポーズモード--コンテクストメニュー-wキー)
 </details>
 
 
