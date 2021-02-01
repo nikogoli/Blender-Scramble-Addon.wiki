@@ -81,10 +81,10 @@
 
 
 <details ><summary>
-	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Weight.png" width="12%"><strong> ウェイトペイント</strong>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Weight.png" width="12%"><strong><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ウェイトペイント(Paint-Weight)"> ウェイトペイント</a></strong>
 </summary>
 
-* ヘッダー：ウェイト
+* [ヘッダー：ウェイト](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ウェイトペイント(Paint-Weight)#-3dビューエリア--ウェイトペイントモード--ウェイトメニュー)
 </details>
 
 
