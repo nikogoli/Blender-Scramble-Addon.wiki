@@ -153,10 +153,11 @@
 
 
 <details ><summary>
-	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Node.png" width="12%"><strong> シェーダーエディター</strong>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Node.png" width="12%"><strong><a hraf="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ノード(Node)"> シェーダーエディター</a></strong>
 </summary>
 
-* ヘッダー：ノード
+* [ヘッダー：ビュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ノード(Node)#-シェーダーエディターエリア--ビューメニュー)
+* [ヘッダー：ノード](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ノード(Node)#-シェーダーエディターエリア--ノードメニュー)
 </details>
 
 
