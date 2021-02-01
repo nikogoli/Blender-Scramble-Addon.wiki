@@ -111,7 +111,7 @@
     　<br>
 
 
-### ◆ "3D View" Area > "Edit" Mode with Mesh > "Context" Menu (W Key)
+### ◆ "3D View" Area > "Edit" Mode with Mesh > Context Menu (W Key)
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
@@ -280,7 +280,7 @@
     　<br>
 
 
-### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > 「コンテキスト」メニュー (Wキー)
+### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > コンテクストメニュー (Wキー)
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
