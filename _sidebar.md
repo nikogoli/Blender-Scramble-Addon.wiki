@@ -171,3 +171,5 @@
 * [ファイルパス](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ユーザー設定(User-Prefences)#-ユーザー設定エリア--ファイルパスタブ-サイドエリア)
 </details>
 
+
+[**ライセンス (License)**](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/99_ライセンス-(License))
