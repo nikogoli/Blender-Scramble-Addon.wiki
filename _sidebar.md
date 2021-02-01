@@ -25,10 +25,11 @@
 
 
 <details ><summary>
-	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><strong> 3Dビューポート：汎用</strong>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png" width="12%"><strong><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ビュー(View)"> 3Dビューポート：汎用</a></strong>
 </summary>
 
-* ヘッダー：ビュー
+* [ヘッダー：ビュー - 表示切り替え](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ビュー(View)#-3dビューエリア--ビューメニュー--表示切り替えメニュー)
+* [ヘッダー：ビュー - 視点を揃える](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ビュー(View)#-3dビューエリア--ビューメニュー--視点を揃えるメニュー)
 </details>
 
 
