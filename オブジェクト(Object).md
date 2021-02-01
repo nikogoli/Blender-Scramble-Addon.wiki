@@ -24,36 +24,6 @@
     　<br>
 
 
-### ◆ "3D View" Area > "Object" Mode > "Make Links" Menu (Ctrl + L Key)
----------------------------------------
-
-<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_link_EG.png)
-
-</details>
-
-* **Change to Same Transform**<br>
-    Change selected objects' locations / rotations / scales to same as active object's.<br>
-    　<br>
-
-* **Change to Same Object Name**<br>
-    Rename selected objects based on active object's name.<br>
-    　<br>
-
-* **Change to Same Display Setting**<br>
-    Copy active object's display settings to other selected objects.<br>
-    　<br>
-
-* **Change to Same-name UV Map**<br>
-    Add to selected objects empty UV maps which names are same as active object's maps.<br>
-    　<br>
-
-* **Follow to Active Armature**<br>
-    Add constraint to selected armatures so that they follow to active armature.<br>
-    　<br>
-
-
 ### ◆ "3D View" Area > "Object" Mode > "Object" Menu
 ---------------------------------------
 
@@ -85,6 +55,36 @@
 
 * **Pie menu : Display in Viewport**<br>
     Change display method of selected objects.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "Object" Mode > "Object" Mode > "Make Links" Menu (Ctrl + L Key)
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_link_EG.png)
+
+</details>
+
+* **Change to Same Transform**<br>
+    Change selected objects' locations / rotations / scales to same as active object's.<br>
+    　<br>
+
+* **Change to Same Object Name**<br>
+    Rename selected objects based on active object's name.<br>
+    　<br>
+
+* **Change to Same Display Setting**<br>
+    Copy active object's display settings to other selected objects.<br>
+    　<br>
+
+* **Change to Same-name UV Map**<br>
+    Add to selected objects empty UV maps which names are same as active object's maps.<br>
+    　<br>
+
+* **Follow to Active Armature**<br>
+    Add constraint to selected armatures so that they follow to active armature.<br>
     　<br>
 
 
@@ -285,36 +285,6 @@
     　<br>
 
 
-### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > 「リンク作成」メニュー (Ctrl + Lキー)
----------------------------------------
-
-<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_link.png)
-
-</details>
-
-* **トランスフォームを同一に**<br>
-    他の選択オブジェクトの位置/回転/スケールを、アクティブなオブジェクトのものと同一にします。<br>
-    　<br>
-
-* **オブジェクト名を同一に**<br>
-    他の選択オブジェクトの名前を、アクティブなオブジェクトの名前に基づいて変更します。<br>
-    　<br>
-
-* **表示設定を同一に**<br>
-    アクティブなオブジェクトの表示設定を他の選択オブジェクトにコピーします。<br>
-    　<br>
-
-* **UVマップの名前を同一に**<br>
-    他の選択オブジェクトに、アクティブなオブジェクトと同じ名前で空のUVマップを追加します。<br>
-    　<br>
-
-* **アクティブなアーマチュアに追随**<br>
-    他の選択アーマチュアにコンストレイントを追加し、アクティブなアーマチュアに追随させます。<br>
-    　<br>
-
-
 ### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > 「オブジェクト」メニュー
 ---------------------------------------
 
@@ -346,6 +316,36 @@
 
 * **パイメニュー：ビューポート表示**<br>
     選択されたオブジェクトのビューポートでの表示方法を変更します。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > 「オブジェクト」メニュー > 「リンク作成」メニュー (Ctrl + Lキー)
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_link.png)
+
+</details>
+
+* **トランスフォームを同一に**<br>
+    他の選択オブジェクトの位置/回転/スケールを、アクティブなオブジェクトのものと同一にします。<br>
+    　<br>
+
+* **オブジェクト名を同一に**<br>
+    他の選択オブジェクトの名前を、アクティブなオブジェクトの名前に基づいて変更します。<br>
+    　<br>
+
+* **表示設定を同一に**<br>
+    アクティブなオブジェクトの表示設定を他の選択オブジェクトにコピーします。<br>
+    　<br>
+
+* **UVマップの名前を同一に**<br>
+    他の選択オブジェクトに、アクティブなオブジェクトと同じ名前で空のUVマップを追加します。<br>
+    　<br>
+
+* **アクティブなアーマチュアに追随**<br>
+    他の選択アーマチュアにコンストレイントを追加し、アクティブなアーマチュアに追随させます。<br>
     　<br>
 
 
