@@ -141,13 +141,13 @@
 
 
 <details ><summary>
-	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Image.png" width="12%"><strong> 画像/UVエディター</strong>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Image.png" width="12%"><strong><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/画像(Image)"> 画像/UVエディター</a></strong>
 </summary>
 
-* ヘッダー(共通)：ビュー
-* ヘッダー(画像)：画像
-* ヘッダー(UV)：選択
-* ヘッダー(UV)：UV
+* [ヘッダー(共通)：ビュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/画像(Image)#-uv画像エディターエリア--ビューメニュー)
+* [ヘッダー(画像)：画像](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/画像(Image)#-画像エディターエリア--画像メニュー)
+* [ヘッダー(UV)：選択](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/画像(Image)#-uvエディターエリア--選択メニュー)
+* [ヘッダー(UV)：UV](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/画像(Image)#-uvエディターエリア--uvメニュー)
 </details>
 
 
