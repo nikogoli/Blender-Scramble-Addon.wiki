@@ -132,10 +132,10 @@
 
 
 <details ><summary>
-	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Text.png" width="12%"><strong> テキストエディター</strong>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Text.png" width="12%"><strong><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/テキスト(Text)"> テキストエディター</a></strong>
 </summary>
  
-* ヘッダー：テキスト
+* [ヘッダー：テキスト](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/テキスト(Text)#-テキストエディターエリア--テキストメニュー)
 </details>
 
 
