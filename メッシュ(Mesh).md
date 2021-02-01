@@ -23,7 +23,7 @@
     　<br>
 
 
-### ◆ "3D View" Area > "Edit" Mode with Mesh > "Show/Hide" Menu
+### ◆ "3D View" Area > "Edit" Mode with Mesh > "Mesh" Menu > "Show/Hide" Menu
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
@@ -192,7 +192,7 @@
     　<br>
 
 
-### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > 「表示/隠す」メニュー
+### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > 「メッシュ」メニュー > 「表示/隠す」メニュー
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
