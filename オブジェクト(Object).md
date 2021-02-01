@@ -111,7 +111,7 @@
     　<br>
 
 
-### ◆ "3D View" Area > "Object" Mode > "Context" Menu (W Key)
+### ◆ "3D View" Area > "Object" Mode > Context Menu (W Key)
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
@@ -372,7 +372,7 @@
     　<br>
 
 
-### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > 「W」キー
+### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > コンテクストメニュー (Wキー)
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
