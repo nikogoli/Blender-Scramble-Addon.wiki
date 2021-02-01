@@ -163,11 +163,11 @@
 
 
 <details ><summary>
-	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Preference.png" width="12%"><strong> ユーザー設定</strong>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Preference.png" width="12%"><strong><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ユーザー設定(User-Prefences)"> ユーザー設定</a></strong>
 </summary>
 
-* ナビゲーションバー
-* キーマップ
-* ファイルパス
+* [アドオン](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ユーザー設定(User-Prefences)#-ユーザー設定エリア--アドオンタブ-サイドエリア)
+* [キーマップ](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ユーザー設定(User-Prefences)#-ユーザー設定エリア--キーマップタブ-サイドエリア)
+* [ファイルパス](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ユーザー設定(User-Prefences)#-ユーザー設定エリア--ファイルパスタブ-サイドエリア)
 </details>
 
