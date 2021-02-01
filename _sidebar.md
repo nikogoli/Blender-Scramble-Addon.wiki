@@ -123,10 +123,10 @@
 
 
 <details ><summary>
-	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Dopesheet.png" width="12%"><strong> ドープシート</strong>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Dopesheet.png" width="12%"><strong><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ドープシート(Dopesheet)"> ドープシート</a></strong>
 </summary>
 
-* ヘッダー：キーフレーム
+* [ヘッダー：キー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ドープシート(Dopesheet)#-ドープシートエリア--キーメニュー)
 </details>
 
 
