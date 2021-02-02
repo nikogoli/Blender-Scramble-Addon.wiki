@@ -8,7 +8,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/texture_slot_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/active_tool_&_workspace/BASE_workspace_EG.png)
 
 </details>
 
@@ -26,6 +26,11 @@
 
 * **Add Image as Base Color**<br>
     Add an image as base color in texture paint slots.<br>
+    <details><summary>Sub Panel (image)</summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/active_tool_&_workspace/SUB_add_image_EG.png)
+
+    </details>
     　<br>
 
 * **Use External Image File**<br>
@@ -78,7 +83,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/texture_slot.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/active_tool_&_workspace/BASE_workspace_EG.png)
 
 </details>
 
@@ -96,6 +101,11 @@
 
 * **ベースカラーとして画像を追加**<br>
     ベースカラーとして画像をテクスチャスロットに追加します。<br>
+    <details><summary>サブパネル (画像)</summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/active_tool_&_workspace/SUB_add_image_EG.png)
+
+    </details>
     　<br>
 
 * **外部の画像ファイルを使用**<br>
