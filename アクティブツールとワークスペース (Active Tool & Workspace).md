@@ -16,19 +16,19 @@
 
 -----------------------------------------
 
-* **Move Texture Slot Up / Down**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_UpDown.png) **Move Texture Slot Up / Down**<br>
     Move up or down active texture slot.<br>
     　<br>
 
-* **Move Texture to Top / Bottom**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_TopBottom.png) **Move Texture to Top / Bottom**<br>
     Move active texture slot to top or bottom.<br>
     　<br>
 
-* **Remove Active Texture Slot**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Minus.png) **Remove Active Texture Slot**<br>
     Remove active texture slot.<br>
     　<br>
 
-* **Add / Add Image as Base Color**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_IconImage.png) **Add Image as Base Color**<br>
     <details><summary>Add an image as base color in texture paint slots.</summary>
 
     ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/active_tool_&_workspace/SUB_add_image_EG.png)
@@ -100,19 +100,19 @@
 
 -----------------------------------------
 
-* **テクスチャスロットを上下に移動**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_UpDown.png) **テクスチャスロットを上下に移動**<br>
     アクティブなテクスチャスロットを上下に移動します。<br>
     　<br>
 
-* **テクスチャスロットを最上部 / 最下部へ**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_TopBottom.png) **テクスチャスロットを最上部 / 最下部へ**<br>
     アクティブなテクスチャスロットを一番上、もしくは一番下へ移動させます。<br>
     　<br>
 
-* **テクスチャスロットを削除**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Minus.png) **テクスチャスロットを削除**<br>
     アクティブなテクスチャスロットを削除します。<br>
     　<br>
 
-* **追加 / ベースカラーとして画像を追加**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_IconImage.png) **ベースカラーとして画像を追加**<br>
     <details><summary>ベースカラーとして画像をテクスチャスロットに追加します。</summary>
 
     ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/active_tool_&_workspace/SUB_add_image.png)
