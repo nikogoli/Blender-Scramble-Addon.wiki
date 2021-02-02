@@ -28,7 +28,8 @@
     Remove active texture slot.<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_IconImage.png) <details><summary>**Add Image as Base Color**</summary>
+* <details><summary><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_IconImage.png"><strong> Add Image as Base Color</strong></summary>
+
     ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/active_tool_&_workspace/SUB_add_image_EG.png)
     </details>    
     Add an image as base color in texture paint slots.<br>
@@ -110,7 +111,8 @@
     アクティブなテクスチャスロットを削除します。<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_IconImage.png) <details><summary>**ベースカラーとして画像を追加**</summary>
+* <details><summary><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_IconImage.png"><strong> ベースカラーとして画像を追加</strong></summary>
+    
     ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/active_tool_&_workspace/SUB_add_image.png)
     </details>    
     ベースカラーとして画像をテクスチャスロットに追加します。<br>
