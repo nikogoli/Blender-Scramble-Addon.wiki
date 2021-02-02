@@ -41,7 +41,7 @@
     同じ設定を使い、リジッドボディワールドを作り直します。<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/scene/ICON_chain.png) **リジッドボディワールドの開始/終了フレームをレンダリングに揃える**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Chain.png) **リジッドボディワールドの開始/終了フレームをレンダリングに揃える**<br>
 	<details><summary>リジッドボディワールドの開始/終了フレームを、レンダリングの開始/終了フレームに一致させます。</summary>
 
 	![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/scene/SUB_match.png)
