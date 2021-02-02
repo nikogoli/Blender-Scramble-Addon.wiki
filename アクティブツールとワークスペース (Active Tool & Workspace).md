@@ -12,6 +12,10 @@
 
 </details>
 
+#### ◇ Functions on Panel
+
+-----------------------------------------
+
 * **Move Texture Slot Up / Down**<br>
     Move up or down active texture slot.<br>
     　<br>
@@ -24,7 +28,7 @@
     Remove active texture slot.<br>
     　<br>
 
-* **Add Image as Base Color**<br>
+* **Add / Add Image as Base Color**<br>
     <details><summary>Add an image as base color in texture paint slots.</summary>
 
     ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/active_tool_&_workspace/SUB_add_image_EG.png)
@@ -36,14 +40,20 @@
         Add an external image file as base color in texture paint slots.<br>
         　<br>
 
-* **Show Texture in Image Editor**<br>
+* **Show in Image Editor**<br>
     Show the active slot's image in image editor.<br>
     If there is no image editor, create it as a new window and show the image.<br>
     　<br>
 
-* **Change Active UV**<br>
+* **UV: / Change Active UV**<br>
     Select active UV in the active object's UVs.<br>
     　<br>
+    　<br>
+
+
+#### ◇ Functions in "Manipulate Texture Slots" Menu
+
+-----------------------------------------
 
 * **Copy Active Slot to Other Material**<br>
     Copy active slot's image to active object's other material.<br>
@@ -86,6 +96,10 @@
 
 </details>
 
+#### ◇ パネル上の機能
+
+-----------------------------------------
+
 * **テクスチャスロットを上下に移動**<br>
     アクティブなテクスチャスロットを上下に移動します。<br>
     　<br>
@@ -110,14 +124,20 @@
         外部の画像ファイルをベースカラーとしてテクスチャスロットに追加します。<br>
         　<br>
 
-* **テクスチャを画像エディターに表示**<br>
+* **画像エディターに表示**<br>
     アクティブなスロットの画像を、画像エディターに表示します。<br>
     画像エディターがない場合、画像エディターを新しいウインドウで開き、画像を表示します。<br>
     　<br>
 
-* **アクティブなUVを変更**<br>
+* **UV: / アクティブなUVを変更**<br>
     アクティブオブジェクトのUVの中から、アクティブなUVを選択します。<br>
     　<br>
+    　<br>
+
+
+#### ◇ 「テクスチャスロットを操作」メニュー内の機能
+
+-----------------------------------------
 
 * **アクティブなスロットを他のマテリアルにコピー**<br>
     アクティブなスロットの画像を、アクティブなオブジェクトの他のマテリアルにコピーします。<br>
