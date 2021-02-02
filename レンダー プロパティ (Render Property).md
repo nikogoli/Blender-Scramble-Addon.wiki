@@ -1,7 +1,7 @@
 <details><summary><strong>English</strong></summary><div>
 
 
-### ◆ "Properties" Area > "Render" Tab > "Render" Panel
+### ◆ "Properties" Area > "Render" Tab
 ---------------------------------------
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
@@ -38,7 +38,7 @@
     ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render/SUB_new_bake_EG.png)
 
     </details>
-    (Only when render engine is 'Cycles')<br>
+    (Only when render engine is "Cycles")<br>
     　<br>
 
 
@@ -48,7 +48,7 @@
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
 
-### ◆ 「プロパティ」エリア > 「レンダー」タブ > 「レンダー」パネル
+### ◆ 「プロパティ」エリア > 「レンダー」タブ
 ---------------------------------------
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -57,8 +57,8 @@
 
 </details>
 
-* **「静止画」としてレンダリング**<br>
-    アクティブなシーンを静止画としてレンダリングします。<br>
+* **「画像」としてレンダリング**<br>
+    アクティブなシーンを画像としてレンダリングします。<br>
     　<br>
 
 * **「アニメーション」としてレンダリング**<br>
