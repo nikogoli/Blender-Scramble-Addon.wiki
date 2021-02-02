@@ -32,12 +32,11 @@
 
 </details>
 
-* **Crate New Image for Bake**<br>
-    <details><summary>Create a new image to use for bake.</summary>
+* <details><summary><strong>Crate New Image for Bake</strong></summary>
 
     ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render/SUB_new_bake_EG.png)
-
-    </details>
+    </details>    
+    Create a new image to use for bake.<br>
     (Only when render engine is "Cycles")<br>
     　<br>
 
@@ -79,12 +78,11 @@
 
 </details>
 
-* **ベイク用の画像を新規に作成**<br>
-    <details><summary>ベイクに使うための新規画像を作成します。</summary>
+*  <details><summary><strong>ベイク用の画像を新規に作成</strong></summary>
 
     ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render/SUB_new_bake.png)
-
-    </details>
+    </details>    
+    ベイクに使うための新規画像を作成します。<br>
     ※レンダリングエンジンが「Cycles」である場合のみ<br>
     　<br>
 
