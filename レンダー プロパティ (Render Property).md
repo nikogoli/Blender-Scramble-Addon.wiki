@@ -6,7 +6,7 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render/BASE_render_render_EG.png)
 
 </details>
 
@@ -28,12 +28,16 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render_bake_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render/BASE_render_bake_EG.png)
 
 </details>
 
 * **Crate New Image for Bake**<br>
-    Create a new image to use for bake.<br>
+    <details><summary>Create a new image to use for bake.</summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render/SUB_new_bake_EG.png)
+
+    </details>
     (Only when render engine is 'Cycles')<br>
     　<br>
 
@@ -49,7 +53,7 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render/BASE_render_render.png)
 
 </details>
 
@@ -71,12 +75,16 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render_bake.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render/BASE_render_bake.png)
 
 </details>
 
 * **ベイク用の画像を新規に作成**<br>
-    ベイクに使うための新規画像を作成します。<br>
+    <details><summary>ベイクに使うための新規画像を作成します。</summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render/SUB_new_bake.png)
+
+    </details>
     ※レンダリングエンジンが「Cycles」である場合のみ<br>
     　<br>
 
