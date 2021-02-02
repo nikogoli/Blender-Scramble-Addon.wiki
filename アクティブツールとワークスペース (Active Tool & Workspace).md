@@ -115,7 +115,7 @@
     
     ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/active_tool_&_workspace/SUB_add_image.png)
     </details>    
-    ベースカラーとして画像をテクスチャスロットに追加します。<br>
+    指定した画像をベースカラーとしてテクスチャスロットに追加します。<br>
     　<br>
 
     * **外部の画像ファイルを使用**<br>
