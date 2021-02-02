@@ -14,12 +14,11 @@
     Re-create rigid body world with same settings.<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Chain.png) **Match Rigid Body World's Start/End to Rendering's ones**<br>
-	<details><summary>Change rigid body world's start / end frames to the rendering's start / end frames.</summary>
+* <details><summary><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Chain.png"><strong> Match Rigid Body World's Start/End to Rendering's ones</strong></summary>
 
 	![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/scene/SUB_match_EG.png)
-
 	</details>
+	Change rigid body world's start / end frames to the rendering's start / end frames.<br>
     　<br>
 
 
@@ -41,12 +40,11 @@
     同じ設定を使い、リジッドボディワールドを作り直します。<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Chain.png) **リジッドボディワールドの開始/終了フレームをレンダリングに揃える**<br>
-	<details><summary>リジッドボディワールドの開始/終了フレームを、レンダリングの開始/終了フレームに一致させます。</summary>
+* <details><summary><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Chain.png"><strong> リジッドボディワールドの開始/終了フレームをレンダリングに揃える</strong></summary>
 
 	![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/scene/SUB_match.png)
-
 	</details>
+	リジッドボディワールドの開始/終了フレームを、レンダリングの開始/終了フレームに一致させます。<br>
     　<br>
 
 </div></details>
