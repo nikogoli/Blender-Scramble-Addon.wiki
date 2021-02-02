@@ -14,7 +14,7 @@
     Re-create rigid body world with same settings.<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/icon_Chain.png) **Match Rigid Body World's Start/End to Rendering's ones**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Chain.png) **Match Rigid Body World's Start/End to Rendering's ones**<br>
 	<details><summary>Change rigid body world's start / end frames to the rendering's start / end frames.</summary>
 
 	![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/scene/SUB_match_EG.png)
