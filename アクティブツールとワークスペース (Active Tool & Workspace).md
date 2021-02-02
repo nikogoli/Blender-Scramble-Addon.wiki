@@ -4,7 +4,7 @@
 ### ◆ "Properties" Area > "Active Tool & Workspace" Tab > "Texture Slots" Panel
 ---------------------------------------
 
-(These functions are available at "Tool" Tab in "Side Bar")
+**CAUTION**: These functions are available in **"Texture Paint" Mode**
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
@@ -88,7 +88,7 @@
 ### ◆ 「プロパティ」エリア > 「アクティブツールとワークスペース」タブ > 「テクスチャスロット」パネル
 ---------------------------------------
 
-※これらの機能は、「サイドバー」の「ツール」タブからも利用可能
+**注意**：これらの機能は、**「テクスチャペイント」モード**でのみ利用可能
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
