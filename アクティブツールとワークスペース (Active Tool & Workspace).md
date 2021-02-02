@@ -25,17 +25,16 @@
     　<br>
 
 * **Add Image as Base Color**<br>
-    Add an image as base color in texture paint slots.<br>
-    <details><summary>Sub Panel (image)</summary>
+    <details><summary>Add an image as base color in texture paint slots.</summary>
 
     ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/active_tool_&_workspace/SUB_add_image_EG.png)
 
     </details>
     　<br>
 
-* **Use External Image File**<br>
-    Add an external image file as base color in texture paint slots.<br>
-    　<br>
+    * **Use External Image File**<br>
+        Add an external image file as base color in texture paint slots.<br>
+        　<br>
 
 * **Show Texture in Image Editor**<br>
     Show the active slot's image in image editor.<br>
@@ -83,7 +82,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/active_tool_&_workspace/BASE_workspace_EG.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/active_tool_&_workspace/BASE_workspace.png)
 
 </details>
 
@@ -99,18 +98,17 @@
     アクティブなテクスチャスロットを削除します。<br>
     　<br>
 
-* **ベースカラーとして画像を追加**<br>
-    ベースカラーとして画像をテクスチャスロットに追加します。<br>
-    <details><summary>サブパネル (画像)</summary>
+* **追加 / ベースカラーとして画像を追加**<br>
+    <details><summary>ベースカラーとして画像をテクスチャスロットに追加します。</summary>
 
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/active_tool_&_workspace/SUB_add_image_EG.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/active_tool_&_workspace/SUB_add_image.png)
 
     </details>
     　<br>
 
-* **外部の画像ファイルを使用**<br>
-    外部の画像ファイルをベースカラーとしてテクスチャスロットに追加します。<br>
-    　<br>
+    * **外部の画像ファイルを使用**<br>
+        外部の画像ファイルをベースカラーとしてテクスチャスロットに追加します。<br>
+        　<br>
 
 * **テクスチャを画像エディターに表示**<br>
     アクティブなスロットの画像を、画像エディターに表示します。<br>
