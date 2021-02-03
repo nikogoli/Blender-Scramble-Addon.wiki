@@ -6,11 +6,11 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_menu_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/BASE_modifier_modifier_EG.png)
 
 </details>
 
-#### Buttons at the tab
+#### Functions on Panel
 ---------------------------------------
 
 * **Rename All**<br>
@@ -37,18 +37,18 @@
     Match display states in viewport of all the selected objects' modifiers to the states during rendering, or vice verse.<br>
     　<br>
 
-* **Apply Modifiers and Join Objects**<br>
+* **Join / Apply Modifiers and Join Objects**<br>
     Apply all the selected objects' modifiers, and join them into the active object.<br>
     　<br>
     　<br>
 
 
-#### ◇Subdivision Surface Menu
+#### ◇ Functions in "Subsurf" Menu
 ---------------------------------------
 
 <details open="True"><summary>Sub menus (image)</summary>
 
-![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_subsurf_EG.png)
+![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/BASE_modifier_subsurf_EG.png)
 
 </details>
 
@@ -73,12 +73,12 @@
     　<br>
     　<br>
 
-#### ◇Armature Menu
+#### ◇ Functions in "Armature" Menu
 ---------------------------------------
 
 <details open="True"><summary>Sub menus (image)</summary>
 
-![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_armature_EG.png)
+![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/BASE_modifier_armature_EG.png)
 
 </details>
 
@@ -88,8 +88,14 @@
     　<br>
 
 
-#### ◇Boolean Menu
+#### ◇ Functions in "Boolean" Menu
 ---------------------------------------
+
+<details open="True"><summary>Sub menus (image)</summary>
+
+![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/BASE_modifier_boolean_EG.png)
+
+</details>
 
 * **Add Boolean**<br>
     Add to the active object Boolean modifiers that refer to each of the other selected objects.<br>
@@ -101,8 +107,14 @@
     　<br>
 
 
-#### ◇Curve Menu
+#### ◇ Functions in "Curve" Menu
 ---------------------------------------
+
+<details open="True"><summary>Sub menus (image)</summary>
+
+![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/BASE_modifier_curve_EG.png)
+
+</details>
 
 * **Add Curve**<br>
     Add to the active object Curve modifier that refers to the selected curve object.<br>
@@ -123,11 +135,11 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_menu.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/BASE_modifier_modifier.png)
 
 </details>
 
-#### ◇タブ内のボタン
+#### ◇パネル上の機能
 ---------------------------------------
 
 * **全てリネーム**　　<br>
@@ -154,18 +166,18 @@
     選択された各オブジェクトの全てのモディファイアにおいて、ビューとレンダリングにおける表示状態をどちらかの状態に一致させます。<br>
     　<br>
 
-* **モディファイア適用 + オブジェクト統合**<br>
+* **統合 / モディファイア適用 + オブジェクト統合**<br>
     選択された各オブジェクトにおいて全てのモディファイアを適用し、アクティブなオブジェクトに統合します。<br>
     　<br>
     　<br>
 
 
-#### ◇サブディビジョンサーフェスのメニュー
+#### ◇「サブサーフ」メニューの機能
 ---------------------------------------
 
 <details open="True"><summary>サブメニュー(画像)</summary>
 
-![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_subsurf.png)
+![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/BASE_modifier_subsurf.png)
 
 </details>
 
@@ -191,12 +203,12 @@
     　<br>
 
 
-#### ◇アーマチュアのメニュー
+#### ◇「アーマチュア」メニューの機能
 ---------------------------------------
 
 <details open="True"><summary>サブメニュー(画像)</summary>
 
-![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_armature.png)
+![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/BASE_modifier_armature.png)
 
 </details>
 
@@ -206,8 +218,14 @@
     　<br>
 
 
-#### ◇ブーリアンのメニュー
+#### ◇「ブーリアン」メニューの機能
 ---------------------------------------
+
+<details open="True"><summary>サブメニュー(画像)</summary>
+
+![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/BASE_modifier_boolean.png)
+
+</details>
 
 * **ブーリアンを追加**<br>
     アクティブオブジェクトに対し、他の選択オブジェクトそれぞれを対象にしたブーリアンモディファイアを追加します。<br>
@@ -219,8 +237,14 @@
     　<br>
 
 
-#### ◇カーブのメニュー
+#### ◇「カーブ」メニューの機能
 ---------------------------------------
+
+<details open="True"><summary>サブメニュー(画像)</summary>
+
+![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/BASE_modifier_curve.png)
+
+</details>
 
 * **カーブを追加**<br>
     アクティブなオブジェクトに対し、選択されたカーブオブジェクトを対象にしたカーブモディファイアを追加します。<br>
