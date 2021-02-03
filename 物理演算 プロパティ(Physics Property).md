@@ -39,7 +39,7 @@
 
 * **Copy Dynamic Paint Setting**<br>
     Copy active object's Dynamic paint settings to other selected objects.<br>
-    (You need to execute 'Add Canvas' at active object's Dynamic paint settings)<br>
+    (Canvas must have been added at active object's Dynamic paint settings)<br>
     　<br>
 
 
@@ -74,7 +74,10 @@
     Set rigid body world's start / end frames.<br>
     　<br>
 
-* **Match Rigid Body World's Start/End to Rendering's ones**<br>
+* <details><summary><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Chain.png"><strong> Match Rigid Body World's Start/End to Rendering's ones</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/physics/SUB_match_EG.png)
+    </details>
     Change rigid body world's start / end frames to the rendering's start / end frames.<br>
     　<br>
 
@@ -96,23 +99,35 @@
     Change active object's Rigid-Body-Constraint type to "Generic Spring" with initialized 'Limits' settings.<br>
     　<br>
 
-* **Copy Rigid Body Constraint Setting**<br>
+* <details><summary><strong>Copy Rigid Body Constraint Setting</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/physics/SUB_copy_EG.png)
+    </details>
     Copy active object's Rigid Body Constraint settings to other selected objects.<br>
     　<br>
 
-* **Reset Rigid Body Constraint's Limit Setting**<br>
+* <details><summary><strong>Reset Rigid Body Constraint's Limit Setting</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/physics/SUB_init_EG.png)
+    </details>
     Initialize 'Limits' settings of the active object's rigid body constraint.<br>
     　<br>
 
-* **Reverse Rigid Body Constraint's Limit Setting**<br>
-    Reverse Minimum abd Maximum values in the 'Limits' settings of the active object's rigid body constraint.<br>
+* <details><summary><strong>Reverse Rigid Body Constraint's Limit Setting</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/physics/SUB_invert_EG.png)
+    </details>
+    Reverse Minimum and Maximum values in the 'Limits' settings of the active object's rigid body constraint.<br>
     　<br>
 
 * **Set Rigid Body World's Start/End**<br>
     Set rigid body world's start / end frames.<br>
     　<br>
 
-* **Match Rigid Body World's Start/End to Rendering's ones**<br>
+* <details><summary><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Chain.png"><strong> Match Rigid Body World's Start/End to Rendering's ones</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/physics/SUB_match_EG.png)
+    </details>
     Change rigid body world's start / end frames to the rendering's start / end frames.<br>
     　<br>
 
@@ -147,7 +162,7 @@
 
 </details>
 
-* **クロスの設定をリンク**<br>
+* **クロスの設定をコピー**<br>
     アクティブなオブジェクトのクロスシミュレーションの設定を、他の選択オブジェクトにコピーします。<br>
     　<br>
 
@@ -163,7 +178,8 @@
 
 * **ダイナミックペイント設定をコピー**<br>
     アクティブなオブジェクトのダイナミックペイント設定を、他の選択オブジェクトにコピーします。<br>
-    ※アクティブなオブジェクトのダイナミックペイント設定において、「Add Canvas」を実行することが必要です。<br>
+    ※アクティブなオブジェクトのダイナミックペイント設定において、キャンバスが
+    追加されていることが必要<br>
     　<br>
 
 
@@ -198,8 +214,11 @@
     リジッドボディワールドのシミュレーションの開始 / 終了フレームを設定します。<br>
     　<br>
 
-* **リジッドボディワールドの開始 / 終了フレームをレンダリングに揃える**<br>
-    リジッドボディワールドの開始 / 終了フレームを、レンダリングの開始 / 終了フレームに一致させます。<br>
+* <details><summary><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Chain.png"><strong> リジッドボディワールドの開始/終了フレームをレンダリングに揃える</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/physics/SUB_match.png)
+    </details>
+    リジッドボディワールドの開始/終了フレームを、レンダリングの開始/終了フレームに一致させます。<br>
     　<br>
 
 
@@ -220,24 +239,36 @@
     リジッドボディコンストレイントのタイプを、リミットの設定を初期化した「汎用ばね」に変更します。<br>
     　<br>
 
-* **リジッドボディコンストレイントの設定をコピー**<br>
+* <details><summary><strong>リジッドボディコンストレイントの設定をコピー</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/physics/SUB_copy.png)
+    </details>
     アクティブなオブジェクトのリジッドボディコンストレイントの設定を、他の選択オブジェクトにコピーします。<br>
+    　<br>
+
+* <details><summary><strong>リジッドボディコンストレイントのリミット設定を初期化</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/physics/SUB_init.png)
+    </details>
+    アクティブなオブジェクトのリジッドボディコンストレイントの、リミットの設定を初期化します。<br>
+    　<br>
+
+* <details><summary><strong>リジッドボディコンストレイントのリミット設定を反転</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/physics/SUB_invert.png)
+    </details>
+    アクティブなオブジェクトのリジッドボディコンストレイントの、リミットの設定における最小と最大の値を反転させます。<br>
     　<br>
 
 * **リジッドボディのシミュレーションの開始 / 終了を設定**<br>
     リジッドボディのシミュレーションの開始 / 終了フレームを設定します。<br>
     　<br>
 
-* **リジッドボディワールドの開始 / 終了フレームをレンダリングに揃える**<br>
-    リジッドボディワールドの開始 / 終了フレームを、レンダリングの開始 / 終了フレームに一致させます。<br>
-    　<br>
+* <details><summary><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Chain.png"><strong> リジッドボディワールドの開始/終了フレームをレンダリングに揃える</strong></summary>
 
-* **リジッドボディコンストレイントのリミット設定を初期化**<br>
-    アクティブなオブジェクトのリジッドボディコンストレイントの、リミットの設定を初期化します。<br>
-    　<br>
-
-* **リジッドボディコンストレイントのリミット設定を反転**<br>
-    アクティブなオブジェクトのリジッドボディコンストレイントの、リミットの設定における最小と最大の値を反転させます。<br>
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/physics/SUB_match.png)
+    </details>
+    リジッドボディワールドの開始/終了フレームを、レンダリングの開始/終了フレームに一致させます。<br>
     　<br>
 
 
