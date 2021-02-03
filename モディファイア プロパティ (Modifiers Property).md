@@ -33,11 +33,11 @@
     Toggle all modifier panels' expansion-states of the active object.<br>
     　<br>
 
-* <details><summary><strong>Match Display State</strong></summary>
+* <details><summary><strong>Change Modifiers' Display in Viewport and Rendering</strong></summary>
 
     ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_set_display_EG.png)
     </details>
-    Match display states in viewport of all the selected objects' modifiers to the states during rendering, or vice verse.<br>
+    Change display settingsof all the selected objects' modifiers in viewport and during rendering.<br>
     　<br>
 
 
@@ -194,11 +194,11 @@
     アクティブなオブジェクトにおいて、全てのモディファイアのパネル展開状態を切り替えます。<br>
     　<br>
 
-* <details><summary><strong>表示設定を同期</strong></summary>
+* <details><summary><strong>ディファイアのビューとレンダリングでの表示設定を変更</strong></summary>
 
     ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_set_display.png)
     </details>
-    選択された各オブジェクトの全てのモディファイアにおいて、ビューとレンダリングにおける表示状態をどちらかの状態に一致させます。<br>
+    選択された各オブジェクトの全てのモディファイアの、ビューとレンダリングにおける表示設定を変更します。<br>
     　<br>
 
 * <details><summary><strong>統合 / モディファイア適用 + オブジェクト統合</strong></summary>
