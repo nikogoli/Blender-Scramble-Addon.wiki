@@ -33,11 +33,18 @@
     Toggle all modifier panels' expansion-states of the active object.<br>
     　<br>
 
-* **Match Display State**<br>
+* <details><summary><strong>Match Display State</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_match_display_EG.png)
+    </details>
     Match display states in viewport of all the selected objects' modifiers to the states during rendering, or vice verse.<br>
     　<br>
 
-* **Join / Apply Modifiers and Join Objects**<br>
+
+* <details><summary><strong>Join / Apply Modifiers and Join Objects</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_join_EG.png)
+    </details>
     Apply all the selected objects' modifiers, and join them into the active object.<br>
     　<br>
     　<br>
@@ -60,15 +67,31 @@
     Remove Subdivision Surface modifiers from the selected objects.<br>
     　<br>
 
-* **Set number of subdivisions when rendering**<br>
+* <details><summary><strong>Set Number of Subdivisions in Viewport</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_set_viewport_EG.png)
+    </details>
+    Set 'number of subdivisions' property of the selected objects' Subdivision Surface modifiers.<br>
+    　<br>
+
+* <details><summary><strong>Set Number of Subdivisions When Rendering</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_set_rendering_EG.png)
+    </details>
     Set 'number of subdivisions when rendering' property of the selected objects' Subdivision Surface modifiers.<br>
     　<br>
 
-* **Match number of subdivisions in viewport and rendering**<br>
+* <details><summary><strong>Match Number of Subdivisions in Viewport and Rendering</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_match_number_EG.png)
+    </details>
     Match display states in viewport of all the selected objects' modifiers to the states during rendering, or vice verse.<br>
     　<br>
 
-* **Set Optimization**<br>
+* <details><summary><strong>Set Optimization</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_set_optimize_EG.png)
+    </details>
     Set 'Optimal Display' property of the selected objects' Subdivision Surface modifiers.<br>
     　<br>
     　<br>
@@ -82,7 +105,10 @@
 
 </details>
 
-* **Set 'Preserve Volume' property**<br>
+* <details><summary><strong>Set 'Preserve Volume' property</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_set_volume_EG.png)
+    </details>
     Set 'Preserve Volume' property of the selected objects' Armature modifiers.<br>
     　<br>
     　<br>
@@ -116,11 +142,17 @@
 
 </details>
 
-* **Add Curve**<br>
+* <details><summary><strong>Add Curve</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_add_curve_EG.png)
+    </details>
     Add to the active object Curve modifier that refers to the selected curve object.<br>
     　<br>
 
-* **Add Array and Curve**<br>
+* <details><summary><strong>Add Array and Curve</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_add_array_EG.png)
+    </details>
     Add to the active object Array modifier and Curve modifier that refers to the selected curve object.<br>
     　<br>
 
@@ -162,11 +194,17 @@
     アクティブなオブジェクトにおいて、全てのモディファイアのパネル展開状態を切り替えます。<br>
     　<br>
 
-* **表示設定を同期**　　<br>
+* <details><summary><strong>表示設定を同期</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_match_display.png)
+    </details>
     選択された各オブジェクトの全てのモディファイアにおいて、ビューとレンダリングにおける表示状態をどちらかの状態に一致させます。<br>
     　<br>
 
-* **統合 / モディファイア適用 + オブジェクト統合**<br>
+* <details><summary><strong></strong>統合 / モディファイア適用 + オブジェクト統合</summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_join.png)
+    </details>
     選択された各オブジェクトにおいて全てのモディファイアを適用し、アクティブなオブジェクトに統合します。<br>
     　<br>
     　<br>
@@ -189,15 +227,31 @@
     選択された各オブジェクトのサブディビジョンサーフェスモディファイアを削除します。<br>
     　<br>
 
-* **レンダリング時の細分化数を設定**<br>
+* <details><summary><strong>ビューポートでの細分化数を設定</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_set_viewport.png)
+    </details>
+    選択された各オブジェクトのサブディビジョンサーフェスモディファイアの、ビューポートでの細分化数を設定します。<br>
+    　<br>
+
+* <details><summary><strong>レンダリング時の細分化数を設定</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_set_rendering.png)
+    </details>
     選択された各オブジェクトのサブディビジョンサーフェスモディファイアの、レンダリング時の細分化数を設定します。<br>
     　<br>
 
-* **プレビューとレンダリングの細分化数を揃える**<br>
+* <details><summary><strong>プレビューとレンダリングの細分化数を揃える</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_match_number.png)
+    </details>
     選択された各オブジェクトにおいて、サブディビジョンサーフェスモディファイアの細分化数をプレビュー時とレンダリング時のどちらかの状態に一致させます。<br>
     　<br>
 
-* **最適化表示を設定**<br>
+* <details><summary><strong>最適化表示を設定</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_set_optimize.png)
+    </details>
     選択された各オブジェクトのサブディビジョンサーフェスモディファイアの、最適化表示を設定します。<br>
     　<br>
     　<br>
@@ -212,7 +266,10 @@
 
 </details>
 
-* **「体積を維持」を設定**<br>
+* <details><summary><strong>「体積を維持」を設定</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_set_volume.png)
+    </details>
     選択された各オブジェクトのアーマチュアモディファイアの、「体積を維持」を設定します。<br>
     　<br>
     　<br>
@@ -246,11 +303,17 @@
 
 </details>
 
-* **カーブを追加**<br>
+* <details><summary><strong>カーブを追加</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_add_curve.png)
+    </details>
     アクティブなオブジェクトに対し、選択されたカーブオブジェクトを対象にしたカーブモディファイアを追加します。<br>
     　<br>
 
-* **配列複製とカーブを追加**<br>
+* <details><summary><strong>配列複製とカーブを追加</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_add_array.png)
+    </details>
     アクティブなオブジェクトに対して配列複製モディファイアを追加し、さらに選択されたカーブオブジェクトを対象にしたカーブモディファイアを追加します。<br>
     　<br>
 
