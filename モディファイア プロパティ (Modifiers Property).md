@@ -33,11 +33,11 @@
     Toggle all modifier panels' expansion-states of the active object.<br>
     　<br>
 
-* <details><summary><strong>Change Modifiers' Display in Viewport and Rendering</strong></summary>
+* <details><summary><strong>Change Display Settings</strong></summary>
 
     ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_set_display_EG.png)
     </details>
-    Change display settingsof all the selected objects' modifiers in viewport and during rendering.<br>
+    Change display settings of all the selected objects' modifiers in viewport and during rendering.<br>
     　<br>
 
 
@@ -194,7 +194,7 @@
     アクティブなオブジェクトにおいて、全てのモディファイアのパネル展開状態を切り替えます。<br>
     　<br>
 
-* <details><summary><strong>ディファイアのビューとレンダリングでの表示設定を変更</strong></summary>
+* <details><summary><strong>表示設定を変更</strong></summary>
 
     ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_set_display.png)
     </details>
