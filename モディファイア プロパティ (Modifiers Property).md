@@ -35,7 +35,7 @@
 
 * <details><summary><strong>Match Display State</strong></summary>
 
-    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_match_display_EG.png)
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_set_display_EG.png)
     </details>
     Match display states in viewport of all the selected objects' modifiers to the states during rendering, or vice verse.<br>
     　<br>
@@ -196,12 +196,12 @@
 
 * <details><summary><strong>表示設定を同期</strong></summary>
 
-    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_match_display.png)
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_set_display.png)
     </details>
     選択された各オブジェクトの全てのモディファイアにおいて、ビューとレンダリングにおける表示状態をどちらかの状態に一致させます。<br>
     　<br>
 
-* <details><summary><strong></strong>統合 / モディファイア適用 + オブジェクト統合</summary>
+* <details><summary><strong>統合 / モディファイア適用 + オブジェクト統合</strong></summary>
 
     ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modifier/SUB_join.png)
     </details>
