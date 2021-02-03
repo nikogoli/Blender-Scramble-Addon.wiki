@@ -106,18 +106,18 @@
     Copy active object's Rigid Body Constraint settings to other selected objects.<br>
     　<br>
 
-* <details><summary><strong>Reset Rigid Body Constraint's Limit Setting</strong></summary>
+* <details><summary><strong>Initialize Limit Setting</strong></summary>
 
     ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/physics/SUB_init_EG.png)
     </details>
     Initialize 'Limits' settings of the active object's rigid body constraint.<br>
     　<br>
 
-* <details><summary><strong>Reverse Rigid Body Constraint's Limit Setting</strong></summary>
+* <details><summary><strong>Invert Limit Setting</strong></summary>
 
     ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/physics/SUB_invert_EG.png)
     </details>
-    Reverse Minimum and Maximum values in the 'Limits' settings of the active object's rigid body constraint.<br>
+    Invert Minimum and Maximum values in the 'Limits' settings of the active object's rigid body constraint.<br>
     　<br>
 
 * **Set Rigid Body World's Start/End**<br>
@@ -246,14 +246,14 @@
     アクティブなオブジェクトのリジッドボディコンストレイントの設定を、他の選択オブジェクトにコピーします。<br>
     　<br>
 
-* <details><summary><strong>リジッドボディコンストレイントのリミット設定を初期化</strong></summary>
+* <details><summary><strong>リミット設定を初期化</strong></summary>
 
     ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/physics/SUB_init.png)
     </details>
     アクティブなオブジェクトのリジッドボディコンストレイントの、リミットの設定を初期化します。<br>
     　<br>
 
-* <details><summary><strong>リジッドボディコンストレイントのリミット設定を反転</strong></summary>
+* <details><summary><strong>リミット設定を反転</strong></summary>
 
     ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/physics/SUB_invert.png)
     </details>
