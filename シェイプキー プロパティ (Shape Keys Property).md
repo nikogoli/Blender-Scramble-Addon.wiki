@@ -67,14 +67,14 @@
     　<br>
 
 
-#### ◇ Functions in "List's Special Menu"
+#### ◇ ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_ListSpecial.png) Functions in "List's Special Menu"
 -----------------------------------
 
 * **Duplicate Shape Key**<br>
     Duplicate active shape key.<br>
     　<br>
 
-* <details><summary><strong>Link Shape Keys with Same Name by Driver</strong></style></summary>
+* <details><summary><strong>Link Shape Keys with Same Name by Driver</strong></summary>
 
     ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key/SUB_link_EG.png)
     </details>
@@ -160,7 +160,7 @@
     　<br>
 
 
-#### ◇ 「リストのスペシャルメニュー」の機能
+#### ◇ ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_ListSpecial.png) 「リストのスペシャルメニュー」の機能
 ---------------------------------------
 
 * **シェイプキーを複製**<br>
