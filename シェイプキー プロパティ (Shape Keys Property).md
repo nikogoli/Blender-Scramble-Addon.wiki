@@ -1,11 +1,3 @@
-> ページ内リンク　(Internal Links)
-> * [シェイプキーリストの「▼ボタン」メニューの機能　/　Functions in "▼ Button" at Shape Key List](#special)
-> * [オブジェクトデータタブの「シェイプキー」パネルの機能　/　Functions in "Shape Key" Panel at Object Tab](#panel)
-> 　　
-
-
-<h2 id="special">シェイプキーリストの「▼ボタン」メニューの機能<br>Functions in "▼ Button" at Shape Key List</h2>
-
 <details><summary><strong>English</strong></summary><div>
 
 
@@ -29,42 +21,6 @@
 * **Select Top / Bottom**<br>
     Select the top / bottom vertex groups.<br>
     　<br>
-
-
-</div></details>
-
-
-<details open="True"><summary><strong>日本語</strong></summary><div>
-
-
-### ◆ 「プロパティ」エリア > 「シェイプキー」リスト > ▼ボタン
----------------------------------------
-
-<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key_special.png)
-
-</details>
-
-* **シェイプキーを複製**<br>
-    アクティブなシェイプキーを複製します。<br>
-    　<br>
-
-* **同名のシェイプキー同士をドライバでリンク**<br>
-    選択された各オブジェクトのシェイプキーにドライバーを追加し、アクティブなオブジェクトが持つ同名のシェイプキーの値に追随させます。<br>
-    　<br>
-
-* **一番上 / 下を選択**<br>
-    一番上 / 下の頂点グループを選択します。<br>
-    　<br>
-
-
-</div></details>
-
-
-<h2 id="panel">オブジェクトデータタブの「シェイプキー」パネルの機能<br>Functions in "Shape Key" Panel at Object Data Tab</h2>
-
-<details><summary><strong>English</strong></summary><div>
 
 
 ### ◆ "Properties" Area > "Object Data" Tab > "Shape Key" Panel
@@ -112,10 +68,34 @@
     Insert zero-and-positive-value keyframes for active shape key with designated interval.<br>
     　<br>
 
+
 </div></details>
 
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「プロパティ」エリア > 「シェイプキー」リスト > ▼ボタン
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key_special.png)
+
+</details>
+
+* **シェイプキーを複製**<br>
+    アクティブなシェイプキーを複製します。<br>
+    　<br>
+
+* **同名のシェイプキー同士をドライバでリンク**<br>
+    選択された各オブジェクトのシェイプキーにドライバーを追加し、アクティブなオブジェクトが持つ同名のシェイプキーの値に追随させます。<br>
+    　<br>
+
+* **一番上 / 下を選択**<br>
+    一番上 / 下の頂点グループを選択します。<br>
+    　<br>
+
 
 
 ### ◆ 「プロパティ」エリア > 「オブジェクトデータ」タブ > 「シェイプキー」パネル
