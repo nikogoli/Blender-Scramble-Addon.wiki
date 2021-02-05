@@ -10,7 +10,7 @@
 
 </details>
 
-#### Functions on Panel
+#### ◇ Functions on Panel
 ------------------------------------------
 
 * ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_SortName.png) **Sort Vertex Groups by Name**<br>
@@ -35,7 +35,7 @@
     　<br>
 
 
-#### ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_ListSpecial.png) Functions in "List's Special Menu"
+#### ◇ ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_ListSpecial.png) Functions in "List's Special Menu"
 -----------------------------------------------------
 
 * **Add Mirrored Vertex Group**<br>
@@ -56,7 +56,7 @@
     　<br>
 
 
-#### ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Cancel.png) Functions in "Remove Vertex/Groups" Menu
+#### ◇ ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Cancel.png) Functions in "Remove Vertex/Groups" Menu
 ---------------------------------------
 
 * <details><summary><strong>Remove Groups with Specific Name</strong></summary>
@@ -102,7 +102,7 @@
 </details>
 
 
-#### パネル上の機能
+#### ◇ パネル上の機能
 -----------------------------------------
 
 * ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_SortName.png) **頂点グループをソート：名前**<br>
@@ -127,7 +127,7 @@
     　<br>
 
 
-#### ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_ListSpecial.png)「リストのスペシャルメニュー」の機能
+#### ◇ ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_ListSpecial.png)「リストのスペシャルメニュー」の機能
 ---------------------------------------------
 
 * **頂点グループの反転したコピーを追加**<br>
@@ -149,7 +149,7 @@
 
 
 
-#### ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Cancel.png)「頂点/頂点グループ削除」メニューの機能
+#### ◇ ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Cancel.png)「頂点/頂点グループ削除」メニューの機能
 ---------------------------------------
 
 * <details><summary><strong>特定の名前の頂点グループを削除</strong></summary>
