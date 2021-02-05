@@ -13,11 +13,11 @@
 #### Functions on Panel
 ------------------------------------------
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_SortName.png)**Sort Vertex Groups by Name**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_SortName.png) **Sort Vertex Groups by Name**<br>
     Sort vertex groups based on their names.<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_BoneIcon.png)**Sort Vertex Groups by Bone-Hierarchy**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_BoneIcon.png) **Sort Vertex Groups by Bone-Hierarchy**<br>
     Sort vertex groups based on their referencing bones' hierarchy.<br>
     　<br>
 
@@ -31,6 +31,7 @@
 
 * **With Selected Vetices**<br>
     Create a new vertex group which selected vertices are assigned to.<br>
+    　<br>
     　<br>
 
 
@@ -51,6 +52,7 @@
 
 * **Move to Top / Bottom**<br>
     Move the active vertex groups to top / bottom.<br>
+    　<br>
     　<br>
 
 
@@ -89,7 +91,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/vert_group/BASE_vertex_group.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/vertex_group/BASE_vertex_group.png)
 
 </details>
 
@@ -97,11 +99,11 @@
 #### パネル上の機能
 -----------------------------------------
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_SortName.png)**頂点グループをソート：名前**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_SortName.png) **頂点グループをソート：名前**<br>
     名前を基準にして頂点グループを並べ替えます。<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_BoneIcon.png)**頂点グループをソート：ボーンの階層**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_BoneIcon.png) **頂点グループをソート：ボーンの階層**<br>
     ボーンの階層を基準にして頂点グループを並べ替えます。<br>
     　<br>
 
@@ -116,7 +118,7 @@
 * **反転コピー追加**<br>
     アクティブな頂点グループについて、ウェイトおよび名前を反転したコピーを追加します。<br>
     　<br>
-
+    　<br>
 
 
 #### ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_ListSpecial.png)「リストのスペシャルメニュー」の機能
@@ -136,6 +138,7 @@
 
 * **一番上 / 下に移動**<br>
     アクティブな頂点グループを一番上 / 下へ移動させます。<br>
+    　<br>
     　<br>
 
 
