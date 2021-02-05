@@ -59,7 +59,10 @@
 #### ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Cancel.png) Functions in "Remove Vertex/Groups" Menu
 ---------------------------------------
 
-* **Remove Groups with Specific Name**<br>
+* <details><summary>Remove Groups with Specific Name</summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/vertex_group/SUB_remove_name_EG.png)
+    </details>
     Remove all vertex groups that contain a designated text.<br>
     　<br>
 
@@ -75,7 +78,10 @@
     Normalize all weights of all vertex groups.<br>
     　<br>
 
-* **Remove Low-Weight Vertices**<br>
+* <details><summary>Remove Low-Weight Vertices</summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/vertex_group/SUB_remove_low_weight_EG.png)
+    </details>
     Remove vertices which weights are below a limit from the active vertex group.<br>
     　<br>
 
@@ -146,7 +152,10 @@
 #### ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Cancel.png)「頂点/頂点グループ削除」メニューの機能
 ---------------------------------------
 
-* **特定の名前の頂点グループを削除**<br>
+* <details><summary>特定の名前の頂点グループを削除</summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/vertex_group/SUB_remove_name.png)
+    </details>
     指定した文字列が名前に含まれている頂点グループを全て削除します。<br>
     　<br>
 
@@ -162,7 +171,10 @@
     全ての頂点グループのウェイトを正規化します。<br>
     　<br>
 
-* **ウェイトが小さい頂点を除去**<br>
+* <details><summary>ウェイトが小さい頂点を除去</summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/vertex_group/SUB_remove_low_weight.png)
+    </details>
     アクティブな頂点グループにおいて、ウェイトが指定値より小さい頂点を除去します。<br>
     　<br>
 
