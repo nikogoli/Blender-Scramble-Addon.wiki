@@ -23,24 +23,6 @@
     　<br>
 
 
-#### ◇ Functions on Panel
------------------------------------
-
-
-* **Duplicate Shape Key**<br>
-    Duplicate active shape key.<br>
-    　<br>
-
-* **Link Shape Keys with Same Name by Driverr**<br>
-    Add drivers to selected objects' shape keys, and make them follow the active object's shape keys with same name.<br>
-    　<br>
-
-* **Select Top / Bottom**<br>
-    Select the top / bottom vertex groups.<br>
-    　<br>
-    　<br>
-
-
 #### ◇ Functions in "Merge Shape Keys" Menu
 -----------------------------------
 
@@ -69,13 +51,41 @@
     Insert keyframe for all shapes' values on the current frame.<br>
     　<br>
 
-* **Insert Keyframes for Each with Interval**<br>
+* <details><summary><strong>Insert Keyframes for Each with Interval</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key/SUB_insert_each_EG.png)
+    </details>
     Insert zero-and-positive-value keyframes for each shape keys with designated interval.<br>
     　<br>
 
-* **Insert Keyframe for Active with Interval**<br>
+* <details><summary><strong>Insert Keyframe for Active with Interval</strong></style></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key/SUB_insert_active_EG.png)
+    </details>
     Insert zero-and-positive-value keyframes for active shape key with designated interval.<br>
     　<br>
+    　<br>
+
+
+#### ◇ Functions in "List's Special Menu"
+-----------------------------------
+
+* **Duplicate Shape Key**<br>
+    Duplicate active shape key.<br>
+    　<br>
+
+* <details><summary><strong>Link Shape Keys with Same Name by Driver</strong></style></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key/SUB_link_EG.png)
+    </details>
+    Add drivers to selected objects' shape keys, and make them follow the active object's shape keys with same name.<br>
+    　<br>
+
+* **Select Top / Bottom**<br>
+    Select the top / bottom vertex groups.<br>
+    　<br>
+    　<br>
+
 
 </div></details>
 
@@ -96,11 +106,11 @@
 #### ◇ パネル上の機能
 ---------------------------------------
 
-* [](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Show.png) **全シェイプを有効化**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Show.png) **全シェイプを有効化**<br>
     全てのシェイプキーを有効化します。<br>
     　<br>
 
-* [](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Hide.png) **全シェイプを無効化**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Hide.png) **全シェイプを無効化**<br>
     全てのシェイプキーを無効化します。<br>
     　<br>
     　<br>
@@ -134,11 +144,17 @@
     現在のフレームにおいて、それぞれのシェイプの値にキーフレームを挿入します。<br>
     　<br>
 
-* **一定の間隔で各シェイプにキーフレームを挿入**<br>
+* <details><summary><strong>一定の間隔で各シェイプにキーフレームを挿入</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key/SUB_insert_each.png)
+    </details>
     それぞれのシェイプキーについて、指定した間隔で0と正の値のキーフレームを挿入します。<br>
     　<br>
 
-* **一定の間隔でアクティブなシェイプにキーフレームを挿入**<br>
+* <details><summary><strong>一定の間隔でアクティブなシェイプにキーフレームを挿入</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key/SUB_insert_active.png)
+    </details>
     アクティブなシェイプキーに対して、指定した間隔で0と正の値のキーフレームを挿入します。<br>
     　<br>
     　<br>
@@ -151,7 +167,10 @@
     アクティブなシェイプキーを複製します。<br>
     　<br>
 
-* **同名のシェイプキー同士をドライバでリンク**<br>
+* <details><summary><strong>同名のシェイプキー同士をドライバでリンク</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shape_key/SUB_link.png)
+    </details>
     選択された各オブジェクトのシェイプキーにドライバーを追加し、アクティブなオブジェクトが持つ同名のシェイプキーの値に追随させます。<br>
     　<br>
 
