@@ -29,11 +29,11 @@
 
 </details>
 
-* **Show bone in the bone group**<br>
+* **Show / Hide bones in the active bone group**<br>
     Show or hide the bones in the active Bone Group.<br>
     　<br>
 
-* **Show only bone in the bones group**<br>
+* **Show / Hide only bones in the active bones group**<br>
     Show or hide ONLY the bones in the active Bone Group.<br>
     　<br>
 
@@ -91,11 +91,11 @@
 
 </details>
 
-* **このボーングループのボーンを表示**<br>
+* **アクティブなグループのボーンを表示 / 隠す**<br>
     アクティブなボーングループのボーンを表示、もしくは隠します。<br>
     　<br>
 
-* **このボーングループのボーンのみ表示**<br>
+* **アクティブなグループのボーンのみ表示 / 隠す**<br>
     アクティブなボーングループのボーンのみを表示、もしくはそれらのボーンのみを隠します。<br>
     　<br>
 
@@ -113,7 +113,7 @@
     アクティブなポーズライブラリのポーズを上下に移動します。<br>
     　<br>
 
-* **ポーズライブラリのポーズを最上部 / 最下部へ**<br>
+* **ポーズライブラリのポーズを最上段 / 最下段へ**<br>
     アクティブなポーズライブラリのポーズを一番上、もしくは一番下へ移動させます。<br>
     　<br>
 
