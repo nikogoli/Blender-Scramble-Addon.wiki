@@ -4,7 +4,7 @@
 ---------------------------------------
 <details open="True"><summary>Buttons' positions (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_name_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/BASE_bone_context_EG.png)
 
 </details>
 
@@ -28,7 +28,7 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_IK_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/BASE_bone_ik_EG.png)
 
 </details>
 
@@ -55,12 +55,12 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_relations_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/BASE_bone_relation_EG.png)
 
 </details>
 
 * **Copy Relations Settings**<br>
-    Copy axtive bone's relations settings to other selected bones.<br>
+    Copy active bone's relations settings to other selected bones.<br>
     　<br>
 
 
@@ -70,7 +70,7 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_trans_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/BASE_bone_transform_EG.png)
 
 </details>
 
@@ -94,7 +94,7 @@
 
 <details open="True"><summary>ボタンの位置(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_name.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/BASE_bone_context.png)
 
 </details>
 
@@ -118,7 +118,7 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_IK.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/BASE_bone_ik.png)
 
 </details>
 
@@ -147,7 +147,7 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_relations.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/BASE_bone_relation.png)
 
 </details>
 
@@ -162,7 +162,7 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_trans.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/BASE_bone_transform.png)
 
 </details>
 
@@ -174,5 +174,4 @@
     アクティブなボーンの位置・回転・スケールのロック設定を、他の選択ボーンにコピーします<br>
     　<br>
 
-</div>
-</details>
+</div></details>
