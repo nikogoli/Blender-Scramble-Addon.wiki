@@ -23,47 +23,6 @@
     　<br>
 
 
-### ◆"Properties" Area > "Bone" Tab > "Inverse Kinematics" Panel
----------------------------------------
-
-<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/BASE_bone_ik_EG.png)
-
-</details>
-
-* **Reverse min & max**<br>
-    Choose axes and reverse their minimum and maximum angles for IK Limit.<br>
-    　<br>
-
-* **Copy to other axes**<br>
-    Choose an axis and copy its IK settings to other axes.<br>
-    (Enabled only when IK settings are changed)<br>
-    　<br>
-
-* **Reset IK Settings**<br>
-    Reset all of IK settings.<br>
-    　<br>
-
-* **Copy IK Setting to selected bones**<br>
-    Copy active bone's IK settings to other selected bones.<br>
-    　<br>
-
-
-### ◆"Properties" Area > "Bone" Tab > "Relations" Panel
----------------------------------------
-
-<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/BASE_bone_relation_EG.png)
-
-</details>
-
-* **Copy Relations Settings**<br>
-    Copy active bone's relations settings to other selected bones.<br>
-    　<br>
-
-
 ### ◆"Properties" Area > "Bone" Tab > "Transform" Panel
 
 ---------------------------------------
@@ -78,12 +37,68 @@
     Copy active bone's location / rotation / scale to other selected bones.<br>
     　<br>
 
-* **Copy Transform Locks Settings**<br>
+* <details><summary><strong>Copy Transform Locks Settings</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/SUB_copy_transform_EG.png)
+    </details>
     Copy active bone's lock of location / rotation / scale to other selected bones.<br>
     　<br>
 
-</div></details>
 
+### ◆"Properties" Area > "Bone" Tab > "Relations" Panel
+---------------------------------------
+
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/BASE_bone_relation_EG.png)
+
+</details>
+
+* <details><summary><strong>Copy Relations Settings</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/SUB_copy_relation_EG.png)
+    </details>
+    Copy active bone's relations settings to other selected bones.<br>
+    　<br>
+
+
+
+### ◆"Properties" Area > "Bone" Tab > "Inverse Kinematics" Panel
+---------------------------------------
+
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/BASE_bone_ik_EG.png)
+
+</details>
+
+* <details><summary><strong>Reverse min & max</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/SUB_invert_ik_EG.png)
+    </details>
+    Choose axes and reverse their minimum and maximum angles for IK Limit.<br>
+    　<br>
+
+* <details><summary><strong>Copy to other axes</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/SUB_copy_ik_EG.png)
+    </details>
+    Choose an axis and copy its IK settings to other axes.<br>
+    　<br>
+
+* **Reset IK Settings**<br>
+    Reset all of IK settings.<br>
+    　<br>
+
+* <details><summary><strong>Copy IK Setting to selected bones</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/SUB_copy_settings_EG.png)
+    </details>
+    Copy active bone's IK settings to other selected bones.<br>
+    　<br>
+
+
+</div></details>
 
 
 
@@ -113,49 +128,6 @@
     　<br>
 
 
-### ◆「プロパティ」エリア > 「ボーン」タブ > 「インバースキネマティクス (IK)」パネル
----------------------------------------
-
-<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/BASE_bone_ik.png)
-
-</details>
-
-* **最大/最小を反転**<br>
-    軸を選び、その軸におけるIK制限の最小角と最大角を反転させます。<br>
-    <br>
-    　<br>
-
-* **他軸にコピー**<br>
-    軸を選び、その軸のIK設定を他の軸にコピーします。<br>
-    ( IK設定が初期状態でないときのみ可能 )<br>
-    <br>
-    　<br>
-
-* **IK設定をリセット**<br>
-    全てのIK設定を初期化します。<br>
-    　<br>
-
-* **IK設定を他の選択ボーンにコピー**<br>
-    アクティブなボーンのIK設定を、他の選択ボーンにコピーします。<br>
-    　<br>
-
-
-### ◆「プロパティ」エリア > 「ボーン」タブ > 「関係」パネル
----------------------------------------
-
-<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/BASE_bone_relation.png)
-
-</details>
-
-* **関係設定をコピー**<br>
-    アクティブなボーンの関係設定を、他の選択ボーンにコピーします。<br>
-    　<br>
-
-
 ### ◆「プロパティ」エリア > 「ボーン」タブ > 「トランスフォーム」パネル
 
 ---------------------------------------
@@ -170,8 +142,67 @@
     アクティブなボーンの位置・回転・スケールを、他の選択ボーンにコピーします。<br>
     　<br>
 
-* **トランスフォームのロック設定をコピー**<br>
+* <details><summary><strong>トランスフォームのロック設定をコピー</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/SUB_copy_transform.png)
+    </details>
     アクティブなボーンの位置・回転・スケールのロック設定を、他の選択ボーンにコピーします<br>
     　<br>
+
+
+### ◆「プロパティ」エリア > 「ボーン」タブ > 「関係」パネル
+---------------------------------------
+
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/BASE_bone_relation.png)
+
+</details>
+
+* <details><summary><strong>関係設定をコピー</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/SUB_copy_relation.png)
+    </details>
+    アクティブなボーンの関係設定を、他の選択ボーンにコピーします。<br>
+    　<br>
+
+
+
+### ◆「プロパティ」エリア > 「ボーン」タブ > 「インバースキネマティクス (IK)」パネル
+---------------------------------------
+
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/BASE_bone_ik.png)
+
+</details>
+
+* <details><summary><strong>最大/最小を反転</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/SUB_invert_ik.png)
+    </details>
+    軸を選び、その軸におけるIK制限の最小角と最大角を反転させます。<br>
+    <br>
+    　<br>
+
+* <details><summary><strong>他軸にコピー</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/SUB_copy_ik.png)
+    </details>
+    軸を選び、その軸のIK設定を他の軸にコピーします。<br>
+    <br>
+    　<br>
+
+* **IK設定をリセット**<br>
+    全てのIK設定を初期化します。<br>
+    　<br>
+
+* <details><summary><strong>IK設定を他の選択ボーンにコピー</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone/SUB_copy_settings.png)
+    </details>
+    アクティブなボーンのIK設定を、他の選択ボーンにコピーします。<br>
+    　<br>
+
 
 </div></details>
