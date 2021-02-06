@@ -5,7 +5,7 @@
 
 <details open="True"><summary>Buttons' positions (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_const/BASE_bone_const_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_const/BASE_bone_constraint_EG.png)
 
 </details>
 
@@ -37,7 +37,7 @@
 
 <details open="True"><summary>ボタンの位置(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_const/BASE_bone_const.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_const/BASE_bone_constraint.png)
 
 </details>
 
