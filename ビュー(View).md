@@ -259,15 +259,19 @@
     マウスカーソルの下のZ深度の位置をビューの中心にします。<br>
     　<br>
 
-* **マウス位置を視点の中心に & 3Dカーソルを移動**<br>
+* **マウス位置を視点の中心に& 3Dカーソルを移動**<br>
     マウス位置がビューの中心になるように視点を移動し、3Dカーソルをマウス位置へ移動します。<br>
     　<br>
 
-* <details><summary><strong>マウス位置を視点の中心に & オブジェクトを選択</strong></summary>
-
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/view/SUB_view_align.png)
-    </details>
+* **マウス位置を視点の中心に & オブジェクトを選択**<br>
     マウス位置のオブジェクトを選択し、ビューの中心になるように視点を移動します。<br>
+    　<br>
+
+* <details><summary><strong>アクティブな面に視点を揃える</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/view/SUB_align_active.png)
+    </details>
+    アクティブな面の法線の向きに基づいて、視点の角度を決定します。<br>
     　<br>
 
 
