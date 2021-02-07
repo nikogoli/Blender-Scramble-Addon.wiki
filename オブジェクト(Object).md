@@ -74,7 +74,7 @@
 
 * <details><summary><strong>Separated Copy</strong></summary>
 
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_add_separeted_EG.png)
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_add_separated_EG.png)
     </details>
     Add the active mesh's copy separated into parts based on its vertex groups.<br>
     　<br>
@@ -128,7 +128,7 @@
 
 * <details><summary><strong>Show Hidden Objects (without selecting)</strong></summary>
 
-    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_show_hideen_EG.png)
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_show_hidden_EG.png)
     </details>
     Show hidden objects without selecting.<br>
     　<br>
@@ -140,8 +140,7 @@
     Invert display states of objects and/or collections.<br>
     　<br>
 
-* **Hide Objects (Specific Type)**<br>
-    <details><summary><strong>Hide Objects (Except Specific Type)</strong></summary>
+* <details><summary><strong>Hide Objects (Specific Type) / Hide Objects (Except Specific Type)</strong></summary>
 
     ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_hide_type_EG.png)
     </details>
@@ -344,7 +343,6 @@
 * **Change Object's Name to Data's Name**<br>
     Change the object's name to the same as its data's name.<br>
     　<br>
-    　<br>
 
 * **Change Data's Name to Object's Name**<br>
     Change the data's name to the same as its object's name.<br>
@@ -430,7 +428,7 @@
 
 * <details><summary><strong>分割されたコピー</strong></summary>
 
-    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_add_separated_.png)
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_add_separated.png)
     </details>
     アクティブなメッシュの、頂点グループごとに分割されたコピーを作成します。<br>
     　<br>
@@ -496,8 +494,7 @@
     オブジェクトやコレクションの表示状態を反転させます。<br>
     　<br>
 
-* **オブジェクトを隠す (特定のタイプ)**<br>
-    <details><summary><strong>オブジェクトを隠す (特定のタイプ以外)</strong></summary>
+* <details><summary><strong>オブジェクトを隠す (特定のタイプ) / オブジェクトを隠す (特定のタイプ以外)</strong></summary>
 
     ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_hide_type.png)
     </details>
