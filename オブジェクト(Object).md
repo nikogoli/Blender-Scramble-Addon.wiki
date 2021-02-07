@@ -1,6 +1,57 @@
 <details><summary><strong>English</strong></summary><div>
 
 
+### ◆ "3D Viewport" Area > "Select" Menu
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_select_EG.png)
+
+</details>
+
+* **Select Mesh with Face**<br>
+    Select objects which meshes have more than one face.<br>
+    　<br>
+
+* **Select Mesh with Only Edges**<br>
+    Select objects which meshes have only edges.<br>
+    　<br>
+
+* **Select Mesh with Only Vertices**<br>
+    Select objects which meshes have only vertices<br>
+    　<br>
+
+* **Select Mesh with No Vertex**<br>
+    Select objects which meshes have no vertex.<br>
+    　<br>
+
+* **Select (Object Size)**<br>
+    Select objects based on their size.<br>
+    　<br>
+
+* **Select Objects Sharing Same Name**<br>
+    Select objects which names are same as active object except dot-number.<br>
+    　<br>
+
+* **Select Objects All Materials are Same**<br>
+    Select objects which have exactly the same materials as active object.<br>
+    　<br>
+
+* **Select Objects All Modifiers are Same**<br>
+    Select objects which have exactly the same modifiers as active object.<br>
+    　<br>
+
+* **Select Objects with Same Number of Subdivisions**<br>
+    Select objects which use same number of subdivisions in viewport of subdivision surface modifier as active object.<br>
+    　<br>
+
+* **Select Objects Referring Same Armature**<br>
+    Select objects which refer the same armature object as active object.<br>
+    　<br>
+
+
+
 ### ◆ "3D Viewport" Area > "Add" Menu > "Mesh" Menu
 ---------------------------------------
 
@@ -23,7 +74,7 @@
     　<br>
 
 
-### ◆ "3D Viewport" Area > "Object" Menu
+### ◆ "3D Viewport" Area > "Object" Menu > "Change Properties" Menu
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
@@ -57,6 +108,29 @@
     　<br>
 
 
+### ◆ "3D Viewport" Area > "Object" Menu > "Show/Hide" Menu
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_show_EG.png)
+
+</details>
+
+* **Show Hidden Objects (without selecting)**<br>
+    Show hidden objects without selecting.<br>
+    　<br>
+
+* **Invert Show / Hide**<br>
+    Invert display states of objects and/or collections.<br>
+    　<br>
+
+* **Hide Objects (Specific Type)**<br>
+    **Hide Objects (Except Specific Type)**<br>
+    Hide specific type or the other types' objects.<br>
+    　<br>
+
+
 ### ◆ "3D Viewport" Area > "Object" Menu > "Make Links" Menu (Ctrl + L Key)
 ---------------------------------------
 
@@ -86,28 +160,6 @@
     Add constraint to selected armatures so that they follow to active armature.<br>
     　<br>
 
-
-### ◆ "3D Viewport" Area > "Object" Menu > "Show/Hide" Menu
----------------------------------------
-
-<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_show_EG.png)
-
-</details>
-
-* **Show Hidden Objects (without selecting)**<br>
-    Show hidden objects without selecting.<br>
-    　<br>
-
-* **Invert Show / Hide**<br>
-    Invert display states of objects and/or collections.<br>
-    　<br>
-
-* **Hide Objects (Specific Type)**<br>
-    **Hide Objects (Except Specific Type)**<br>
-    Hide specific type or the other types' objects.<br>
-    　<br>
 
 
 ### ◆ "3D View" Area > "Object" Mode > Context Menu (W Key)
@@ -238,62 +290,62 @@
     Change the data's name to the same as its object's name.<br>
     　<br>
 
-
-
-### ◆ "3D Viewport" Area > "Select" Menu
----------------------------------------
-
-<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_select_EG.png)
-
-</details>
-
-* **Select Mesh with Face**<br>
-    Select objects which meshes have more than one face.<br>
-    　<br>
-
-* **Select Mesh with Only Edges**<br>
-    Select objects which meshes have only edges.<br>
-    　<br>
-
-* **Select Mesh with Only Vertices**<br>
-    Select objects which meshes have only vertices<br>
-    　<br>
-
-* **Select Mesh with No Vertex**<br>
-    Select objects which meshes have no vertex.<br>
-    　<br>
-
-* **Select (Object Size)**<br>
-    Select objects based on their size.<br>
-    　<br>
-
-* **Select Objects Sharing Same Name**<br>
-    Select objects which names are same as active object except dot-number.<br>
-    　<br>
-
-* **Select Objects All Materials are Same**<br>
-    Select objects which have exactly the same materials as active object.<br>
-    　<br>
-
-* **Select Objects All Modifiers are Same**<br>
-    Select objects which have exactly the same modifiers as active object.<br>
-    　<br>
-
-* **Select Objects with Same Number of Subdivisions**<br>
-    Select objects which use same number of subdivisions in viewport of subdivision surface modifier as active object.<br>
-    　<br>
-
-* **Select Objects Referring Same Armature**<br>
-    Select objects which refer the same armature object as active object.<br>
-    　<br>
-
 </div></details>
 
 
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「3Dビューポート」エリア > 「選択」メニュー
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_select.png)
+
+</details>
+
+* **面を持つメッシュを選択**<br>
+    1つ以上の面を持つメッシュオブジェクトを選択します。<br>
+    　<br>
+
+* **辺のみのメッシュを選択**<br>
+    辺のみのメッシュオブジェクトを選択します。<br>
+    　<br>
+
+* **頂点のみのメッシュを選択**<br>
+    頂点のみのメッシュオブジェクトを選択します。<br>
+    　<br>
+
+* **頂点が無いメッシュ**<br>
+    頂点が無く空のメッシュオブジェクトを選択します。<br>
+    　<br>
+
+* **選択 (オブジェクトの大きさ)**<br>
+    大きさに基づいてオブジェクトを選択します。<br>
+    　<br>
+
+* **同じ名前を共有するオブジェクトを選択**<br>
+    アクティブなオブジェクトと名前のドット付き番号以外の部分が同じオブジェクトを選択します。<br>
+    　<br>
+
+* **保有するマテリアルが全て同じオブジェクトを選択**<br>
+    アクティブなオブジェクトと保有するマテリアルが全て同じオブジェクトを選択します。<br>
+    　<br>
+
+* **保有するモディファイアが全て同じオブジェクト**<br>
+    アクティブなオブジェクトと保有するモディファイアが全て同じオブジェクトを選択します。<br>
+    　<br>
+
+* **サブサーフの細分化数が同じオブジェクト**<br>
+    アクティブなオブジェクトとサブディビジョンサーフェスのビューポートでの細分化数が同じオブジェクトを選択します。<br>
+    　<br>
+
+* **参照するアーマチュアが同じオブジェクト**<br>
+    アクティブなオブジェクトと同じアーマチュアオブジェクトを参照しているオブジェクトを選択します。<br>
+    　<br>
+
 
 
 ### ◆ 「3Dビューポート」エリア > 「追加」メニュー > 「メッシュ」メニュー
@@ -318,7 +370,7 @@
     　<br>
 
 
-### ◆ 「3Dビューポート」エリア > 「オブジェクト」メニュー
+### ◆ 「3Dビューポート」エリア > 「オブジェクト」メニュー > 「プロパティを変更」メニュー
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -352,6 +404,29 @@
     　<br>
 
 
+### ◆ 「3Dビューポート」エリア > 「オブジェクト」メニュー > 「表示/隠す」メニュー
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_show.png)
+
+</details>
+
+* **隠したオブジェクトを表示 (非選択)**<br>
+    隠していたオブジェクトを非選択状態で表示します。<br>
+    　<br>
+
+* **表示 / 隠すを反転**<br>
+    オブジェクトやコレクションの表示状態を反転させます。<br>
+    　<br>
+
+* **オブジェクトを隠す (特定のタイプ)**<br>
+    **オブジェクトを隠す (特定のタイプ以外)**<br>
+    指定したタイプやそれ以外のタイプのオブジェクトを隠します。<br>
+    　<br>
+
+
 ### ◆ 「3Dビューポート」エリア > 「オブジェクト」メニュー > 「リンク作成」メニュー (Ctrl + Lキー)
 ---------------------------------------
 
@@ -382,30 +457,7 @@
     　<br>
 
 
-### ◆ 「3Dビューポート」エリア > 「オブジェクト」メニュー > 「表示/隠す」メニュー
----------------------------------------
-
-<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_show.png)
-
-</details>
-
-* **隠したオブジェクトを表示 (非選択)**<br>
-    隠していたオブジェクトを非選択状態で表示します。<br>
-    　<br>
-
-* **表示 / 隠すを反転**<br>
-    オブジェクトやコレクションの表示状態を反転させます。<br>
-    　<br>
-
-* **オブジェクトを隠す (特定のタイプ)**<br>
-    **オブジェクトを隠す (特定のタイプ以外)**<br>
-    指定したタイプやそれ以外のタイプのオブジェクトを隠します。<br>
-    　<br>
-
-
-### ◆ 「3Dビューポート」エリア > コンテクストメニュー (Wキー)
+### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > コンテクストメニュー (Wキー)
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -529,57 +581,6 @@
 
 * **データ名をオブジェクト名に揃える**<br>
     データ名をオブジェクト名と同じ名前に変更します。<br>
-    　<br>
-
-
-
-### ◆ 「3Dビューポート」エリア > 「選択」メニュー
----------------------------------------
-
-<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_select.png)
-
-</details>
-
-* **面を持つメッシュを選択**<br>
-    1つ以上の面を持つメッシュオブジェクトを選択します。<br>
-    　<br>
-
-* **辺のみのメッシュを選択**<br>
-    辺のみのメッシュオブジェクトを選択します。<br>
-    　<br>
-
-* **頂点のみのメッシュを選択**<br>
-    頂点のみのメッシュオブジェクトを選択します。<br>
-    　<br>
-
-* **頂点が無いメッシュ**<br>
-    頂点が無く空のメッシュオブジェクトを選択します。<br>
-    　<br>
-
-* **選択 (オブジェクトの大きさ)**<br>
-    大きさに基づいてオブジェクトを選択します。<br>
-    　<br>
-
-* **同じ名前を共有するオブジェクトを選択**<br>
-    アクティブなオブジェクトと名前のドット付き番号以外の部分が同じオブジェクトを選択します。<br>
-    　<br>
-
-* **保有するマテリアルが全て同じオブジェクトを選択**<br>
-    アクティブなオブジェクトと保有するマテリアルが全て同じオブジェクトを選択します。<br>
-    　<br>
-
-* **保有するモディファイアが全て同じオブジェクト**<br>
-    アクティブなオブジェクトと保有するモディファイアが全て同じオブジェクトを選択します。<br>
-    　<br>
-
-* **サブサーフの細分化数が同じオブジェクト**<br>
-    アクティブなオブジェクトとサブディビジョンサーフェスのビューポートでの細分化数が同じオブジェクトを選択します。<br>
-    　<br>
-
-* **参照するアーマチュアが同じオブジェクト**<br>
-    アクティブなオブジェクトと同じアーマチュアオブジェクトを参照しているオブジェクトを選択します。<br>
     　<br>
 
 
