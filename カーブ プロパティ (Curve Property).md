@@ -10,7 +10,10 @@
 
 </details>
 
-* **Copy Shape Settings**<br>
+* <details><summary><strong>Copy Shape Settings</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve/SUB_copy_shape_EG.png)
+    </details>
     Copy active curve's shape settings to other selected curves.<br>
     　<br>
 
@@ -24,7 +27,10 @@
 
 </details>
 
-* **Copy Geometry Settings**<br>
+* <details><summary><strong>Copy Geometry Settings</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve/SUB_copy_geometry_EG.png)
+    </details>
     Copy active curve's geometry settings to other selected curves.<br>
     　<br>
 
@@ -42,7 +48,10 @@
     Activate the taper object of this curve.<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_CurveIcon.png) **Change Curve Object's Resolution: Taper object**<br>
+* <details><summary><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_CurveIcon.png"> <strong>Change Curve Object's Resolution: Taper object</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve/SUB_resolution_EG.png)
+    </details>
     Change curve's resolution witch used as taper object.<br>
     　<br>
 
@@ -50,7 +59,10 @@
     Activate the bevel object of this curve.<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_CurveIcon.png) **Change Curve Object's Resolution: Bevel object**<br>
+* <details><summary><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_CurveIcon.png"> <strong>Change Curve Object's Resolution: Bevel object</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve/SUB_resolution_EG.png)
+    </details>
     Change curve's resolution witch used as bevel object.<br>
     　<br>
 
@@ -71,7 +83,10 @@
 
 </details>
 
-* **シェイプ設定をコピー**<br>
+* <details><summary><strong>シェイプ設定をコピー</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve/SUB_copy_shape.png)
+    </details>
     アクティブなカーブのシェイプ設定を、他の選択カーブにコピーします。<br>
     　<br>
 
@@ -85,16 +100,19 @@
 
 </details>
 
-* **ジオメトリ設定をコピー**<br>
+* <details><summary><strong>ジオメトリ設定をコピー</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve/SUB_copy_geometry.png)
+    </details>
     アクティブなカーブオブジェクトのジオメトリパネルの設定を、他の選択カーブにコピーします。<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Taper.png) **テーパー親をアクティブに**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Taper.png) **カーブの使用者をアクティブに：テーパー**<br>
     このカーブをテーパーオブジェクトとして使っているカーブをアクティブにします。<br>
     複数のカーブに使用されている場合はエラーとなります。<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bevel.png) **ベベル親をアクティブに**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bevel.png) **カーブの使用者をアクティブに：ベベル**<br>
     このカーブをテーパーオブジェクトとして使っているカーブオブジェクトをアクティブにします。<br>
     複数のカーブに使用されている場合はエラーとなります。<br>
     　<br>
@@ -103,7 +121,10 @@
     テーパーオブジェクトに設定されているカーブをアクティブにします。<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_CurveIcon.png) **カーブオブジェクトの解像度を変更：テーパー**<br>
+* <details><summary><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_CurveIcon.png"> <strong>カーブオブジェクトの解像度を変更：テーパー</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve/SUB_resolution.png)
+    </details>
     テーパーに使用されているカーブの解像度を変更します。<br>
     　<br>
 
@@ -111,7 +132,10 @@
     ベベルオブジェクトに設定されているカーブをアクティブにします。<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_CurveIcon.png) **カーブオブジェクトの解像度を変更：ベベル**<br>
+* <details><summary><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_CurveIcon.png"> <strong>カーブオブジェクトの解像度を変更：ベベル</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve/SUB_resolution.png)
+    </details>
     ベベルに使用されているカーブの解像度を変更します。<br>
     　<br>
 
