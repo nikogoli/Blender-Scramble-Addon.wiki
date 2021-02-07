@@ -26,7 +26,10 @@
     Select objects which meshes have no vertex.<br>
     　<br>
 
-* **Select (Object Size)**<br>
+* <details><summary><strong>Select (Object Size)</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_select_size_EG.png)
+    </details>
     Select objects based on their size.<br>
     　<br>
 
@@ -69,7 +72,10 @@
     Add a mesh composed of only one vertex at the 3D cursor's location.<br>
     　<br>
 
-* **Separated Copy**<br>
+* <details><summary><strong>Separated Copy</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_add_separeted_EG.png)
+    </details>
     Add the active mesh's copy separated into parts based on its vertex groups.<br>
     　<br>
 
@@ -87,7 +93,10 @@
     Deletes all selected objects without displaying the confirmation message.<br>
     　<br>
 
-* **Apply Modifiers and Join Objects**<br>
+* <details><summary><strong>Apply Modifiers and Join Objects</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_join_EG.png)
+    </details>
     Apply all the selected objects' modifiers, and join them into the active object.<br>
     　<br>
 
@@ -117,16 +126,25 @@
 
 </details>
 
-* **Show Hidden Objects (without selecting)**<br>
+* <details><summary><strong>Show Hidden Objects (without selecting)</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_show_hideen_EG.png)
+    </details>
     Show hidden objects without selecting.<br>
     　<br>
 
-* **Invert Show / Hide**<br>
+* <details><summary><strong>Invert Show / Hide</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_show_invert_EG.png)
+    </details>
     Invert display states of objects and/or collections.<br>
     　<br>
 
 * **Hide Objects (Specific Type)**<br>
-    **Hide Objects (Except Specific Type)**<br>
+    <details><summary><strong>Hide Objects (Except Specific Type)</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_hide_type_EG.png)
+    </details>
     Hide specific type or the other types' objects.<br>
     　<br>
 
@@ -144,11 +162,17 @@
     Change selected objects' locations / rotations / scales to same as active object's.<br>
     　<br>
 
-* **Change to Same Object Name**<br>
+* <details><summary><strong>Change to Same Object Name</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_link_name_EG.png)
+    </details>
     Rename selected objects based on active object's name.<br>
     　<br>
 
-* **Change to Same Display Setting**<br>
+* <details><summary><strong>Change to Same Display Setting</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_copy_viewport_EG.png)
+    </details>
     Copy active object's display settings to other selected objects.<br>
     　<br>
 
@@ -174,15 +198,24 @@
 #### ◇ Functions in Menu Panel
 -------------------------------------
 
-* **Transfer Vertex Weight**<br>
+* <details><summary><strong>Transfer Vertex Weight</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_weight_transfer_EG.png)
+    </details>
     Transfer vertex weights from selected meshes to active one.<br>
     　<br>
 
-* **Average All Vertices' Weight**<br>
+* <details><summary><strong>Average All Vertices' Weight</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_weight_average_EG.png)
+    </details>
     Change all vertices' weight to their average value.<br>
     　<br>
 
-* **Enable / Disable Object Color**<br>
+* <details><summary><strong>Enable / Disable Object Color</strong></summary>
+
+    ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_color_EG.png)
+    </details>
     Switch display state of object color, and set colors of selected objects.<br>
     　<br>
     　<br>
@@ -197,31 +230,52 @@
 
 </details>
 
-* **Place Metaballs on Each Vertex**<br>
+* <details><summary><strong>Place Metaballs on Each Vertex</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_advance_metaball_EG.png)
+    </details>
     Create metaballs and place them on selected objects' each vertex.<br>
     　<br>
 
-* **Place Metaballs on Grease Pencil**<br>
+* <details><summary><strong>Place Metaballs on Grease Pencil</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_advance_pencil_EG.png)
+    </details>
     Create metaballs and place them on active grease pencil or selected annotation.<br>
     　<br>
 
-* **Add Armature Following to Each Vertex**<br>
+* <details><summary><strong>Add Armature Following to Each Vertex</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_advance_vert_armature_EG.png)
+    </details>
     Create armature which bones follow to active object's each vertex.<br>
     　<br>
 
-* **Add Armature Placing Bones on Weighted Vertex**<br>
+* <details><summary><strong>Add Armature Placing Bones on Weighted Vertex</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_advance_vert_bone_EG.png)
+    </details>
     Create armature which bones are placed on active object's each vertex that has weight.<br>
     　<br>
 
-* **Extract Contours by Solidify**<br>
+* <details><summary><strong>Extract Contours by Solidify</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_advance_solidify_EG.png)
+    </details>
     Extract selected objects' contours by using solidify modifier.<br>
     　<br>
 
-* **Create Tube along Curve**<br>
+* <details><summary><strong>Create Tube along Curve</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_advance_tube_EG.png)
+    </details>
     Creates tube-like mesh along selected curves.<br>
     　<br>
 
-* **Move Bevel-Curve to Start / End Point**<br>
+* <details><summary><strong>Move Bevel-Curve to Start / End Point</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_advance_bevel_EG.png)
+    </details>
     Move curve objects used as bevel to start or end points of selected objects.<br>
     　<br>
 
@@ -273,11 +327,17 @@
 
 </details>
 
-* **Rename Objects by Regular Expression**<br>
+* <details><summary><strong>Rename Objects by Regular Expression</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_name_replace_EG.png)
+    </details>
     Replace selected objects' names by using regular expression.<br>
     　<br>
 
-* **Add Prefix / Suffix to Objects Names**<br>
+* <details><summary><strong>Add Prefix / Suffix to Objects Names</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_name_add_EG.png)
+    </details>
     Add designated text as prefix / suffix to selected_objects' names.<br>
     　<br>
 
@@ -322,7 +382,10 @@
     頂点が無く空のメッシュオブジェクトを選択します。<br>
     　<br>
 
-* **選択 (オブジェクトの大きさ)**<br>
+* <details><summary><strong>選択 (オブジェクトの大きさ)</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_select_size.png)
+    </details>
     大きさに基づいてオブジェクトを選択します。<br>
     　<br>
 
@@ -365,7 +428,10 @@
     1頂点のみで構成されたメッシュを3Dカーソルの位置に作成します。<br>
     　<br>
 
-* **分割されたコピー**<br>
+* <details><summary><strong>分割されたコピー</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_add_separated_.png)
+    </details>
     アクティブなメッシュの、頂点グループごとに分割されたコピーを作成します。<br>
     　<br>
 
@@ -383,7 +449,10 @@
     確認用のメーセージを表示せずに、選択した全てのオブジェクトを削除します。<br>
     　<br>
 
-* **モディファイア適用 + オブジェクト統合**<br>
+* <details><summary><strong>モディファイア適用 + オブジェクト統合</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_join.png)
+    </details>
     選択された各オブジェクトにおいて全てのモディファイアを適用し、アクティブなオブジェクトに統合します。<br>
     　<br>
 
@@ -413,16 +482,25 @@
 
 </details>
 
-* **隠したオブジェクトを表示 (非選択)**<br>
+* <details><summary><strong>隠したオブジェクトを表示 (非選択)</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_show_hidden.png)
+    </details>
     隠していたオブジェクトを非選択状態で表示します。<br>
     　<br>
 
-* **表示 / 隠すを反転**<br>
+* <details><summary><strong>表示 / 隠すを反転</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_show_invert.png)
+    </details>
     オブジェクトやコレクションの表示状態を反転させます。<br>
     　<br>
 
 * **オブジェクトを隠す (特定のタイプ)**<br>
-    **オブジェクトを隠す (特定のタイプ以外)**<br>
+    <details><summary><strong>オブジェクトを隠す (特定のタイプ以外)</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_hide_type.png)
+    </details>
     指定したタイプやそれ以外のタイプのオブジェクトを隠します。<br>
     　<br>
 
@@ -440,11 +518,17 @@
     他の選択オブジェクトの位置/回転/スケールを、アクティブなオブジェクトのものと同一にします。<br>
     　<br>
 
-* **オブジェクト名を同一に**<br>
+* <details><summary><strong>オブジェクト名を同一に</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_link_name.png)
+    </details>
     他の選択オブジェクトの名前を、アクティブなオブジェクトの名前に基づいて変更します。<br>
     　<br>
 
-* **表示設定を同一に**<br>
+* <details><summary><strong>表示設定を同一に</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_copy_viewport.png)
+    </details>
     アクティブなオブジェクトの表示設定を他の選択オブジェクトにコピーします。<br>
     　<br>
 
@@ -469,15 +553,24 @@
 #### ◇ メニューパネル内の機能
 ---------------------------------------
 
-* **頂点ウェイトを転送**<br>
+* <details><summary>頂点ウェイトを転送<strong></strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_weight_transfer.png)
+    </details>
     選択されたメッシュからアクティブなメッシュに、頂点ウェイトを転送します。<br>
     　<br>
 
-* **全ての頂点のウェイトを平均化**<br>
+* <details><summary><strong>全ての頂点のウェイトを平均化</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_weight_average.png)
+    </details>
     全ての頂点のウェイトを、それらの平均値に変更します。<br>
     　<br>
 
-* **オブジェクトカラーの有効化 / 無効化**<br>
+* <details><summary><strong>オブジェクトカラーの有効化 / 無効化</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_color.png)
+    </details>
     オブジェクトカラーの表示状態を切り替え、選択オブジェクトのカラーを設定します。<br>
     　<br>
     　<br>
@@ -492,31 +585,52 @@
 
 </details>
 
-* **各頂点にメタボールを配置**<br>
+* <details><summary><strong>各頂点にメタボールを配置</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_advance_metaball.png)
+    </details>
     選択されたオブジェクトの頂点に沿ってメタボールを配置します。<br>
     　<br>
 
-* **グリースペンシルにメタボールを配置**<br>
+* <details><summary><strong>グリースペンシルにメタボールを配置</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_advance_pencil.png)
+    </details>
     アクティブなグリースペンシルや選択されたアノテーションに沿って、メタボールを配置します。<br>
     　<br>
 
-* **各頂点に追随するアーマチュアを追加**<br>
+* <details><summary><strong>各頂点に追随するアーマチュアを追加</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_advance_vert_armature.png)
+    </details>
     アクティブなオブジェクトに対し、その各頂点に追随するボーンで構成されたアーマチュアを作成します。<br>
     　<br>
 
-* **ウェイトを持つ頂点にボーンを設置したアーマチュアを追加**<br>
+* <details><summary><strong>ウェイトを持つ頂点にボーンを設置したアーマチュアを追加</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_advance_vert_bone.png)
+    </details>
     選択されたオブジェクトに対し、ウェイトを持つ頂点ごとにボーンが設置されたアーマチュアを作成します。<br>
     　<br>
 
-* **ソリッド化による輪郭抽出**<br>
+* <details><summary><strong>ソリッド化による輪郭抽出</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_advance_solidify.png)
+    </details>
     選択されたオブジェクトにおいて、ソリッド化モディファイアを利用して輪郭を抽出します。<br>
     　<br>
 
-* **カーブに沿ったチューブを作成**<br>
+* <details><summary><strong>カーブに沿ったチューブを作成</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_advance_tube.png)
+    </details>
     選択されたカーブオブジェクトに沿って、チューブ状のメッシュを作成します。<br>
     　<br>
 
-* **ベベルのカーブを先端/末端へ移動**<br>
+* <details><summary><strong>ベベルのカーブを先端/末端へ移動</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_advance_bevel.png)
+    </details>
     ベベルに設定されているカーブオブジェクトを、選択されたカーブの先端や末端に移動させます。<br>
     　<br>
 
@@ -567,11 +681,17 @@
 
 </details>
 
-* **オブジェクト名を正規表現で置換**<br>
+* <details><summary><strong>オブジェクト名を正規表現で置換</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_name_replace.png)
+    </details>
     選択されたオブジェクトの名前を、正規表現を使って置換します。<br>
     　<br>
 
-* **オブジェクト名に接頭辞/接尾辞を追加**<br>
+* <details><summary><strong>オブジェクト名に接頭辞/接尾辞を追加</strong></summary>
+
+    ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/SUB_name_add.png)
+    </details>
     選択されたオブジェクトの名前に、指定した文字を接頭辞・接尾辞として追加します。<br>
     　<br>
 
