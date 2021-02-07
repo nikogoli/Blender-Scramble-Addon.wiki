@@ -1,17 +1,25 @@
 <details><summary><strong>English</strong></summary><div>
 
-### ◆ "3D View" Area > "View" Menu > "Toggle Display" Menu
+### ◆ "3D View" Area > "View" Menu
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_view_shortcut_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/view/BASE_view_view_EG.png)
 
 </details>
+
+#### ◇ Functions in Menu
+------------------------------------
 
 * **Edit Screenshot with Editors**<br>
     Take a screenshot of the view-port and edit it in the external image editor referenced at User Preference.<br>
     　<br>
+    　<br>
+
+
+#### ◇ Functions in "Toggle Display" Menu
+-------------------------------------------
 
 * **Pie Menu: Viewport**<br>
     Switch a preset viewport.<br>
@@ -52,6 +60,17 @@
 * **Snap Menu (Blender 2.7)**<br>
     Display snap menu panel used in Blender 2.7.<br>
     　<br>
+    　<br>
+
+
+#### ◇ Functions in "Snap Menu (Blender 2.7)"
+--------------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/view/BASE_view_snap_EG.png)
+
+</details>
 
 * **Cursor to Mouse**<br>
     Move 3D cursor to the mouse cursor.<br>
@@ -71,7 +90,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_view_align_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/view/BASE_view_align_EG.png)
 
 </details>
 
@@ -110,9 +129,10 @@
 </div></details>
 
 
+
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
-### ◆ 「3Dビュー」エリア > 「ビュー」メニュー > 「表示切り替え」メニュー
+### ◆ 「3Dビュー」エリア > 「ビュー」メニュー 
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -121,9 +141,16 @@
 
 </details>
 
+#### ◇ メニュー内の機能
+-------------------------------------
+
 * **スクリーンショットをエディターで編集**<br>
     ビューポートのスクリーンショットを作成し、ユーザー設定で設定された画像エディターを使って編集します。<br>
     　<br>
+    　<br>
+
+#### ◇ 「表示切り替え」メニュー内の機能
+-----------------------------------------
 
 * **パイメニュー：視点**<br>
     プリセットの視点に切り替えます。<br>
@@ -161,6 +188,14 @@
     それぞれのコレクションの表示状態を切り替えます。<br>
     　<br>
 
+* **スナップメニュー (Blender 2.7)**<br>
+    Blender 2.7 で使用されていたスナップメニューを表示します。<br>
+    　<br>
+
+
+#### ◇ 「スナップメニュー (Blender 2.7)」内の機能
+------------------------------------------
+
 * **3Dカーソルをマウス位置に**<br>
     3Dカーソルをマウス位置へ移動します。<br>
     　<br>
@@ -179,7 +214,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_view_align.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/view/BASE_view_align.png)
 
 </details>
 
