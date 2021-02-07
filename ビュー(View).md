@@ -49,11 +49,17 @@
     Switch to display of selected objects separately keeping current location and distance.<br>
     　<br>
 
-* **Switch Viewport Shading**<br>
+* <details><summary><strong>Switch Viewport Shading</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/view/SUB_shading_EG.png)
+    </details>
     Switch viewport shading in designated order.<br>
     　<br>
 
-* **Switch Collections Display**<br>
+* <details><summary><strong>Switch Collections Display</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/view/SUB_collection_EG.png)
+    </details>
     Switch display state of each collection.<br>
     　<br>
 
@@ -122,7 +128,10 @@
     Select object under the mouse cursor, and center the view so that it in the middle of the view.<br>
     　<br>
 
-* **Align View to Active Face**<br>
+* <details><summary><strong>Align View to Active Face</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/view/SUB_align_active_EG.png)
+    </details>
     Rotate view based on active face's normal direction.<br>
     　<br>
 
@@ -180,11 +189,17 @@
     現在の位置と距離を維持したまま、選択されたオブジェクトのみの表示に切り替えます。<br>
     　<br>
 
-* **3Dビューのシェーディング切り替え**<br>
+* <details><summary><strong>3Dビューのシェーディング切り替え</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/view/SUB_shading.png)
+    </details>
     指定した順序で3Dビューのシェーディングを切り替えます。<br>
     　<br>
 
-* **コレクションの表示を切り替え**<br>
+* <details><summary><strong>コレクションの表示を切り替え</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/view/SUB_collection.png)
+    </details>
     それぞれのコレクションの表示状態を切り替えます。<br>
     　<br>
 
@@ -195,6 +210,12 @@
 
 #### ◇ 「スナップメニュー (Blender 2.7)」内の機能
 ------------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/view/BASE_view_snap.png)
+
+</details>
 
 * **3Dカーソルをマウス位置に**<br>
     3Dカーソルをマウス位置へ移動します。<br>
@@ -238,11 +259,14 @@
     マウスカーソルの下のZ深度の位置をビューの中心にします。<br>
     　<br>
 
-* **マウス位置を視点の中心に& 3Dカーソルを移動**<br>
+* **マウス位置を視点の中心に & 3Dカーソルを移動**<br>
     マウス位置がビューの中心になるように視点を移動し、3Dカーソルをマウス位置へ移動します。<br>
     　<br>
 
-* **マウス位置を視点の中心に & オブジェクトを選択**<br>
+* <details><summary><strong>マウス位置を視点の中心に & オブジェクトを選択</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/view/SUB_view_align.png)
+    </details>
     マウス位置のオブジェクトを選択し、ビューの中心になるように視点を移動します。<br>
     　<br>
 
