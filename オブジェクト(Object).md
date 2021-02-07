@@ -1,13 +1,12 @@
 <details><summary><strong>English</strong></summary><div>
 
-[text](#-3d-view-area--object-mode--object-menu)
 
 ### ◆ "3D Viewport" Area > "Object" Mode > "Add" Menu > "Mesh" Menu
 ---------------------------------------
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_add_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_add_EG.png)
 
 </details>
 
@@ -29,7 +28,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_shortcut_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_shortcut_EG.png)
 
 </details>
 
@@ -63,7 +62,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_link_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_link_EG.png)
 
 </details>
 
@@ -93,7 +92,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_hide_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_show_EG.png)
 
 </details>
 
@@ -116,13 +115,12 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_special_base_EG.png)
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_special_advance_EG.png)
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_special_name_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_special_base_EG.png)
 
 </details>
+
+#### ◇ Functions in Menu Panel
+-------------------------------------
 
 * **Transfer Vertex Weight**<br>
     Transfer vertex weights from selected meshes to active one.<br>
@@ -131,6 +129,21 @@
 * **Average All Vertices' Weight**<br>
     Change all vertices' weight to their average value.<br>
     　<br>
+
+* **Enable / Disable Object Color**<br>
+    Switch display state of object color, and set colors of selected objects.<br>
+    　<br>
+    　<br>
+
+
+#### ◇ Functions in "Advance Manipulation" Menu
+-------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_special_advance_EG.png)
+
+</details>
 
 * **Place Metaballs on Each Vertex**<br>
     Create metaballs and place them on selected objects' each vertex.<br>
@@ -163,6 +176,18 @@
 * **Set Parent to Modifier-Applied**<br>
     Set selected objects' parenting to active object based on modifiers-applied state.<br>
     　<br>
+    　<br>
+
+
+#### ◇ Functions in "Allow / Restrict Rendering & Selecting" Menu
+-------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_special_restrict_EG.png)
+
+</details>
+
 
 * **Restrict Rendering (Selected)**<br>
     **Allow Rendering (Selected)**<br>
@@ -184,6 +209,17 @@
 * **Allow Selecting (All)**<br>
     Make all objects selectable.<br>
     　<br>
+    　<br>
+
+
+#### ◇ Functions in "Change Object Name" Menu
+-------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_special_name_EG.png)
+
+</details>
 
 * **Rename Objects by Regular Expression**<br>
     Replace selected objects' names by using regular expression.<br>
@@ -202,9 +238,6 @@
     Change the data's name to the same as its object's name.<br>
     　<br>
 
-* **Enable / Disable Object Color**<br>
-    Switch display state of object color, and set colors of selected objects.<br>
-    　<br>
 
 
 ### ◆ "3D View" Area > "Object" Mode > "Select" Menu
@@ -212,7 +245,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_select_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_select_EG.png)
 
 </details>
 
@@ -259,16 +292,16 @@
 </div></details>
 
 
+
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
-[test](#-3Dビューエリア--オブジェクトモード--オブジェクトメニュー)
 
 ### ◆ 「3Dビュー」エリア > 「追加」メニュー > 「メッシュ」メニュー
 ---------------------------------------
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_add.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_add.png)
 
 </details>
 
@@ -290,7 +323,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_shortcut.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_shortcut.png)
 
 </details>
 
@@ -324,7 +357,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_link.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_link.png)
 
 </details>
 
@@ -354,7 +387,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_hide.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_show.png)
 
 </details>
 
@@ -377,13 +410,12 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_special_base.png)
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_special_advance.png)
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_special_name.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_special_base.png)
 
 </details>
+
+#### ◇ メニューパネル内の機能
+---------------------------------------
 
 * **頂点ウェイトを転送**<br>
     選択されたメッシュからアクティブなメッシュに、頂点ウェイトを転送します。<br>
@@ -392,6 +424,21 @@
 * **全ての頂点のウェイトを平均化**<br>
     全ての頂点のウェイトを、それらの平均値に変更します。<br>
     　<br>
+
+* **オブジェクトカラーの有効化 / 無効化**<br>
+    オブジェクトカラーの表示状態を切り替え、選択オブジェクトのカラーを設定します。<br>
+    　<br>
+    　<br>
+
+
+#### ◇ 「特別な処理」メニュー内の機能
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_special_advance.png)
+
+</details>
 
 * **各頂点にメタボールを配置**<br>
     選択されたオブジェクトの頂点に沿ってメタボールを配置します。<br>
@@ -424,6 +471,17 @@
 * **モディファイア適用状態でペアレント作成**<br>
     親オブジェクトのモディファイア適用後の状態を基準にして、親子関係を作成します。<br>
     　<br>
+    　<br>
+
+
+#### ◇ 「レンダリング・選択を許可 / 制限」メニュー内の機能
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_special_restrict.png)
+
+</details>
 
 * **レンダリングを制限 (選択)**<br>
     **レンダリングを許可 (選択)**<br>
@@ -445,6 +503,17 @@
 * **選択を許可 (全て)**<br>
     全てのオブジェクトを選択可能に変更します。<br>
     　<br>
+    　<br>
+
+
+#### ◇ 「オブジェクト名を変更」メニュー内の機能
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_special_name.png)
+
+</details>
 
 * **オブジェクト名を正規表現で置換**<br>
     選択されたオブジェクトの名前を、正規表現を使って置換します。<br>
@@ -462,9 +531,6 @@
     データ名をオブジェクト名と同じ名前に変更します。<br>
     　<br>
 
-* **オブジェクトカラーの有効化 / 無効化**<br>
-    オブジェクトカラーの表示状態を切り替え、選択オブジェクトのカラーを設定します。<br>
-    　<br>
 
 
 ### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > 「選択」メニュー
@@ -472,7 +538,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/object_select.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_object/BASE_object_select.png)
 
 </details>
 
