@@ -24,35 +24,36 @@
 
 </details>
 
-* **Activate taper object**<br>
-    Activate the taper object of this curve.<br>
-    　<br>
-
-* **Taper object's Resolution U**<br>
-    Change 'Resolution preview U' of the curve used as this curve's taper object.<br>
-    　<br>
-
-* **Activate bevel object**<br>
-    Activate the bevel object of this curve.<br>
-    　<br>
-
-* **Bevel object's Resolution U**<br>
-    Change 'Resolution preview U' of the curve used as this curve's bevel object.<br>
-    　<br>
-
-* **Activate Taper-parent**<br>
-    Activate a curve that uses this curve as Taper Object.<br>
-    If this curve is used by two or more curves, activation is failed.<br>
-    　<br>
-
-* **Activate Bevel-parent**<br>
-    Activate a curve that uses this curve as Bevel Object.<br>
-    If this curve is used by two or more curves, activation is failed.<br>
-    　<br>
-
 * **Copy Geometry Settings**<br>
     Copy active curve's geometry settings to other selected curves.<br>
     　<br>
+
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Taper.png) **Activate Object Using This For: Taper**<br>
+    Activate curve object that uses this curve as Taper Object.<br>
+    If this curve is used by two or more curves, activation is failed.<br>
+    　<br>
+
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bevel.png) **Activate Object Using This For: Bevel**<br>
+    Activate curve object that uses this curve as Bevel Object.<br>
+    If this curve is used by two or more curves, activation is failed.<br>
+    　<br>
+
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Arrow.png) **Activate Taper Object**<br>
+    Activate the taper object of this curve.<br>
+    　<br>
+
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_CurveIcon.png) **Change Curve Object's Resolution: Taper object**<br>
+    Change curve's resolution witch used as taper object.<br>
+    　<br>
+
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Arrow.png) **Activate Bevel Object**<br>
+    Activate the bevel object of this curve.<br>
+    　<br>
+
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_CurveIcon.png) **Change Curve Object's Resolution: Bevel object**<br>
+    Change curve's resolution witch used as bevel object.<br>
+    　<br>
+
 
 </div></details>
 
@@ -80,38 +81,39 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve/BASE_cruve_geometry.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve/BASE_curve_geometry.png)
 
 </details>
-
-* **テーパーオブジェクトをアクティブに**<br>
-    テーパーオブジェクトとして指定されているカーブをアクティブにします。<br>
-    　<br>
-
-* **テーパーのカーブの解像度**<br>
-    テーパーオブジェクトとして指定されているカーブの解像度U(Resolution Preview U)を変更します。<br>
-    　<br>
-
-* **ベベルオブジェクトをアクティブに**<br>
-    ベベルオブジェクトとして指定されているカーブをアクティブにします。<br>
-    　<br>
-
-* **ベベルのカーブの解像度**<br>
-    ベベルオブジェクトに設定されているカーブの解像度U(Resolution Preview U)を変更します。<br>
-    　<br>
-
-* **テーパー親をアクティブに**<br>
-    このカーブをテーパーオブジェクトとして使っているカーブをアクティブにします。<br>
-    複数のカーブに使用されている場合はエラーとなります。<br>
-    　<br>
-
-* **ベベル親をアクティブに**<br>
-    このカーブをベベルオブジェクトとして使っているカーブをアクティブにします。<br>
-    複数のカーブに使用されている場合はエラーとなります。<br>
-    　<br>
 
 * **ジオメトリ設定をコピー**<br>
     アクティブなカーブオブジェクトのジオメトリパネルの設定を、他の選択カーブにコピーします。<br>
     　<br>
+
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Taper.png) **テーパー親をアクティブに**<br>
+    このカーブをテーパーオブジェクトとして使っているカーブをアクティブにします。<br>
+    複数のカーブに使用されている場合はエラーとなります。<br>
+    　<br>
+
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bevel.png) **ベベル親をアクティブに**<br>
+    このカーブをテーパーオブジェクトとして使っているカーブオブジェクトをアクティブにします。<br>
+    複数のカーブに使用されている場合はエラーとなります。<br>
+    　<br>
+
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Arrow.png) **テーパーオブジェクトをアクティブに**<br>
+    テーパーオブジェクトに設定されているカーブをアクティブにします。<br>
+    　<br>
+
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_CurveIcon.png) **カーブオブジェクトの解像度を変更：テーパー**<br>
+    テーパーに使用されているカーブの解像度を変更します。<br>
+    　<br>
+
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Arrow.png) **ベベルオブジェクトをアクティブに**<br>
+    ベベルオブジェクトに設定されているカーブをアクティブにします。<br>
+    　<br>
+
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_CurveIcon.png) **カーブオブジェクトの解像度を変更：ベベル**<br>
+    ベベルに使用されているカーブの解像度を変更します。<br>
+    　<br>
+
 
 </div></details>
