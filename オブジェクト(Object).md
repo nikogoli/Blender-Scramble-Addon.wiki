@@ -1,7 +1,7 @@
 <details><summary><strong>English</strong></summary><div>
 
 
-### ◆ "3D Viewport" Area > "Object" Mode > "Add" Menu > "Mesh" Menu
+### ◆ "3D Viewport" Area > "Add" Menu > "Mesh" Menu
 ---------------------------------------
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
@@ -23,7 +23,7 @@
     　<br>
 
 
-### ◆ "3D View" Area > "Object" Mode > "Object" Menu
+### ◆ "3D Viewport" Area > "Object" Menu
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
@@ -57,7 +57,7 @@
     　<br>
 
 
-### ◆ "3D View" Area > "Object" Mode > "Object" Mode > "Make Links" Menu (Ctrl + L Key)
+### ◆ "3D Viewport" Area > "Object" Menu > "Make Links" Menu (Ctrl + L Key)
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
@@ -87,7 +87,7 @@
     　<br>
 
 
-### ◆ "3D View" Area > "Object" Mode > "Object" Menu > "Show/Hide" Menu
+### ◆ "3D Viewport" Area > "Object" Menu > "Show/Hide" Menu
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
@@ -240,7 +240,7 @@
 
 
 
-### ◆ "3D View" Area > "Object" Mode > "Select" Menu
+### ◆ "3D Viewport" Area > "Select" Menu
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
@@ -296,7 +296,7 @@
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
 
-### ◆ 「3Dビュー」エリア > 「追加」メニュー > 「メッシュ」メニュー
+### ◆ 「3Dビューポート」エリア > 「追加」メニュー > 「メッシュ」メニュー
 ---------------------------------------
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -318,7 +318,7 @@
     　<br>
 
 
-### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > 「オブジェクト」メニュー
+### ◆ 「3Dビューポート」エリア > 「オブジェクト」メニュー
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -352,7 +352,7 @@
     　<br>
 
 
-### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > 「オブジェクト」メニュー > 「リンク作成」メニュー (Ctrl + Lキー)
+### ◆ 「3Dビューポート」エリア > 「オブジェクト」メニュー > 「リンク作成」メニュー (Ctrl + Lキー)
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -382,7 +382,7 @@
     　<br>
 
 
-### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > 「オブジェクト」メニュー > 「表示/隠す」メニュー
+### ◆ 「3Dビューポート」エリア > 「オブジェクト」メニュー > 「表示/隠す」メニュー
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -405,7 +405,7 @@
     　<br>
 
 
-### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > コンテクストメニュー (Wキー)
+### ◆ 「3Dビューポート」エリア > コンテクストメニュー (Wキー)
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
@@ -533,7 +533,7 @@
 
 
 
-### ◆ 「3Dビュー」エリア > 「オブジェクト」モード > 「選択」メニュー
+### ◆ 「3Dビューポート」エリア > 「選択」メニュー
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
