@@ -6,20 +6,20 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_select_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/BASE_mesh_select_EG.png)
 
 </details>
 
 * <details><summary><strong>Select Vertex (X=0)</strong></summary>
 
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_select_zero_EG.png)
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_select_zero_EG.png)
     </details>
     Select vertices which X-axis location is zero.<br>
     　<br>
 
 * <details><summary><strong>Select Vertex (One Side)</strong></summary>
 
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_select_side_EG.png)
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_select_side_EG.png)
     </details>
     Select vertices on one side.<br>
     　<br>
@@ -30,7 +30,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_mesh_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/BASE_mesh_mesh_EG.png)
 
 </details>
 
@@ -52,13 +52,13 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_delete_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/BASE_mesh_delete_EG.png)
 
 </details>
 
 * <details><summary><strong>Delete Based on Select Mode</strong></summary>
 
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_delete_mode_EG.png)
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_delete_mode_EG.png)
     </details>
     Delete selected vertices / edges / faces in the specific way based on current mesh select mode.<br>
     The settings are saved on each scene, and thus, you can use same functions after re-open the blend file.<br>
@@ -78,7 +78,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_show_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/BASE_mesh_show_EG.png)
 
 </details>
 
@@ -104,7 +104,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_vert_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/BASE_mesh_vert_EG.png)
 
 </details>
 
@@ -114,7 +114,7 @@
 
 * <details><summary><strong>Apply Shrinkwrap to Selection</strong></summary>
 
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_shrink_EG.png)
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_shrink_EG.png)
     </details>
     Apply to selected vertices Shrinkwrap modifier for the other selected object.<br>
     　<br>
@@ -125,14 +125,14 @@
 
 * <details><summary><strong>Separate by One Material</strong></summary>
 
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_separate_material_EG.png)
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_separate_material_EG.png)
     </details>
     Separate specific-material-assigned part to another object, and switch to the object's Edit mode.<br>
     　<br>
 
 * <details><summary><strong>Separate by Loose Parts (Non-Selected / Selected)</strong></summary>
 
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_separate_parts_EG.png)
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_separate_parts_EG.png)
     </details>
     Separate each not-selected / selected isolated part to another object.<br>
     　<br>
@@ -143,13 +143,13 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_uv_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/BASE_mesh_uv_EG.png)
 
 </details>
 
 * <details><summary><strong></strong>Copy Selected Part's UV Data from Other</summary>
 
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_bring_uv_EG.png)
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_bring_uv_EG.png)
     </details>
     Copy UV data for mesh's selected part from another UV Map of active object.<br>
     　<br>
@@ -160,7 +160,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_special_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/BASE_mesh_special_EG.png)
 
 </details>
 
@@ -170,28 +170,28 @@
 
 * <details><summary><strong>Switch Display of Mirror Modifiers</strong></summary>
 
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_toggle_mirror_EG.png)
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_toggle_mirror_EG.png)
     </details>
     Switch display state of mirror modifiers (and add it if not exist).<br>
     　<br>
 
 * <details><summary><strong>Switch Display Method of Modifiers' Results</strong></summary>
 
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_toggle_modi_EG.png)
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_toggle_modi_EG.png)
     </details>
     Switch display method of meshes or their vertices which are created by modifiers.<br>
     　<br>
 
 * <details><summary><strong>Average Selected Vertices' Weight</strong></summary>
 
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_weight_average_EG.png)
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_weight_average_EG.png)
     </details>
     Change selected vertives' weight to their average value.<br>
     　<br>
 
 * <details><summary><strong>Fill Selected Vertices' Vertex Color</strong></summary>
 
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_fill_color_EG.png)
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_fill_color_EG.png)
     </details>
     Fill selected vertices with designated color at active vertex color.<br>
     　<br>
@@ -208,20 +208,20 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_select.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/BASE_mesh_select.png)
 
 </details>
 
 * <details><summary><strong>頂点を選択 (X=0)</strong></summary>
 
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_select_zero.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_select_zero.png)
     </details>
     X座標がゼロである頂点を選択します。<br>
     　<br>
 
 * <details><summary><strong>頂点を選択 (片側)</strong></summary>
 
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_select_side.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_select_side.png)
     </details>
     片側の頂点を選択します。<br>
     　<br>
@@ -232,7 +232,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_mesh.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/BASE_mesh_mesh.png)
 
 </details>
 
@@ -254,13 +254,13 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_delete.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/BASE_mesh_delete.png)
 
 </details>
 
 * <details><summary><strong>選択モードに応じて削除</strong></summary>
 
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_delete_mode.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_delete_mode.png)
     </details>
     メッシュ選択モードに応じて、特定の方法で選択した頂点/辺/面を削除します。<br>
     設定はシーンごとに保存されるため、blendファイルを開き直した場合も同じ機能が使用できます。<br>
@@ -280,7 +280,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_show.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/BASE_mesh_show.png)
 
 </details>
 
@@ -306,7 +306,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_vert.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/BASE_mesh_vert.png)
 
 </details>
 
@@ -316,7 +316,7 @@
 
 * <details><summary><strong>選択部分にシュリンクラップを適用</strong></summary>
 
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_shrink.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_shrink.png)
     </details>
     選択された頂点に、もう1つの選択オブジェクトを対称にしたシュリンクラップを適用します。<br>
     　<br>
@@ -327,14 +327,14 @@
 
 * <details><summary><strong>マテリアルで分離(1つのみ)</strong></summary>
 
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_separate_material.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_separate_material.png)
     </details>
     特定のマテリアルが割り当てられた部分を別オブジェクトに分離し、そのオブジェクトの編集モードに切り替えます。<br>
     　<br>
 
 * <details><summary><strong>構造的に分離したパーツで分離(非選択 / 選択のみ)</strong></summary>
 
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_separate_parts.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_separate_parts.png)
     </details>
     分離したパーツのうち、選択されていない / 選択されているものをそれぞれ別オブジェクトに分離します。<br>
     　<br>
@@ -345,13 +345,13 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_uv.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/BASE_mesh_uv.png)
 
 </details>
 
 * <details><summary><strong>選択部分のUV展開を他からコピー</strong></summary>
 
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_bring_uv.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_bring_uv.png)
     </details>
     メッシュの選択部分におけるUV展開を、アクティブなオブジェクトの他のUVからコピーします。<br>
     　<br>
@@ -362,7 +362,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_special.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/BASE_mesh_special.png)
 
 </details>
 
@@ -372,28 +372,28 @@
 
 * <details><summary><strong>ミラーモディファイアの表示を切り替え</strong></summary>
 
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_toggle_mirror.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_toggle_mirror.png)
     </details>
     ミラーモディファイアのビューポートでの表示状態を切り替え、無い場合は追加します。<br>
     　<br>
 
 * <details><summary><strong>モディファイアの結果の表示方法を切り替え</strong></summary>
 
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_toggle_modi.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_toggle_modi.png)
     </details>
     モディファイアによって作成されるメッシュや頂点の表示方法を切り替えます。<br>
     　<br>
 
 * <details><summary><strong>選択された頂点のウェイトを平均化</strong></summary>
 
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_weight_average.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_weight_average.png)
     </details>
     選択された頂点のウェイトを、それらの平均値に変更します。<br>
     　<br>
 
 * <details><summary><strong>選択された頂点の頂点カラーを塗り潰す</strong></summary>
 
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/SUB_fill_color.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_mesh/SUB_fill_color.png)
     </details>
     アクティブな頂点カラーにおいて、選択された頂点を指定した色で塗り潰します。<br>
     　<br>
