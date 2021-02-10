@@ -41,6 +41,31 @@
     　<br>
 
 
+
+
+### ◆ "3D View" Area > "Edit" Mode with Mesh > "Delete" Menu (X Key)
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_delete_EG.png)
+
+</details>
+
+* **Delete Based on Select Mode**<br>
+    Delete selected vertices / edges / faces in the specific way based on current mesh select mode.<br>
+    The settings are saved on each scene, and thus, you can use same functions after re-open the blend file.<br>
+    　<br>
+
+* **Delete Hidden Vertices**<br>
+    Delete all hidden vertices of active object.<br>
+    　<br>
+
+* **Dissolve Selection**<br>
+    Dissolve selected vertices / edges / faces based on current mesh select mode.<br>
+    　<br>
+
+
 ### ◆ "3D View" Area > "Edit" Mode with Mesh > "Mesh" Menu > "Show/Hide" Menu
 ---------------------------------------
 
@@ -140,30 +165,6 @@
     Fill selected vertices with designated color at active vertex color.<br>
     　<br>
 
-
-### ◆ "3D View" Area > "Edit" Mode with Mesh > "Delete" Menu (X Key)
----------------------------------------
-
-<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_delete_EG.png)
-
-</details>
-
-* **Delete Based on Select Mode**<br>
-    Delete selected vertices / edges / faces in the specific way based on current mesh select mode.<br>
-    The settings are saved on each scene, and thus, you can use same functions after re-open the blend file.<br>
-    　<br>
-
-* **Delete Hidden Vertices**<br>
-    Delete all hidden vertices of active object.<br>
-    　<br>
-
-* **Dissolve Selection**<br>
-    Dissolve selected vertices / edges / faces based on current mesh select mode.<br>
-    　<br>
-
-
 </div></details>
 
 
@@ -207,6 +208,29 @@
 
 * **パイメニュー：プロポーショナル編集**<br>
     プロポーショナル編集モードを切り替えます。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > 「メッシュ」メニュー > 「削除」メニュー (Xキー)
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_delete.png)
+
+</details>
+
+* **選択モードに応じて削除**<br>
+    メッシュ選択モードに応じて、特定の方法で選択した頂点/辺/面を削除します。<br>
+    設定はシーンごとに保存されるため、blendファイルを開き直した場合も同じ機能が使用できます。<br>
+    　<br>
+
+* **隠されている頂点を削除**<br>
+    アクティブなオブジェクトの隠されている頂点を全て削除します。<br>
+    　<br>
+
+* **選択で溶解**<br>
+    メッシュ選択モードに応じて、選択した頂点/辺/面を溶解します<br>
     　<br>
 
 
@@ -307,29 +331,6 @@
 
 * **選択された頂点の頂点カラーを塗り潰す**<br>
     アクティブな頂点カラーにおいて、選択された頂点を指定した色で塗り潰します。<br>
-    　<br>
-
-
-### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > 「削除」メニュー (Xキー)
----------------------------------------
-
-<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_delete.png)
-
-</details>
-
-* **選択モードに応じて削除**<br>
-    メッシュ選択モードに応じて、特定の方法で選択した頂点/辺/面を削除します。<br>
-    設定はシーンごとに保存されるため、blendファイルを開き直した場合も同じ機能が使用できます。<br>
-    　<br>
-
-* **隠されている頂点を削除**<br>
-    アクティブなオブジェクトの隠されている頂点を全て削除します。<br>
-    　<br>
-
-* **選択で溶解**<br>
-    メッシュ選択モードに応じて、選択した頂点/辺/面を溶解します<br>
     　<br>
 
 
