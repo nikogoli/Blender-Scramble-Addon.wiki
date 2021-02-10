@@ -1,12 +1,30 @@
 <details><summary><strong>English</strong></summary><div>
 
 
-### ◆ "3D View" Area > "Edit" Mode with Mesh > "Mesh" Menu
+### ◆ "3D View" Area > "Mesh Edit" Mode > "Select" Menu
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_mesh_menu_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_select_EG.png)
+
+</details>
+
+* **Select Vertex (X=0)**<br>
+    Select vertices which X-axis location is zero.<br>
+    　<br>
+
+* **Select Vertex (One Side)**<br>
+    Select vertices on one side.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "Edit" Mode with Mesh > "Mesh" Menu > "Switch Mode" Menu
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_mesh_EG.png)
 
 </details>
 
@@ -28,7 +46,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_hide_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_show_EG.png)
 
 </details>
 
@@ -54,7 +72,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_vert_vert_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_vert_EG.png)
 
 </details>
 
@@ -79,30 +97,12 @@
     　<br>
 
 
-### ◆ "3D View" Area > "Mesh Edit" Mode > "Select" Menu
----------------------------------------
-
-<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_select_EG.png)
-
-</details>
-
-* **Select Vertex (X=0)**<br>
-    Select vertices which X-axis location is zero.<br>
-    　<br>
-
-* **Select Vertex (One Side)**<br>
-    Select vertices on one side.<br>
-    　<br>
-
-
 ### ◆ "3D View" Area > "Mesh Edit" Mode > "UV" Menu (U Key)
 ---------------------------------------
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_uv_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_uv_EG.png)
 
 </details>
 
@@ -116,7 +116,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_vertex_special_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_special_EG.png)
 
 </details>
 
@@ -146,7 +146,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_vertex_delete_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_delete_EG.png)
 
 </details>
 
@@ -170,12 +170,30 @@
 <details open="True"><summary><strong>日本語</strong></summary><div>
 
 
+### ◆ 「3Dビュー」エリア > 「メッシュ編集」モード > 「選択」メニュー
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_select.png)
+
+</details>
+
+* **頂点を選択 (X=0)**<br>
+    X座標がゼロである頂点を選択します。<br>
+    　<br>
+
+* **頂点を選択 (片側)**<br>
+    片側の頂点を選択します。<br>
+    　<br>
+
+
 ### ◆ 「3Dビュー」エリア > メッシュの「編集」モード > 「メッシュ」メニュー
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_mesh_menu.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_mesh.png)
 
 </details>
 
@@ -197,7 +215,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_hide.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_show.png)
 
 </details>
 
@@ -223,7 +241,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_vert_vert.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_vert.png)
 
 </details>
 
@@ -248,30 +266,12 @@
     　<br>
 
 
-### ◆ 「3Dビュー」エリア > 「メッシュ編集」モード > 「選択」メニュー
----------------------------------------
-
-<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_select.png)
-
-</details>
-
-* **頂点を選択 (X=0)**<br>
-    X座標がゼロである頂点を選択します。<br>
-    　<br>
-
-* **頂点を選択 (片側)**<br>
-    片側の頂点を選択します。<br>
-    　<br>
-
-
 ### ◆ 「3Dビュー」エリア > 「メッシュ編集」モード > 「UV」メニュー (Uキー)
 ---------------------------------------
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_uv.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_uv.png)
 
 </details>
 
@@ -285,7 +285,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_vertex_special.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_special.png)
 
 </details>
 
@@ -315,7 +315,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh_vertex_delete.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/mesh/BASE_mesh_delete.png)
 
 </details>
 
