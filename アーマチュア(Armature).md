@@ -37,7 +37,6 @@
     </details>
     Add left-right suffix to selected bones' names, and make their copies at the symmetric positions.<br>
     When "Copy 'Connected'" option is enabled, partly symmetrizing directly connected bones will cause copied root bone's undesired positioning.<br>
-    When "Rename" option is enabled, **selected bones' names are changed**, and thus, copied bones' names are determined based on the new names.<br>
     　<br>
 
 * <details><summary><strong>Manipulate Symmetric Bones' Names</strong></summary>
@@ -132,7 +131,6 @@
     </details>
     選択したボーンの名前に左右を示す接尾辞を追加し、対称の位置に反転したコピーを作成します。<br>
     「接続の設定をコピー」オプションが有効な場合、直接接続された複数のボーンの一部を対称化すると、根本のボーンが望まない位置になることがあります。<br>
-    「名前変更」オプションが有効な場合、**選択されたボーンの名前が変更され**、その名前に基づいてコピーされたボーンの名前が決定されます。<br>
     　<br>
 
 * <details><summary><strong>左右のボーンの名前をまとめて操作</strong></summary>
