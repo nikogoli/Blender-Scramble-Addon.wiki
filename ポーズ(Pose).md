@@ -199,10 +199,7 @@
     Create limit rotation constraint or set IK's rotation limit based on selected bones' current rotation.<br>
     　<br>
 
-* <details><summary><strong>Create Mesh for Weight Copy</strong></summary>
-
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_name_EG.png)
-    </details>
+* **Create Mesh for Weight Cop**<br>
     Creates mesh to use with copy of selected bone weight.<br>
     　<br>
     　<br>
