@@ -27,7 +27,7 @@
 * **Blur Weight (Active Group)**<br>
     <details><summary><strong>Blur Weight (All Groups)</strong></summary>
 
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/weight/SUB_weight_blur_EG.png)
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/weight/SUB_blur_EG.png)
     </details>
     Blur active or all vertex groups' weight.<br>
     　<br>
