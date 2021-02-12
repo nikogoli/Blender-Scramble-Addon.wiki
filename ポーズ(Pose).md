@@ -10,11 +10,17 @@
 
 </details>
 
-* **Convert IK Rotation Limit to Constraint**<br>
+* <details><summary><strong>Convert IK Rotation Limit to Constraint</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_ik_to_const_EG.png)
+    </details>
     Add to selected bones limit rotation constraints which limits are same as their IK settings.<br>
     　<br>
 
-* **Convert Limit Rotation Constraint to IK Limit**<br>
+* <details><summary><strong>Convert Limit Rotation Constraint to IK Limit</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_const_to_ik_EG.png)
+    </details>
     Set selected bones' IK limit rotation settings based on their limit rotation constraints.<br>
     　<br>
 
@@ -32,7 +38,10 @@
     Make selected bones unselectable.<br>
     　<br>
 
-* **Restrict Selecting (Non-Selected)**<br>
+* <details><summary><strong>Restrict Selecting (Non-Selected)</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_restrict_EG.png)
+    </details>
     Make unselected bones unselectable.<br>
     　<br>
 
@@ -50,12 +59,16 @@
 
 </details>
 
-* **Select Bones (Sharing Name)**<br>
-    Select bones which names are same as active bone except dot-number and left-right suffix.<br>
+
+#### Function in Menu
+----------------------------------
+
+* **Select Bones to Mouse**<br>
+    Select bones which exist between selected bones and mouse position.<br>
     　<br>
 
-* **Select Bones (Constraint)**<br>
-    Select bones which have same constraints as active bone.<br>
+* **Change Selection (Flipped-Name)**<br>
+    Select bones which have left-right-flipped name of currently selected and deselect old one.<br>
     　<br>
 
 * **Select Bones (Flipped-Name)**<br>
@@ -66,19 +79,31 @@
     Select bones which names end with dot-number.<br>
     　<br>
 
-* **Select Bones (One Side)**<br>
+* <details><summary><strong>Select Bones (One Side)</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_side_EG.png)
+    </details>
     Select bones on one side.<br>
     　<br>
 
-* **Select Bones (All Children)**<br>
+* <details><summary><strong>Select Bones (All Children)</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_child_EG.png)
+    </details>
     Select all children of selected bones.<br>
     　<br>
 
-* **Select Bones (All Parent)**<br>
+* <details><summary><strong>Select Bones (All Parent)</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_parent_EG.png)
+    </details>
     Select all parents of selected bones.<br>
     　<br>
 
-* **Select Bones (All Parent & Children)**<br>
+* <details><summary><strong>Select Bones (All Parent & Children)</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_both_EG.png)
+    </details>
     Select all parents and children of selected bones.<br>
     　<br>
 
@@ -86,8 +111,32 @@
     Select bones which exist between two selected bones.<br>
     　<br>
 
-* **Select Bones to Mouse**<br>
-    Select bones which exist between selected bones and mouse position.<br>
+* **Similar**<br>
+    Same as "Similar" Menu in Edit mode.<br>
+    　<br>
+    　<br>
+
+
+#### Functions in "Grouped (Extra)" Menu
+-------------------------------
+
+* <details><summary><strong>Select Bones (Sharing Name)</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_name_EG.png)
+    </details>
+    Select bones which names are same as active bone except dot-number and left-right suffix.<br>
+    　<br>
+
+* **Select Bones (Flipped-Name)**<br>
+    Select bones which have left-right-flipped name of currently selected.<br>
+    　<br>
+
+* **Select Bones (Constraint)**<br>
+    Select bones which have same constraints as active bone.<br>
+    　<br>
+
+* **Select Bones (All Constraint)**<br>
+    Select bones all of which constraints are same as active bone.<br>
     　<br>
 
 
@@ -100,56 +149,93 @@
 
 </details>
 
-* **Create Custom Shape**<br>
+#### Function in Menu
+------------------------------
+
+* **Copy Constraints to Flipped-Name Bones**<br>
+    Copy selected bones' constraints to bones which have left-right-flipped name.<br>
+    　<br>
+
+* **Switch Position**<br>
+    Switch pose / rest position of armature.<br>
+    　<br>
+    　<br>
+
+#### Functions in "Advanced Manipulation" Menu
+---------------------------------
+
+* <details><summary><strong>Place Bones along Grease Pencil</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_pose_grease_EG.png)
+    </details>
+    Place selected bones along designated grease pencil or annotation.<br>
+    　<br>
+
+* <details><summary><strong>Create Chain-like Rigid Body Objects</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_rigid_EG.png)
+    </details>
+    Create chain-like rigid body objects from selected bones, and make these bones follow the objects.<br>
+    　<br>
+
+* <details><summary><strong>Create Custom Shape</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_custom_EG.png)
+    </details>
     Creates custom shapes of selected bones.<br>
     　<br>
 
-* **Create Mesh for Weight Copy**<br>
+* <details><summary><strong>Set Slow Parent</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_slow_parent_EG.png)
+    </details>
+    Set slow parent to selected bone.<br>
+    　<br>
+
+* <details><summary><strong>Convert Current Rotation to Limit</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_convert_limit_EG.png)
+    </details>
+    Create limit rotation constraint or set IK's rotation limit based on selected bones' current rotation.<br>
+    　<br>
+
+* <details><summary><strong>Create Mesh for Weight Copy</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_name_EG.png)
+    </details>
     Creates mesh to use with copy of selected bone weight.<br>
+    　<br>
+    　<br>
+
+
+#### Functions in "Change Bone Name" Menu
+------------------------------
+
+* **Remove Dot-Number from Names**<br>
+    Try to remove right-most dot-number from select bones' names.<br>
+    　<br>
+
+* <details><summary><strong>Rename Bones by Regular Expression</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_rename_regular_EG.png)
+    </details>
+    Replace selected bones' names by using regular expression".<br>
+    　<br>
+
+* <details><summary><strong>Change Suffix</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_change_suffix_EG.png)
+    </details>
+    Change selected bones suffixes to designated ones.<br>
     　<br>
 
 * **Copy Bone name to Clipboard**<br>
     Copy the active bone's name to Clipboard.<br>
     　<br>
 
-* **Place Bones along Grease Pencil**<br>
-    Place selected bones along designated grease pencil or annotation.<br>
-    　<br>
-
-* **Rename Bones by Regular Expression**<br>
-    Replace selected bones' names by using regular expression".<br>
-    　<br>
-
-* **Set Slow Parent**<br>
-    Set slow parent to selected bone.<br>
-    　<br>
-
-* **Change Suffix**<br>
-    Change selected bones suffixes to designated ones.<br>
-    　<br>
-
-* **Switch Position**<br>
-    Switch pose / rest position of armature.<br>
-    　<br>
-
-* **Copy Constraints to Flipped-Name Bones**<br>
-    Copy selected bones' constraints to bones which have left-right-flipped name.<br>
-    　<br>
-
-* **Remove Dot-Number from Names**<br>
-    Try to remove right-most dot-number from select bones' names.<br>
-    　<br>
-
-* **Create Chain-like Rigid Body Objects**<br>
-    Create chain-like rigid body objects from selected bones, and make these bones follow the objects.<br>
-    　<br>
-
-* **Convert Current Rotation to Limit**<br>
-    Create limit rotation constraint or set IK's rotation limit based on selected bones' current rotation.<br>
-    　<br>
-
 
 </div></details>
+
 
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
@@ -164,12 +250,18 @@
 
 </details>
 
-* **IKの回転制限をコンストレイントに変換**<br>
+* <details><summary><strong>IKの回転制限をコンストレイントに変換</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_ik_to_const.png)
+    </details>
     選択されたボーンのIKの回転制限設定を、回転制限コンストレイントとして設定します。<br>
     　<br>
 
 
-* **回転制限コンストレイントをIKの回転制限に変換**<br>
+* <details><summary><strong>回転制限コンストレイントをIKの回転制限に変換</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_const_to_ik.png)
+    </details>
     選択されたボーンの回転制限コンストレイントを、IKの回転制限設定として設定します。<br>
     　<br>
 
@@ -187,7 +279,10 @@
     選択されたボーンを選択不可能に変更します。<br>
     　<br>
 
-* **選択を制限 (非選択)**<br>
+* <details><summary><strong>選択を制限 (非選択)</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_restrict.png)
+    </details>
     選択されていないボーンを選択不可能に変更します。<br>
     　<br>
 
@@ -205,12 +300,15 @@
 
 </details>
 
-* **ボーンを選択 (名前が共通)**<br>
-    アクティブなボーンに対し、名前のドット付き番号や左右の接尾辞以外の部分が同じボーンを選択します。<br>
+#### メニュー内の機能
+---------------------------
+
+* **マウス位置までのボーンを選択**<br>
+    選択されたボーンからマウス位置までのボーンを選択します。<br>
     　<br>
 
-* **ボーンを選択 (コンストレイント)**<br>
-    アクティブなボーンと同じコンストレイントを持つボーンを選択します。<br>
+* **選択を変更 (対称な名前)**<br>
+    選択されたボーンに対し、その左右が反転した名前のボーンを選択し、もとのボーンの選択を解除します。<br>
     　<br>
 
 * **ボーンを選択 (対称な名前)**<br>
@@ -221,28 +319,59 @@
     名前の末尾がドット付き番号のボーンを選択します。<br>
     　<br>
 
-* **ボーンを選択 (片側)**<br>
+* <details><summary><strong>ボーンを選択 (片側)</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_side.png)
+    </details>
     片側のボーンを選択します"。<br>
     　<br>
 
-* **ボーンを選択 (全ての子)**<br>
+* <details><summary><strong>ボーンを選択 (全ての子)</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_child.png)
+    </details>
     選択されたボーンの全ての子ボーンを選択します。<br>
     　<br>
 
-* **ボーンを選択 (全ての親)**<br>
+* <details><summary><strong>ボーンを選択 (全ての親)</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_parent.png)
+    </details>
     選択されたボーンの全ての親ボーンを選択します。<br>
     　<br>
 
-* **ボーンを選択 (全ての親 & 子)**<br>
+* <details><summary><strong>ボーンを選択 (全ての親 & 子)</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_both.png)
+    </details>
     選択されたボーンの全ての親と子ボーンを選択します。<br>
     　<br>
 
 * **ボーンを選択 (2つの間)**<br>
     選択されたボーンからもう1つの選択ボーンまでの間にあるボーンを選択します。<br>
     　<br>
+    　<br>
 
-* **マウス位置までのボーンを選択**<br>
-    選択されたボーンからマウス位置までのボーンを選択します。<br>
+#### 「グループで選択(拡張)」メニュー内の機能
+-------------------------
+
+* <details><summary><strong>ボーンを選択 (名前が共通)</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_name.png)
+    </details>
+    アクティブなボーンに対し、名前のドット付き番号や左右の接尾辞以外の部分が同じボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (対称な名前)**<br>
+    選択されたボーンに対し、その左右が反転した名前のボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (コンストレイント)**<br>
+    アクティブなボーンと同じコンストレイントを持つボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (全てのコンストレイント)**<br>
+    アクティブなボーンとコンストレイントが全て同じボーンを選択します。<br>
     　<br>
 
 
@@ -255,31 +384,81 @@
 
 </details>
 
-* **カスタムシェイプを作成**<br>
+#### メニュー内の機能
+----------------------
+
+* **対称なボーンにコンストレイントをコピー**<br>
+    選択されたボーンのコンストレイントを、左右が反転した名前のボーンにコピーします。<br>
+    　<br>
+
+* **位置切り替え**<br>
+    アーマチュアのポーズ位置/レスト位置を切り替えます。<br>
+    　<br>
+    　<br>
+
+#### 「特別な処理」メニュー内の機能
+-------------------------------
+
+* <details><summary><strong>グリースペンシルに沿ってボーンを配置</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_pose_grease.png)
+    </details>
+    選択されたボーンを指定したグリースペンシルやアノテーションに沿って配置します。<br>
+    　<br>
+
+
+* <details><summary><strong>鎖状のリジッドボディオブジェクトを作成</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_rigid.png)
+    </details>
+    選択されたボーンから鎖状のリジッドボディオブジェクトを作成し、ボーンをそれらに追随させます。<br>
+    　<br>
+
+
+* <details><summary><strong>カスタムシェイプを作成</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_custom.png)
+    </details>
     選択ボーンのカスタムシェイプを作成します。<br>
+    　<br>
+
+* <details><summary><strong>スローペアレントを設定</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_slow_parent.png)
+    </details>
+    選択されたボーンにスローペアレントを設定します。<br>
+    　<br>
+
+* <details><summary><strong>現在の回転を制限に変換</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_convert_limit.png)
+    </details>
+    現在のボーンの回転に基づいて、回転制限コンストレイントやIKの回転制限を設定します。<br>
     　<br>
 
 * **ウェイトコピー用メッシュを作成**<br>
     選択中のボーンのウェイトコピーで使用するメッシュを作成します。<br>
     　<br>
-
-* **ボーン名をクリップボードにコピー**<br>
-   アクティブなボーン名をクリップボードにコピーします。<br>
     　<br>
 
-* **グリースペンシルに沿ってボーンを配置**<br>
-    選択されたボーンを指定したグリースペンシルやアノテーションに沿って配置します。<br>
+#### 「ボーン名を変更」メニュー内の機能
+---------------------------------
+
+* **名前からドット付き数字を削除**<br>
+    選択されたボーンの名前に対し、末尾のドット付き数字の除去を試みます。<br>
     　<br>
 
-* **ボーン名を正規表現で置換**<br>
+* <details><summary><strong>ボーン名を正規表現で置換</strong></summary>
+
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_rename_regular.png)
+    </details>
     選択されたボーンの名前を、正規表現を使って置換します。<br>
     　<br>
 
-* **スローペアレントを設定**<br>
-    選択されたボーンにスローペアレントを設定します。<br>
-    　<br>
+* <details><summary><strong>接尾辞を変更</strong></summary>
 
-* **接尾辞を変更**<br>
+    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_change_suffix.png)
+    </details>
     選択されたボーン名の接尾辞を指定した形式に変換します。<br>
     　<br>
 
@@ -287,24 +466,8 @@
     「.R/L」と「\_R/L」を「左/右」に変換します。<br>
     　<br>
 
-* **位置切り替え**<br>
-    アーマチュアのポーズ位置/レスト位置を切り替えます。<br>
-    　<br>
-
-* **対称なボーンにコンストレイントをコピー**<br>
-    選択されたボーンのコンストレイントを、左右が反転した名前のボーンにコピーします。<br>
-    　<br>
-
-* **名前からドット付き数字を削除**<br>
-    選択されたボーンの名前に対し、末尾のドット付き数字の除去を試みます。<br>
-    　<br>
-
-* **鎖状のリジッドボディオブジェクトを作成**<br>
-    選択されたボーンから鎖状のリジッドボディオブジェクトを作成し、ボーンをそれらに追随させます。<br>
-    　<br>
-
-* **現在の回転を制限に変換**<br>
-    現在のボーンの回転に基づいて、回転制限コンストレイントやIKの回転制限を設定します。<br>
+* **ボーン名をクリップボードにコピー**<br>
+   アクティブなボーン名をクリップボードにコピーします。<br>
     　<br>
 
 
