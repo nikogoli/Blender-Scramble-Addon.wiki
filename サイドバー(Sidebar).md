@@ -14,11 +14,11 @@
     Copy the active object's name to Clipboard.<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_DataIcon.png) **Copy Bone Name to Clipboard**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_BoneIcon.png) **Copy Bone Name to Clipboard**<br>
     Copy the active bone's name to Clipboard.<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_BoneIcon.png) **Copy Data Name to Clipboard**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_DataIcon.png) **Copy Data Name to Clipboard**<br>
     Copy the data's name of active object's to Clipboard.<br>
     　<br>
 
@@ -136,11 +136,11 @@
     アクティブなオブジェクトの名前をクリップボードにコピーします。<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_DatatIcon.png) **ボーン名をクリップボードにコピー**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_BoneIcon.png) **ボーン名をクリップボードにコピー**<br>
     アクティブなボーン名をクリップボードにコピーします。<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_BoneIcon.png) **データ名をクリップボードにコピー**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_DataIcon.png) **データ名をクリップボードにコピー**<br>
     アクティブなオブジェクトのデータ名をクリップボードにコピーします。<br>
     　<br>
 
