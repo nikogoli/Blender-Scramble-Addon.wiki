@@ -10,23 +10,23 @@
 
 </details>
 
-* **Copy Object Name to Clipboard**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_ObjectIcon.png) **Copy Object Name to Clipboard**<br>
     Copy the active object's name to Clipboard.<br>
     　<br>
 
-* **Copy Bone Name to Clipboard**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_DataIcon.png) **Copy Bone Name to Clipboard**<br>
     Copy the active bone's name to Clipboard.<br>
     　<br>
 
-* **Copy Data Name to Clipboard**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_BoneIcon.png) **Copy Data Name to Clipboard**<br>
     Copy the data's name of active object's to Clipboard.<br>
     　<br>
 
-* **Change Object's Name to Data's Name**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bottom.png) **Change Object's Name to Data's Name**<br>
     Change the object's name to the same as its data's name.<br>
     　<br>
 
-* **Change Data's Name to Object's Name**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Top.png) **Change Data's Name to Object's Name**<br>
     Change the data's name to the same as its object's name.<br>
     　<br>
 
@@ -52,7 +52,10 @@
     Set how to sync playback.<br>
     　<br>
 
-* **Save Current View**<br>
+* <details><summary><strong>Save Current View</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/sidebar/SUB_save_view_EG.png)
+    </details>
     Save current view's location, rotation and distance.<br>
     　<br>
 
@@ -129,23 +132,23 @@
 
 </details>
 
-* **オブジェクト名をクリップボードにコピー**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_ObjectIcon.png) **オブジェクト名をクリップボードにコピー**<br>
     アクティブなオブジェクトの名前をクリップボードにコピーします。<br>
     　<br>
 
-* **ボーン名をクリップボードにコピー**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_DatatIcon.png) **ボーン名をクリップボードにコピー**<br>
     アクティブなボーン名をクリップボードにコピーします。<br>
     　<br>
 
-* **データ名をクリップボードにコピー**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_BoneIcon.png) **データ名をクリップボードにコピー**<br>
     アクティブなオブジェクトのデータ名をクリップボードにコピーします。<br>
     　<br>
 
-* **オブジェクト名をデータ名に揃える**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bottom.png) **オブジェクト名をデータ名に揃える**<br>
     オブジェクト名をデータ名と同じ名前に変更します。<br>
     　<br>
 
-* **データ名をオブジェクト名に揃える**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Top.png) **データ名をオブジェクト名に揃える**<br>
     データ名をオブジェクト名と同じ名前に変更します。<br>
     　<br>
 
@@ -171,7 +174,10 @@
     再生を同期する方法を設定します。<br>
     　<br>
 
-* **現在の視点を保存**<br>
+* <details><summary><strong>現在の視点を保存</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/sidebar/SUB_save_view.png)
+    </details>
     現在のビューの位置・角度・距離を保存します。<br>
     　<br>
 
