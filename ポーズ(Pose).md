@@ -6,7 +6,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_pose_const_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/BASE_pose_const_EG.png)
 
 </details>
 
@@ -24,7 +24,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_pose_hide_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/BASE_pose_show_EG.png)
 
 </details>
 
@@ -46,7 +46,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_select_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/BASE_pose_select_EG.png)
 
 </details>
 
@@ -96,9 +96,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_special_adv_EG.png)
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_special_name_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/BASE_pose_special_EG.png)
 
 </details>
 
@@ -162,7 +160,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_pose_const.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/BASE_pose_const.png)
 
 </details>
 
@@ -181,7 +179,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_pose_hide.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/BASE_pose_show.png)
 
 </details>
 
@@ -203,7 +201,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_select.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/BASE_pose_select.png)
 
 </details>
 
@@ -253,9 +251,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_special_adv.png)
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_special_name.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/BASE_pose_special.png)
 
 </details>
 
