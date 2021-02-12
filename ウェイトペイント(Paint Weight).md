@@ -6,7 +6,7 @@
 
 <details open='True'><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/weight_paint_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/weight/BASE_weight_EG.png)
 
 </details>
 
@@ -43,7 +43,7 @@
 
 <details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/weight_paint.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/weight/BASE_weight.png)
 
 </details>
 
