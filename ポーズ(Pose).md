@@ -249,7 +249,7 @@
 
 * <details><summary><strong>IKの回転制限をコンストレイントに変換</strong></summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_ik_to_const.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_ik_to_const.png)
     </details>
     選択されたボーンのIKの回転制限設定を、回転制限コンストレイントとして設定します。<br>
     　<br>
@@ -257,7 +257,7 @@
 
 * <details><summary><strong>回転制限コンストレイントをIKの回転制限に変換</strong></summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_const_to_ik.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_const_to_ik.png)
     </details>
     選択されたボーンの回転制限コンストレイントを、IKの回転制限設定として設定します。<br>
     　<br>
@@ -278,7 +278,7 @@
 
 * <details><summary><strong>選択を制限 (非選択)</strong></summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_restrict.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_restrict.png)
     </details>
     選択されていないボーンを選択不可能に変更します。<br>
     　<br>
@@ -318,28 +318,28 @@
 
 * <details><summary><strong>ボーンを選択 (片側)</strong></summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_side.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_side.png)
     </details>
     片側のボーンを選択します"。<br>
     　<br>
 
 * <details><summary><strong>ボーンを選択 (全ての子)</strong></summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_child.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_child.png)
     </details>
     選択されたボーンの全ての子ボーンを選択します。<br>
     　<br>
 
 * <details><summary><strong>ボーンを選択 (全ての親)</strong></summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_parent.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_parent.png)
     </details>
     選択されたボーンの全ての親ボーンを選択します。<br>
     　<br>
 
 * <details><summary><strong>ボーンを選択 (全ての親 & 子)</strong></summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_both.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_both.png)
     </details>
     選択されたボーンの全ての親と子ボーンを選択します。<br>
     　<br>
@@ -358,7 +358,7 @@
 
 * <details><summary><strong>ボーンを選択 (名前が共通)</strong></summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_name.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_name.png)
     </details>
     アクティブなボーンに対し、名前のドット付き番号や左右の接尾辞以外の部分が同じボーンを選択します。<br>
     　<br>
@@ -402,7 +402,7 @@
 
 * <details><summary><strong>グリースペンシルに沿ってボーンを配置</strong></summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_pose_grease.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_pose_grease.png)
     </details>
     選択されたボーンを指定したグリースペンシルやアノテーションに沿って配置します。<br>
     　<br>
@@ -410,7 +410,7 @@
 
 * <details><summary><strong>鎖状のリジッドボディオブジェクトを作成</strong></summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_rigid.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_rigid.png)
     </details>
     選択されたボーンから鎖状のリジッドボディオブジェクトを作成し、ボーンをそれらに追随させます。<br>
     　<br>
@@ -418,21 +418,21 @@
 
 * <details><summary><strong>カスタムシェイプを作成</strong></summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_custom.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_custom.png)
     </details>
     選択ボーンのカスタムシェイプを作成します。<br>
     　<br>
 
 * <details><summary><strong>スローペアレントを設定</strong></summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_slow_parent.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_slow_parent.png)
     </details>
     選択されたボーンにスローペアレントを設定します。<br>
     　<br>
 
 * <details><summary><strong>現在の回転を制限に変換</strong></summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_convert_limit.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_convert_limit.png)
     </details>
     現在のボーンの回転に基づいて、回転制限コンストレイントやIKの回転制限を設定します。<br>
     　<br>
@@ -451,14 +451,14 @@
 
 * <details><summary><strong>ボーン名を正規表現で置換</strong></summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_rename_regular.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_rename_regular.png)
     </details>
     選択されたボーンの名前を、正規表現を使って置換します。<br>
     　<br>
 
 * <details><summary><strong>接尾辞を変更</strong></summary>
 
-    ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_change_suffix.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_change_suffix.png)
     </details>
     選択されたボーン名の接尾辞を指定した形式に変換します。<br>
     　<br>
