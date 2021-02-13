@@ -9,7 +9,10 @@
 
 </details>
 
-* **Copy Node Tree to Other Materials**<br>
+* <details><summary><strong>Copy Node Tree to Other Materials</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shader/SUB_copy_node_EG.png)
+    </details>
     Copy all of active material's nodes to other material.<br>
     　<br>
 
@@ -53,7 +56,10 @@
 
 </details>
 
-* **ノードツリーを他のマテリアルにコピー**<br>
+* <details><summary><strong>ノードツリーを他のマテリアルにコピー</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shader/SUB_copy_node_EG.png)
+    </details>
     アクティブなマテリアルの全てのノードを他のマテリアルにコピーします。<br>
     　<br>
 
