@@ -13,23 +13,23 @@
 #### Functions in Panel
 ------------------------------
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/iconse/Icon_UpDown.png) **Switch User Preference Tab**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_UpDown.png) **Switch User Preference Tab**<br>
     Switch user settings tab in turn.<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/iconse/Icon_Collapse.png) **Close All Children**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Collapse.png) **Close All Children**<br>
     Close all keymap Children.<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/iconse/Icon_Link.png) **Move Expanded Key Binding to Other Categories**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Link.png) **Move Expanded Key Binding to Other Categories**<br>
     Move the expanded key binding to other categories.<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/iconse/Icon_Search.png) **Search by Key-Binding**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Search.png) **Search by Key-Binding**<br>
     Show keymaps which key bindings contain the designated key.<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/iconse/Icon_X.png) **Clear Target Key-Binding**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_X.png) **Clear Target Key-Binding**<br>
     Set empty value as target key-binding for filtering.<br>
     　<br>
     　<br>
@@ -122,23 +122,23 @@
 #### パネル上の機能
 ------------------------
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/iconse/Icon_UpDown.png) **ユーザー設定のタブを切り替え**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_UpDown.png) **ユーザー設定のタブを切り替え**<br>
     ユーザー設定のタブを順番に切り替えます。<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/iconse/Icon_Collapse.png) **項目を全て閉じる**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Collapse.png) **項目を全て閉じる**<br>
     キーマップの項目を全て閉じます。<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/iconse/Icon_Linkn.png) **展開しているキーバインドを別のカテゴリへ移動**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Linkn.png) **展開しているキーバインドを別のカテゴリへ移動**<br>
     展開しているキーバインドを、他のカテゴリに移動します。<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/iconse/Icon_Search.png) **キーバインドで検索**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Search.png) **キーバインドで検索**<br>
     指定したキーをキーバインドに含むキーマップを表示します。<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/iconse/Icon_X.png) **検索対象のキーをクリア**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_X.png) **検索対象のキーをクリア**<br>
     キーマップ検索の対象を未指定に戻します。<br>
     　<br>
     　<br>
