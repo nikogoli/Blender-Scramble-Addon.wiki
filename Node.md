@@ -1,4 +1,3 @@
-<details><summary><strong>English</strong></summary><div>
 
 ### ◆ "Shader Editor" Area > "Node" Menu
 ---------------------------------------
@@ -39,53 +38,3 @@
     Switch "Hide BOTH of sidebar and toolbar" to "Show ONLY toolbar" to "Show ONLY sidebar".<br>
     　<br>
 
-
-</div></details>
-
-
-
-<details open="True"><summary><strong>日本語</strong></summary><div>
-
-
-### ◆ 「シェーダーエディター」エリア > 「ノード」メニュー
----------------------------------------
-
-<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shader/BASE_shader_node.png)
-
-</details>
-
-* <details><summary><strong>ノードツリーを他のマテリアルにコピー</strong></summary>
-
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shader/SUB_copy_node.png)
-    </details>
-    アクティブなマテリアルの全てのノードを他のマテリアルにコピーします。<br>
-    　<br>
-
-
-
-### ◆ 「シェーダーエディター」エリア > 「ビュー」メニュー
----------------------------------------
-
-<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shader/BASE_shader_view.png)
-
-</details>
-
-* **パネル表示切り替え：「両方」**<br>
-    『サイドバー/ツールバーの両方を表示』と『両方を隠す』を切り替えます。<br>
-    　<br>
-
-* **パネル表示切り替え：「順番」**<br>
-    「両方を隠す → ツールバーのみ表示 → サイドバーのみ表示 → 両方を表示」の順で切り替えます。<br>
-    　<br>
-
-* **パネル表示切り替え：「片方」**<br>
-    「両方を隠す → ツールバーのみ表示 → サイドバーのみ表示」の順で切り替えます。<br>
-    　<br>
-
-
-
-</div></details>

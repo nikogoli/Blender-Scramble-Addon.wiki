@@ -1,5 +1,3 @@
-<details><summary><strong>English</strong></summary><div>
-
 
 ### ◆ "3D View" Area > "Weight Paint" Mode > "Weights" Menu
 ---------------------------------------
@@ -47,56 +45,3 @@
     　<br>
 
 
-</div></details>
-
-
-<details open="True"><summary><strong>日本語</strong></summary><div>
-
-
-### ◆ 「3Dビュー」エリア > 「ウェイトペイント」モード > 「ウェイト」メニュー
----------------------------------------
-
-<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
-
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/weight/BASE_weight.png)
-
-</details>
-
-* <details><summary><strong>指定したボーンのウェイトを加算</strong></summary>
-
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/weight/SUB_weight_add.png)
-    </details>
-    アクティブな頂点グループに対し、指定したボーンで利用される頂点グループのウェイトを追加します。<br>
-    　<br>
-
-* <details><summary><strong>指定したボーンのウェイトを減算</strong></summary>
-
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/weight/SUB_weight_subtract.png)
-    </details>
-    アクティブな頂点グループから、指定したボーンで利用される頂点グループのウェイトを削除します。<br>
-    　<br>
-
-* **ウェイトをぼかす (アクティブなグループ)**<br>
-    <details><summary><strong>ウェイトをぼかす (全てのグループ)</strong></summary>
-
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/weight/SUB_blur.png)
-    </details>
-    アクティブ、もしくは全ての頂点グループのウェイトをぼかします。<br>
-    　<br>
-
-* <details><summary><strong>全ての頂点のウェイトを平均化</strong></summary>
-
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/weight/SUB_weight_average.png)
-    </details>
-    全ての頂点のウェイトを、それらの平均値に変更します。<br>
-    　<br>
-
-* <details><summary><strong>重なった部分にウェイトを設定</strong></summary>
-
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/weight/SUB_overlap.png)
-    </details>
-    アクティブなオブジェクトにおいて、他の選択オブジェクトと重なる部分の頂点にウェイトを設定します。<br>
-    　<br>
-
-
-</div></details>
