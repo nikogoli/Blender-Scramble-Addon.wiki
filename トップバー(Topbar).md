@@ -8,7 +8,10 @@
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/BASE_topbar_file_EG.png)
 </details>
 
-* **Open last used file**<br>
+#### Functions in Menu
+----------------------------
+
+* **Open Last Used File**<br>
     Open the file at the top of 'Open Recent'.<br>
     　<br>
 
@@ -23,37 +26,17 @@
 * **Restart**<br>
     Restart Blender.<br>
     　<br>
+    　<br>
 
-* **Rename all of specific Data  (use cautiously)**<br>
+
+#### Functions in "Manipulate Data Together" Menu
+------------------------------------
+
+* <details><summary><strong>Rename all of specific Data (use cautiously)</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_rename_together_EG.png)
+    </details>
     Rename all of the designated type's data.<br>
-    　<br>
-
-* **Set 'All Edges' Property Together**<br>
-    Set 'All Edges' property of all objects.<br>
-    　<br>
-
-* **Set display method in viewport together**<br>
-    Set display method in viewport together for all of the designated type's objects.<br>
-    　<br>
-
-* **Match All Data Names to Objects' Names**<br>
-    Change all objects' linked data names to their objects' names.<br>
-    　<br>
-
-* **Copy FreeStyle Line Color to All Other Materials**<br>
-    Copy the active material's FreeStyle line color to all other materials.<br>
-    You can also copy it to only selected objects' material.<br>
-    　<br>
-
-* **Match All FreeStyle Line Colors to Diffuse Colors**<br>
-    Change all materials' FreeStyle line colors to their diffuse colors in viewport.<br>
-    You can also apply to only selected objects' material.<br>
-    **CAUTION**: "diffuse color" is a color defined at 'Viewport Display' panel in Material Tab, NOT "material color".<br>
-    　<br>
-
-* **Set All Materials' Diffuse Colors**<br>
-    Set all materials' diffuse colors in viewport.<br>
-    **CAUTION**: "diffuse color" is a color defined at 'Viewport Display' panel in Material Tab, NOT "material color".<br>
     　<br>
 
 * **Match All Texture Names to Image File Names**<br>
@@ -66,10 +49,65 @@
     Names of images that have no links are not changed.<br>
     　<br>
 
-* **Match All Physics' Start/End to Rendering's ones**<br>
+* <details><summary><strong></strong>Match All Physics' Start/End to Rendering's ones</summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_set_physics_EG.png)
+    </details>
     Change all physics' start / end frames to the rendering's start / end frames.<br>
     　<br>
+    　<br>
 
+
+#### Functions in "Manipulate Objects Together" Menu
+---------------------------------
+
+* <details><summary><strong>Set 'All Edges' Property Together</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_set_edge_EG.png)
+    </details>
+    Set 'All Edges' property of all objects.<br>
+    　<br>
+
+* <details><summary><strong>Set Display Method in Viewport Together</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_set_view_EG.png)
+    </details>
+    Set display method in viewport together for all of the designated type's objects.<br>
+    　<br>
+
+* **Match All Data Names to Objects' Names**<br>
+    Change all objects' linked data names to their objects' names.<br>
+    　<br>
+    　<br>
+
+
+#### Functions in "Manipulate Material Together" Menu
+-------------------------------------------
+
+* <details><summary><strong>Copy FreeStyle Line Color to All Other Materials</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_copy_linecolor_EG.png)
+    </details>
+    Copy the active material's FreeStyle line color to all other materials.<br>
+    You can also copy it to only selected objects' material.<br>
+    　<br>
+
+* <details><summary><strong>Match All FreeStyle Line Colors to Diffuse Colors</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_match_linecolor_EG.png)
+    </details>
+    Change all materials' FreeStyle line colors to their diffuse colors in viewport.<br>
+    You can also apply to only selected objects' material.<br>
+    **CAUTION**: "diffuse color" is a color defined at 'Viewport Display' panel in Material Tab, NOT "material color".<br>
+    　<br>
+
+* <details><summary><strong>Set All Materials' Diffuse Colors</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_set_color_EG.png)
+    </details>
+    Set all materials' diffuse colors in viewport.<br>
+    **CAUTION**: "diffuse color" is a color defined at 'Viewport Display' panel in Material Tab, NOT "material color".<br>
+    　<br>
 
 
 ### ◆ Topbar > "File" Menu > "External Data" Menu
@@ -80,6 +118,10 @@
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/BASE_topbar_external_EG.png)
 
 </details>
+
+* **Reload All Images**<br>
+    Reload all images from their linked files.<br>
+    　<br>
 
 * **Save All Image Files in 'textures' Folder**<br>
     Create 'textures' folder at the directory where the blend file exists, or Select the folder if it already exists, and then, copy all the image files used as images in it.<br>
@@ -108,30 +150,60 @@
 
 </details>
 
-* **Set Rendering Image's Size (%)**<br>
+* <details><summary><strong>Set Rendering Image's Size (%)</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_render_size_EG.png)
+    </details>
     Set rendering's size as a percentage of the resolution settings.<br>
     　<br>
 
-* **Set Render Slot**<br>
+* <details><summary><strong>Set Render Slot</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_render_slot_EG.png)
+    </details>
     Change the render slot.<br>
     　<br>
 
-* **Change Number of Threads**<br>
+* <details><summary><strong>Set File Format</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_render_format_EG.png)
+    </details>
+    Change file format of the rendering's result.<br>
+    　<br>
+
+* <details><summary><strong>Change Number of Threads</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_thread_EG.png)
+    </details>
     Toggles thread number of CPUS used to render.<br>
     (Enabled only when render engine is 'Cycles')<br>
     　<br>
 
-* **Set Subsurfs' Subdivisions when Rendering**<br>
+* <details><summary><strong>Set Subsurfs' Subdivisions when Rendering</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_render_subsurf_EG.png)
+    </details>
     Set "numbers of subdivisions when rendering" of all subdivision surface modifiers together.<br>
     　<br>
 
-* **Set Subdivisions Based on Number in Viewport**<br>
+* <details><summary><strong>Change 'Simplify' Settings</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_simplify_EG.png)
+    </details>
+    Change render's 'simplify' settings.<br>
+    　<br>
+    　<br>
+
+#### Function in "Set Subsurfs' Subdivisions when Rendering" Menu
+----------------------------
+
+* <details><summary><strong>Set Subdivisions Based on Number in Viewport</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_set_subsurf_EG.png)
+    </details>
     Set "number of subdivisions when rendering" of all subdivision surface modifiers based on "number in viewport".<br>
     　<br>
 
-* **Change 'Simplify' Settings**<br>
-    Change render's 'simplify' settings.<br>
-    　<br>
 
 
 
@@ -186,6 +258,8 @@
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/BASE_topbar_file.png)
 </details>
 
+#### メニュー内の機能
+-----------------------------
 
 * **最後に使ったファイルを開く**<br>
     「最近使用したファイル」の一番上のファイルを開きます。<br>
@@ -202,37 +276,17 @@
 * **再起動**<br>
     Blenderを再起動します。<br>
     　<br>
+    　<br>
 
-* **特定のデータをまとめてリネーム(使用には注意を)**<br>
+
+#### 「データをまとめて処理」メニュー内の機能
+--------------------------
+
+* <details><summary><strong>特定のデータをまとめてリネーム (使用には注意を)</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_rename_together.png)
+    </details>
     指定したタイプのデータをまとめてリネームします。<br>
-    　<br>
-
-* **「すべての辺を表示」をまとめて設定**<br>
-    全てのオブジェクトにおいて、「すべての辺を表示」を設定します。<br>
-    　<br>
-
-* **ビューポートでの表示形式をまとめて設定**<br>
-    指定したタイプの全てのオブジェクトについて、ビューポートでの表示設定をまとめて設定します。<br>
-    　<br>
-
-* **データ名をオブジェクト名にまとめて揃える**<br>
-    全てのオブジェクトのリンクされたデータを、それぞれのオブジェクト名に一致させます。<br>
-    　<br>
-
-* **FreeStyleのラインカラーを他の全マテリアルにコピー**<br>
-    アクティブなマテリアルのFreeStyleのラインカラーを、他の全てのマテリアルにコピーします。<br>
-    選択されたオブジェクトのマテリアルのみにコピーすることも可能です。<br>
-    　<br>
-
-* **全てのFreeStyleのラインカラーをディフューズ色に揃える**<br>
-    全てのマテリアルのFreeStyleのラインカラーを、ビューポートでのディフューズ色に一致させます。<br>
-    選択されたオブジェクトのマテリアルのみに適用することも可能です。<br>
-    **注意**：「ディフューズ色」とはマテリアルタブの「ビューポート表示」で設定する色であり、「マテリアルの色」とは異なります。<br>
-    　<br>
-
-* **全てのマテリアルのディフューズ色を設定**<br>
-    全てのマテリアルのビューポートでのディフューズ色を設定します。<br>
-    **注意**：「ディフューズ色」とはマテリアルタブの「ビューポート表示」で設定する色であり、「マテリアルの色」とは異なります。<br>
     　<br>
 
 * **全てのテクスチャ名を画像ファイル名に揃える**<br>
@@ -245,10 +299,65 @@
     リンク先がない画像の名前は変更されません。<br>
     　<br>
 
-* **全ての物理演算の開始/終了をレンダリングに揃える**<br>
+* <details><summary><strong>全ての物理演算の開始/終了をレンダリングに揃える</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_set_physics.png)
+    </details>
     全ての物理演算の開始/終了フレームを、レンダリングの開始/終了フレームに一致させます。<br>
     　<br>
+    　<br>
 
+
+#### 「オブジェクトをまとめて処理」メニュー内の機能
+------------------------
+
+* <details><summary><strong>「すべての辺を表示」をまとめて設定</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_set_edge.png)
+    </details>
+    全てのオブジェクトにおいて、「すべての辺を表示」を設定します。<br>
+    　<br>
+
+* <details><summary><strong>ビューポートでの表示形式をまとめて設定</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_set_view.png)
+    </details>
+    指定したタイプの全てのオブジェクトについて、ビューポートでの表示設定をまとめて設定します。<br>
+    　<br>
+
+* **データ名をオブジェクト名にまとめて揃える**<br>
+    全てのオブジェクトのリンクされたデータを、それぞれのオブジェクト名に一致させます。<br>
+    　<br>
+    　<br>
+
+
+#### 「マテリアルをまとめて処理」メニュー内の機能
+----------------------------
+
+* <details><summary><strong>FreeStyleのラインカラーを他の全マテリアルにコピー</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_copy_linecolor.png)
+    </details>
+    アクティブなマテリアルのFreeStyleのラインカラーを、他の全てのマテリアルにコピーします。<br>
+    選択されたオブジェクトのマテリアルのみにコピーすることも可能です。<br>
+    　<br>
+
+* <details><summary><strong>全てのFreeStyleのラインカラーをディフューズ色に揃える</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_match_linecolor.png)
+    </details>
+    全てのマテリアルのFreeStyleのラインカラーを、ビューポートでのディフューズ色に一致させます。<br>
+    選択されたオブジェクトのマテリアルのみに適用することも可能です。<br>
+    **注意**：「ディフューズ色」とはマテリアルタブの「ビューポート表示」で設定する色であり、「マテリアルの色」とは異なります。<br>
+    　<br>
+
+* <details><summary><strong>全てのマテリアルのディフューズ色を設定</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_set_color.png)
+    </details>
+    全てのマテリアルのビューポートでのディフューズ色を設定します。<br>
+    **注意**：「ディフューズ色」とはマテリアルタブの「ビューポート表示」で設定する色であり、「マテリアルの色」とは異なります。<br>
+    　<br>
 
 
 ### ◆ トップバー > 「ファイル」メニュー > 「外部データ」メニュー
@@ -287,29 +396,60 @@
 
 </details>
 
-* **レンダリング画像のサイズ(%)を設定**<br>
+* <details><summary><strong>レンダリング画像のサイズ(%)を設定</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_render_size.png)
+    </details>
     設定解像度に対するレンダリング結果の大きさをパーセンテージで設定します。<br>
     　<br>
 
-* **レンダースロットを設定**<br>
+* <details><summary><strong>レンダースロットを設定</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_render_slot.png)
+    </details>
     レンダリングスロットを変更します。<br>
     　<br>
 
-* **スレッド数を切り替え**<br>
+* <details><summary><strong>ファイルフォーマットを設定</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_render_format.png)
+    </details>
+    レンダリング結果のファイルフォーマットを変更します。<br>
+    　<br>
+
+
+* <details><summary><strong>スレッド数を切り替え</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_thread.png)
+    </details>
     レンダリングに使用するCPUのスレッド数を変更します。<br>
     (レンダリングエンジンが Cycles であるときのみ実行可能)<br>
     　<br>
 
-* **レンダリング時のサブサーフの細分化数を設定**<br>
+* <details><summary><strong>レンダリング時のサブサーフの細分化数を設定</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_render_subsurf.png)
+    </details>
     全てのサブディビジョンサーフェスモディファイアの「レンダリング時の細分化数」をまとめて設定します。<br>
     　<br>
 
-* **ビューポートの細分化数を基準にして設定**<br>
-    全てのサブディビジョンサーフェスモディファイアの「レンダリング時の細分化数」を、「ビューポートでの細分化数」を基準にして設定します。<br>
+* <details><summary><strong>「簡略化」設定を変更</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_simplify.png)
+    </details>
+    レンダリングの「簡略化」設定を変更します。<br>
+    　<br>
     　<br>
 
-* **「簡略化」設定を変更**<br>
-    レンダリングの「簡略化」設定を変更します。<br>
+
+#### 「レンダリング時のサブサーフの細分化数を設定」メニュー内の機能
+----------------------
+
+* <details><summary><strong>ビューポートの細分化数を基準にして設定</strong></summary>
+
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_set_subsurf.png)
+    </details>
+    全てのサブディビジョンサーフェスモディファイアの「レンダリング時の細分化数」を、「ビューポートでの細分化数」を基準にして設定します。<br>
     　<br>
 
 
