@@ -1,4 +1,39 @@
 
+
+### ◆ "UV/Image Editor" Area > "View" Menu
+---------------------------------------
+
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image/BASE_uv_view_EG.png)
+
+</details>
+
+* <details><summary><strong>Set 2DCursor Position</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image/SUB_2d_cursor_EG.png)
+    </details>
+    Move 2D cursor to a designated position.<br>
+    (Enabled only at UV Editor)<br>
+    　<br>
+
+* **Toggle Panel : 'BOTH'**<br>
+    Toggele "Show BOTH of Sidebar and Toolbar" and "Hide BOTH of them".<br>
+    　<br>
+
+* **Toggle Panel : 'IN-TURN'**<br>
+    Switch "Hide BOTH of sidebar and toolbar" to "Show ONLY toolbar" to "Show ONLY sidebar" to "Show BOTH".<br>
+    　<br>
+
+* **Toggle Panel : 'ONE-SIDE'**<br>
+    Switch "Hide BOTH of sidebar and toolbar" to "Show ONLY toolbar" to "Show ONLY sidebar".<br>
+    　<br>
+
+* **Pie menu : Sidebar/Toolbar**<br>
+    Toggle sidebar and toolbar's display states.<br>
+    　<br>
+
+
 ### ◆ "Image Editor" Area > "Image" Menu
 ---------------------------------------
 
@@ -193,41 +228,6 @@
     </details>
     Create a noise image with specified settings and add it as new image.<br>
     　<br>
-
-
-### ◆ "UV/Image Editor" Area > "View" Menu
----------------------------------------
-
-<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image/BASE_uv_view_EG.png)
-
-</details>
-
-* <details><summary><strong>Set 2DCursor Position</strong></summary>
-
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image/SUB_2d_cursor_EG.png)
-    </details>
-    Move 2D cursor to a designated position.<br>
-    (Enabled only at UV Editor)<br>
-    　<br>
-
-* **Toggle Panel : 'BOTH'**<br>
-    Toggele "Show BOTH of Sidebar and Toolbar" and "Hide BOTH of them".<br>
-    　<br>
-
-* **Toggle Panel : 'IN-TURN'**<br>
-    Switch "Hide BOTH of sidebar and toolbar" to "Show ONLY toolbar" to "Show ONLY sidebar" to "Show BOTH".<br>
-    　<br>
-
-* **Toggle Panel : 'ONE-SIDE'**<br>
-    Switch "Hide BOTH of sidebar and toolbar" to "Show ONLY toolbar" to "Show ONLY sidebar".<br>
-    　<br>
-
-* **Pie menu : Sidebar/Toolbar**<br>
-    Toggle sidebar and toolbar's display states.<br>
-    　<br>
-
 
 
 ### ◆ "UV Editor" Area > "Select" Menu
