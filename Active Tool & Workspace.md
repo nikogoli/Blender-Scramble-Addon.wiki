@@ -26,7 +26,7 @@
     Remove active texture slot.<br>
     　<br>
 
-* <details><summary><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_IconImage.png"><strong> Add Image as Base Color</strong></summary>
+* <details><summary><img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_ImageIcon.png"><strong> Add Image as Base Color</strong></summary>
 
     ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/active_tool_&_workspace/SUB_add_image_EG.png)
     </details>    
