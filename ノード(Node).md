@@ -58,7 +58,7 @@
 
 * <details><summary><strong>ノードツリーを他のマテリアルにコピー</strong></summary>
 
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shader/SUB_copy_node_EG.png)
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/shader/SUB_copy_node.png)
     </details>
     アクティブなマテリアルの全てのノードを他のマテリアルにコピーします。<br>
     　<br>
