@@ -1,6 +1,67 @@
 
+### ◆ "3D View" Area > "Edit" Mode with Armature > "Select" Menu
+---------------------------------------
 
-### ◆ "3D View" Area > "Edit" Mode with Armature  > "Armature" Menu
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_armature/BASE_armature_select_EG.png)
+
+</details>
+
+
+#### Function in Menu
+----------------------------------
+
+* **Select Bones to Mouse**<br>
+    Select bones which exist between selected bones and mouse position.<br>
+    　<br>
+
+* **Change Selection (Flipped-Name)**<br>
+    Select bones which have left-right-flipped name of currently selected and deselect old one.<br>
+    　<br>
+
+* **Select Bones (Flipped-Name)**<br>
+    Select bones which have left-right-flipped name of currently selected.<br>
+    　<br>
+
+* **Select Bone (Dot-Number)**<br>
+    Select bones which names end with dot-number.<br>
+    　<br>
+
+* <details><summary><strong>Select Bones (One Side)</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_side_EG.png)
+    </details>
+    Select bones on one side.<br>
+    　<br>
+
+* <details><summary><strong>Select Bones (All Children)</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_child_EG.png)
+    </details>
+    Select all children of selected bones.<br>
+    　<br>
+
+* <details><summary><strong>Select Bones (All Parent)</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_parent_EG.png)
+    </details>
+    Select all parents of selected bones.<br>
+    　<br>
+
+* <details><summary><strong>Select Bones (All Parent & Children)</strong></summary>
+
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/3d_pose/SUB_select_both_EG.png)
+    </details>
+    Select all parents and children of selected bones.<br>
+    　<br>
+
+* **Select Bones (Between Two)**<br>
+    Select bones which exist between two selected bones.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "Edit" Mode with Armature > "Armature" Menu
 ---------------------------------------
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
