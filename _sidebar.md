@@ -4,7 +4,7 @@
 
 
 <details open="True"><summary>
-	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Property.png" width="12%"><strong> プロパティエディター</strong><br>&emsp;&emsp;&emsp;<strong>Property Editor</strong>
+	<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Property.png" width="12%"><strong> プロパティエディター</strong><br>&emsp;&emsp;&emsp;&emsp;<strong>Property Editor</strong>
 </summary>
 　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png" width="12%"><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/アクティブツールとワークスペース-(Active-Tool-&-Workspace)"> アクティブツール</a><br>
 　<img src="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Render.png" width="12%"><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/レンダー-プロパティ-(Render-Property)"> レンダー</a><br>
