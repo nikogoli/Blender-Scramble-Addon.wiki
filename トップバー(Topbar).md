@@ -98,7 +98,7 @@
     </details>
     Change all materials' FreeStyle line colors to their diffuse colors in viewport.<br>
     You can also apply to only selected objects' material.<br>
-    **CAUTION**: "diffuse color" is a color defined at 'Viewport Display' panel in Material Tab, NOT "material color".<br>
+    <strong>CAUTION</strong>: "diffuse color" is a color defined at 'Viewport Display' panel in Material Tab, NOT "material color".<br>
     　<br>
 
 * <details><summary><strong>Set All Materials' Diffuse Colors</strong></summary>
@@ -106,7 +106,7 @@
     ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_set_color_EG.png)
     </details>
     Set all materials' diffuse colors in viewport.<br>
-    **CAUTION**: "diffuse color" is a color defined at 'Viewport Display' panel in Material Tab, NOT "material color".<br>
+    <strong>CAUTION</strong>: "diffuse color" is a color defined at 'Viewport Display' panel in Material Tab, NOT "material color".<br>
     　<br>
 
 
@@ -348,7 +348,7 @@
     </details>
     全てのマテリアルのFreeStyleのラインカラーを、ビューポートでのディフューズ色に一致させます。<br>
     選択されたオブジェクトのマテリアルのみに適用することも可能です。<br>
-    **注意**：「ディフューズ色」とはマテリアルタブの「ビューポート表示」で設定する色であり、「マテリアルの色」とは異なります。<br>
+    <strong>注意</strong>：「ディフューズ色」とはマテリアルタブの「ビューポート表示」で設定する色であり、「マテリアルの色」とは異なります。<br>
     　<br>
 
 * <details><summary><strong>全てのマテリアルのディフューズ色を設定</strong></summary>
@@ -356,7 +356,7 @@
     ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_set_color.png)
     </details>
     全てのマテリアルのビューポートでのディフューズ色を設定します。<br>
-    **注意**：「ディフューズ色」とはマテリアルタブの「ビューポート表示」で設定する色であり、「マテリアルの色」とは異なります。<br>
+    <strong>注意</strong>：「ディフューズ色」とはマテリアルタブの「ビューポート表示」で設定する色であり、「マテリアルの色」とは異なります。<br>
     　<br>
 
 
