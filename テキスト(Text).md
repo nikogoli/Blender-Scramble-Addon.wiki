@@ -6,7 +6,7 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/text_EG.png)
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/text/BASE_text_EG.png)
 
 </details>
 
@@ -26,7 +26,7 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/text.png)
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/text/BASE_text.png)
 
 </details>
 
