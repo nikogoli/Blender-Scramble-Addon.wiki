@@ -1,4 +1,22 @@
 
+### ◆ "User Prefences" Area > "Add-ons" Tab (Side Area)
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/preference/BASE_pref_addon_EG.png)
+
+</details>
+
+* **Update Scramble Addon**<br>
+    Download 'Scramble Addon' and update to it.<br>
+    　<br>
+
+* **Toggle Display of 'On/Off Additional Items'**<br>
+    Show or hide 'turn on/off additional items' buttons displayed at end of menus added by the add-on.<br>
+    　<br>
+
+
 ### ◆ "User Prefences" Area > "Keymap" Tab (Side Area)
 ---------------------------------------
 
@@ -64,24 +82,6 @@
 
 * **Show Shortcut List in Browser**<br>
     Show the page to check assigned shortcuts in browser.<br>
-    　<br>
-
-
-### ◆ "User Prefences" Area > "Add-ons" Tab (Side Area)
----------------------------------------
-
-<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
-
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/preference/BASE_pref_addon_EG.png)
-
-</details>
-
-* **Update Scramble Addon**<br>
-    Download 'Scramble Addon' and update to it.<br>
-    　<br>
-
-* **Toggle Display of 'On/Off Additional Items'**<br>
-    Show or hide 'turn on/off additional items' buttons displayed at end of menus added by the add-on.<br>
     　<br>
 
 
