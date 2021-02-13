@@ -130,7 +130,7 @@
     キーマップの項目を全て閉じます。<br>
     　<br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Linkn.png) **展開しているキーバインドを別のカテゴリへ移動**<br>
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Link.png) **展開しているキーバインドを別のカテゴリへ移動**<br>
     展開しているキーバインドを、他のカテゴリに移動します。<br>
     　<br>
 
