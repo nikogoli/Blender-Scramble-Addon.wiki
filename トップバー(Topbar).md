@@ -159,7 +159,7 @@
 
 * <details><summary><strong>Set Render Slot</strong></summary>
 
-    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_render_slot_EG.png)
+    ![Sub Panel](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_render_slots_EG.png)
     </details>
     Change the render slot.<br>
     　<br>
@@ -405,7 +405,7 @@
 
 * <details><summary><strong>レンダースロットを設定</strong></summary>
 
-    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_render_slot.png)
+    ![サブパネル](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/topbar/SUB_render_slots.png)
     </details>
     レンダリングスロットを変更します。<br>
     　<br>
