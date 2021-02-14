@@ -92,6 +92,10 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 
 
 * ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png)![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Weight.png) **ウェイトペイント / Weight Paint**
+
+|      | 
+|:---- |
+|[ウェイト メニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ウェイトペイント#-3dビューエリア--ウェイトペイントモード--ウェイトメニュー) / [Weight Menu](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Weight-Paint#-3d-view-area--weight-paint-mode--weights-menu)|
 <br>
 
 
@@ -114,10 +118,18 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 
 
 * ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Dopesheet.png) **ドープシート / Dopesheet**
+
+|      |
+|:---- |
+|[キー メニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ドープシート#-ドープシートエリア--キーメニュー) / [Key Menu](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Dopesheet#-dope-sheet-area--key-menu)|
 <br>
 
 
 * ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Text.png) **テキスト / Text**
+
+|      |
+|:---- |
+|[テキスト メニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/テキスト#-テキストエディターエリア--テキストメニュー) / [Text Menu](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Text#-text-editor-area--text-menu)|
 <br>
 
 
