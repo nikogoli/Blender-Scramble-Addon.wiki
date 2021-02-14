@@ -243,8 +243,8 @@
 	&emsp;&emsp;&emsp;&emsp;<strong><a href="https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Text"> Text Editor</a></strong>
 </summary>
  
-* [ヘッダー：テキスト](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/テキスト#-テキストエディターエリア--テキストメニュー)<br>
-	[ヘッダー：テキスト](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Text#-text-editor-area--text-menu)
+* [テキスト メニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/テキスト#-テキストエディターエリア--テキストメニュー)<br>
+	[Text Menu](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Text#-text-editor-area--text-menu)
 </details>
 
 
