@@ -1,6 +1,6 @@
 [**Home**](https://github.com/nikogoli/Blender-Scramble-Addon/wiki)
 
-[**使い方 (How to use)**](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/02_使い方-(How-to-use))
+**[インストール (Installation)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/01_インストール-(Installation))**
 
 
 <details open="True"><summary>
