@@ -49,7 +49,7 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 |![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Armature.png) [アーマチュア](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/アーマチュア-プロパティ)<br>　　[Armature](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Armature-Property)|![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bone.png) [ボーン](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ボーン-プロパティ)<br>　　[Bone](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Bone-Property)|![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Bone_const.png) [ボーンコンストレイント](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ボーンコンストレイント-プロパティ)<br>　　[Bone-Constraint](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Bone-Constraint-Property)|![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Curve.png) [カーブ](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/カーブ-プロパティ)<br>　　[Curve](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Curve-Property)|  |
 <br>
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png) **[3Dビューポート：汎用](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ビュー) / [3D Viewport: Generic](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/View)**
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png) **3Dビューポート：汎用] / 3D Viewport: Generic**
 
 |      |      |
 |:---- |:---- |
@@ -57,7 +57,7 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 <br>
 
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png)![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Object.png) **[オブジェクトモード](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/オブジェクト) / [Object Mode](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Object)**
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png)![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Object.png) **オブジェクトモード / Object Mode**
 
 |      |      |     |
 |:---- |:---- |:---- |
@@ -66,7 +66,7 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 <br>
 
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png) **[編集モード(メッシュ)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/メッシュ) / [Edit Mode (Mesh)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Mesh)**
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png) **編集モード(メッシュ) / Edit Mode (Mesh)**
 
 |      |      |      |      |
 |:---- |:---- |:---- |:---- |
@@ -75,7 +75,7 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 <br>
 
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png) **[編集モード(アーマチュア)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/アーマチュア) / [Edit Mode (Armature)](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Armature)**
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png) **編集モード(アーマチュア) / Edit Mode (Armature)**
 
 |      |      |      |      |
 |:---- |:---- |:---- |:---- |
@@ -83,7 +83,7 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 <br>
 
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png)![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Pose.png) **[ポーズモード](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ポーズ) / [Pose Mode](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Pose)**
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png)![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Pose.png) **ポーズモード / Pose Mode**
 
 |      |      |      |      |
 |:---- |:---- |:---- |:---- |
@@ -91,11 +91,11 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 <br>
 
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png)![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Weight.png) **[ウェイトペイント](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ウェイトペイント) / [Weight Paint](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Weight-Paint)**
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png)![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Weight.png) **ウェイトペイント / Weight Paint**
 <br>
 
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png) **[3Dビューポート：サイドバー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/サイドバー) / [3D Viewport: Sidebar](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Sidebar)**
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png) **3Dビューポート：サイドバー / 3D Viewport: Sidebar**
 
 |      |      |      |
 |:---- |:---- |:---- |
@@ -104,7 +104,7 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 <br>
 
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) **[トップバー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/トップバー) / [Topbar](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Topbar)**
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) **トップバー / Topbar**
 
 |      |      |      |
 |:---- |:---- |:---- |
@@ -113,15 +113,15 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 <br>
 
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Dopesheet.png) **[ドープシート](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ドープシート) / [Dopesheet](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Dopesheet)**
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Dopesheet.png) **ドープシート / Dopesheet**
 <br>
 
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Text.png) **[テキスト](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/テキスト) / [Text](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Text)**
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Text.png) **テキスト / Text**
 <br>
 
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Image.png) **[画像/UVエディター](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/画像) / [Image / UV Editor](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Image)**
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Image.png) **画像/UVエディター / Image/UV Editor**
 
 |      |      |      |      |
 |:---- |:---- |:---- |:---- |
@@ -129,7 +129,7 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 <br>
 
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Node.png) **[シェーダーエディター](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ノード) / [Shader Editor](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/Node)**
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Node.png) **シェーダーエディター / Shader Editor**
 
 |      |      | 
 |:---- |:---- |
@@ -137,7 +137,7 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 <br>
 
 
-* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Preference.png) **[ユーザー設定](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/ユーザー設定) / [User Prefences](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/User-Prefences)**
+* ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Preference.png) **ユーザー設定 / User Prefences**
 
 |      |      |      | 
 |:---- |:---- |:---- |
@@ -149,7 +149,7 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 
 * **[99_[2.7x] 機能一覧 (List of functions)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/99_%5B2.7x%5D-%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7-(List-of-functions))**
 
-* **[その他(Other)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%81%9D%E3%81%AE%E4%BB%96(Other))**
+* **[その他(Other)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/99_その他の機能(Other-Function))**
 
 
 ## クレジット
