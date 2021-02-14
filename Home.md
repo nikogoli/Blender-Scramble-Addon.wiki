@@ -8,18 +8,16 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 ## ダウンロード
 
 
-**[最新のリリース / Latest Release](https://github.com/bookyakuno/Blender-Scramble-Addon/releases)**
-
-* **[01_インストール (Installation)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/01_インストール-(Installation))**
+**[最新のリリース / Latest Release](https://github.com/bookyakuno/Blender-Scramble-Addon/releases)**　　→　　**[インストール (Installation)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/01_インストール-(Installation))**
 
 ## 使い方 / How to use
 
 既存のメニューやパネルに様々な項目が追加されるので、それをクリックして実行してください。<br>
-追加された項目には、(基本的に)![プラグイン](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Plugin.png)のアイコンが表示されています。<br>
+追加された項目には、(基本的に) ![プラグイン](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Plugin.png) のアイコンが表示されています。<br>
 項目の追加場所とその内容については、Wikiの各ページを参照してください。<br>
 
-> Various functions are added to Blender's default menus and panels, so click and run these functions.
-> Added functions (usually) have the icon ![Plugin](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Plugin.png).
+> Various functions are added to Blender's default menus and panels, so click and run these functions.<br>
+> Added functions (usually) have the icon ![Plugin](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Plugin.png).<br>
 > When you want to know where and what functions are added, please check Wiki's pages.
 
 
@@ -32,10 +30,7 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 
 ## もくじ(Index)
 
-* **[01_インストール (Installation)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/01_%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-(Installation))**
-
-* **[02_使い方 (How to use)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/02_%E4%BD%BF%E3%81%84%E6%96%B9-(How-to-use))**<br>
-<br>
+* **[インストール (Installation)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/01_%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-(Installation))**
 
 * ![](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/icons/Icon_Property.png) **プロパティエディターの各タブの機能 (Functions in Property Editor's tabs)**
 
@@ -154,9 +149,9 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 <br>
 
 
-* **[99_ライセンス (License)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/99_%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-(License))**
+* **[ライセンス (License)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/99_%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-(License))**
 
-* **[99_[2.7x] 機能一覧 (List of functions)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/99_%5B2.7x%5D-%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7-(List-of-functions))**
+* **[旧版(2.7x版)の機能一覧](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/99_%5B2.7x%5D-機能一覧-(List-of-functions))**
 
 * **[その他(Other)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/99_その他の機能(Other-Function))**
 
